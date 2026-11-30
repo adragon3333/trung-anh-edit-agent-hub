@@ -1,0 +1,47 @@
+BÀN GIAO — 27/11/2026
+
+1. Trạng thái thực tế
+- Đã xem các frame lấy mẫu mỗi 15s trên toàn bộ video nguồn, cùng nhiều frame chi tiết; chưa review realtime liên tục toàn bộ 9m54s.
+- Đã soạn kịch bản đầy đủ, người dùng yêu cầu xưng “em” và thêm tag cảm xúc ElevenLabs. Người dùng nói đã tạo voice nhưng chưa cung cấp file cho bài BYUS.
+- Chưa dựng, render hoặc làm sub cho video BYUS. Các output.mp4 40–42s ở thư mục trước là dự án SRT khác, không dùng làm kết quả nhiệm vụ này.
+- Chưa có timecode final. Phải căn sau khi nhận voice đúng.
+
+2. Nội dung / thứ tự
+Đăng nhập wp-admin → Posts/Add Post, tiêu đề/nội dung, B/I, Add Media, ảnh/căn lề/kích thước, Categories, Featured image, Publish → Products/Add new product, tên/mô tả dài, giá Simple product, Variable product/Attributes/Pack size/1 Bag | 2 Bag | 3 Bag/Used for variations/Save attributes/Variations/tạo biến thể/giá/Save changes, mô tả ngắn, BYUS Coffee details, ảnh/gallery/danh mục/Publish → trang chủ/Edit Page/Edit with UX Builder/Change media/chỉnh text/OK/Apply/Update → WooCommerce/Settings/Shipping/Philippines/Standard delivery/Cost/Zone regions.
+
+3. Chi tiết đã sửa cho đúng
+- Categories, Featured image, Product image/gallery/categories ở cột phải.
+- 150 là giá trị Cost trong video, không phải mặc định chung của WooCommerce.
+- Chọn thêm Zone regions sẽ áp dụng cùng cấu hình vùng; phí khác nhau nên tạo vùng riêng. Phạm vi quốc gia bán/giao còn liên quan General.
+- General và kiểm tra địa chỉ checkout là lời hướng dẫn bổ sung, chưa có cảnh nguồn đầy đủ: dùng callout hoặc quay bổ sung khi được phép, không giả là cảnh có sẵn.
+- Source có OBS lúc đầu, cửa sổ chat khoảng 02:10–02:25, autofill đăng nhập, thanh thông báo debug browser, khoảng chờ/gõ dài. Cắt/che phù hợp, không công khai thông tin tài khoản/chat.
+
+4. Skills / tài nguyên
+- typo-bds.zip thực chất chứa ocean-city-hook. SHA256 của cả 5 file giống bản đã cài tại C:/Users/Admin/.codex/skills/ocean-city-hook. Đã đọc toàn bộ, không cài đè.
+- Bản sao skills trong gói này: hyperframes, hyperframes-cli, hyperframes-registry, media-use và ocean-city-hook. Các đường dẫn mẫu trong skill cần kiểm tra lại; không tự áp branding Ocean City/SRT vào website BYUS.
+- Không được coi skill là phần mềm render đã cài trên máy Gemini. Đọc hướng dẫn cài/chạy của skill theo môi trường.
+- Không có yêu cầu tạo voice mới; dùng voice người dùng đã tạo.
+
+5. ThreadViral local (đã đọc mã nguồn, chưa sửa/chạy cho nhiệm vụ này)
+Repo: C:/Users/Admin/Documents/Codex/2026-11-04/https-github-com-tamhihihi-threadviral-ver2/work/repo-b
+tvcore/tts.py: Edge TTS boundary=WordBoundary lưu .words.jsonl; read_word_boundaries chuyển offset/duration sang giây.
+tvcore/procedural.py: caption_words dùng segment.words nếu có; thiếu metadata sẽ chia đều (không dùng nhánh này để hứa khớp voice).
+tvcore/subtitle_styles.py: dựng ASS theo từng từ; karaoke, single, mixed; đo font, active word, motion.
+studio/subtitles.js: preview hiện tại có nhánh ước lượng time/duration * words.length. Không dùng preview này làm bằng chứng word-sync.
+studio/subtitle-presets.json: 18 mẫu. Các bản sao nguồn tham khảo trong context/threadviral; không phải cả ứng dụng.
+
+6. Công cụ đã có trên máy người dùng
+FFmpeg: C:/vonia/bin/ffmpeg.exe
+FFprobe: [workspace]/work/tooling/node_modules/ffprobe-static/bin/win32/x64/ffprobe.exe
+Python 3.12: C:/vonia/python/cpython-3.12.15-windows-x86_64-none/python.exe
+Node mới: C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/node/bin/node.exe
+HyperFrames launcher: C:/Users/Admin/.codex/skills/hyperframes/scripts/plugin-cli.mjs ; CLI đã dùng 0.9.102.
+Chromium headless: [workspace]/work/browser/chrome-headless-shell-win64/chrome-headless-shell.exe
+Whisper multilingual small/int8 có cache, word_timestamps=True, CPU. Xem helper transcription mới trong scripts; file đó được chuẩn bị cho bàn giao, chưa chạy trên voice BYUS vì chưa nhận file.
+
+7. Deliverables mong đợi sau khi có voice
+MP4 hoàn chỉnh có SFX, không nhạc/voice; project editable; captions SRT/ASS + JSON từ; bảng mapping source→timeline; ảnh QA/các mốc nhấn; metadata xác nhận stream hình/tiếng, thời lượng/fps/resolution, clipping và sync.
+Không khẳng định “đã nghe” nếu chỉ đo waveform hoặc transcribe; ghi rõ phạm vi kiểm tra. Kiểm tra đầu/giữa/cuối, mỗi phần và transition.
+
+8. Đọc gói trong Gemini
+Gemini web không truy cập được đường dẫn ổ C từ nội dung TXT. Cần tải lên video nguồn gốc và file voice, hoặc dùng Gemini/agent có quyền đọc file local. ZIP này không chứa video gốc 446MB và không chứa voice chưa được gửi. Có contact sheet để nắm giao diện, không thay thế nguồn quay chất lượng đầy đủ.

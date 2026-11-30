@@ -1,0 +1,723 @@
+{
+  "ok": true,
+  "outputDir": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review",
+  "frames": [
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-01-at-0.3s.png",
+      "time": 0.3,
+      "role": "beat",
+      "label": "hook"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-02-at-2.425s.png",
+      "time": 2.425,
+      "role": "beat",
+      "label": "hook mid"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-03-at-4.8s.png",
+      "time": 4.8,
+      "role": "beat",
+      "label": "brand"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-04-at-6.425s.png",
+      "time": 6.425,
+      "role": "beat",
+      "label": "brand mid"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-05-at-8.3s.png",
+      "time": 8.3,
+      "role": "beat",
+      "label": "register"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-06-at-13.675s.png",
+      "time": 13.675,
+      "role": "beat",
+      "label": "register mid"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-07-at-19.3s.png",
+      "time": 19.3,
+      "role": "beat",
+      "label": "repay"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-08-at-25.175s.png",
+      "time": 25.175,
+      "role": "beat",
+      "label": "repay mid"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-09-at-31.3s.png",
+      "time": 31.3,
+      "role": "beat",
+      "label": "rules"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-10-at-33.675s.png",
+      "time": 33.675,
+      "role": "beat",
+      "label": "rules mid"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-11-at-36.3s.png",
+      "time": 36.3,
+      "role": "beat",
+      "label": "outro"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-12-at-38s.png",
+      "time": 38,
+      "role": "beat",
+      "label": "outro mid"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-01-1-at-4.3s.png",
+      "time": 4.3,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-01-2-at-4.4s.png",
+      "time": 4.4,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-01-3-at-4.5s.png",
+      "time": 4.5,
+      "role": "seam",
+      "label": "cut hook -> brand"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-01-4-at-4.6s.png",
+      "time": 4.6,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-01-5-at-4.7s.png",
+      "time": 4.7,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-02-1-at-4.65s.png",
+      "time": 4.65,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-02-2-at-4.75s.png",
+      "time": 4.75,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-02-3-at-4.85s.png",
+      "time": 4.85,
+      "role": "seam",
+      "label": "cut brand -> register"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-02-4-at-4.95s.png",
+      "time": 4.95,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-02-5-at-5.05s.png",
+      "time": 5.05,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-03-1-at-7.8s.png",
+      "time": 7.8,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-03-2-at-7.9s.png",
+      "time": 7.9,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-03-3-at-8s.png",
+      "time": 8,
+      "role": "seam",
+      "label": "cut brand -> register"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-03-4-at-8.1s.png",
+      "time": 8.1,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-03-5-at-8.2s.png",
+      "time": 8.2,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-04-1-at-8.15s.png",
+      "time": 8.15,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-04-2-at-8.25s.png",
+      "time": 8.25,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-04-3-at-8.35s.png",
+      "time": 8.35,
+      "role": "seam",
+      "label": "cut register -> repay"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-04-4-at-8.45s.png",
+      "time": 8.45,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-04-5-at-8.55s.png",
+      "time": 8.55,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-05-1-at-18.8s.png",
+      "time": 18.8,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-05-2-at-18.9s.png",
+      "time": 18.9,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-05-3-at-19s.png",
+      "time": 19,
+      "role": "seam",
+      "label": "cut register -> repay"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-05-4-at-19.1s.png",
+      "time": 19.1,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-05-5-at-19.2s.png",
+      "time": 19.2,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-06-1-at-19.15s.png",
+      "time": 19.15,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-06-2-at-19.25s.png",
+      "time": 19.25,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-06-3-at-19.35s.png",
+      "time": 19.35,
+      "role": "seam",
+      "label": "cut repay -> rules"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-06-4-at-19.45s.png",
+      "time": 19.45,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-06-5-at-19.55s.png",
+      "time": 19.55,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-07-1-at-30.8s.png",
+      "time": 30.8,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-07-2-at-30.9s.png",
+      "time": 30.9,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-07-3-at-31s.png",
+      "time": 31,
+      "role": "seam",
+      "label": "cut repay -> rules"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-07-4-at-31.1s.png",
+      "time": 31.1,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-07-5-at-31.2s.png",
+      "time": 31.2,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-08-1-at-31.15s.png",
+      "time": 31.15,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-08-2-at-31.25s.png",
+      "time": 31.25,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-08-3-at-31.35s.png",
+      "time": 31.35,
+      "role": "seam",
+      "label": "cut rules -> outro"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-08-4-at-31.45s.png",
+      "time": 31.45,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-08-5-at-31.55s.png",
+      "time": 31.55,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-09-1-at-35.8s.png",
+      "time": 35.8,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-09-2-at-35.9s.png",
+      "time": 35.9,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-09-3-at-36s.png",
+      "time": 36,
+      "role": "seam",
+      "label": "cut rules -> outro"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-09-4-at-36.1s.png",
+      "time": 36.1,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-09-5-at-36.2s.png",
+      "time": 36.2,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-10-1-at-36.15s.png",
+      "time": 36.15,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-10-2-at-36.25s.png",
+      "time": 36.25,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-10-3-at-36.35s.png",
+      "time": 36.35,
+      "role": "seam",
+      "label": "cut outro -> end"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-10-4-at-36.45s.png",
+      "time": 36.45,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-10-5-at-36.55s.png",
+      "time": 36.55,
+      "role": "seam",
+      "label": "+0.2"
+    }
+  ],
+  "contactSheets": [
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-beats.jpg",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-01.jpg",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-02.jpg",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-03.jpg",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-04.jpg",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-05.jpg",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-06.jpg",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-07.jpg",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-08.jpg",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-09.jpg",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-10.jpg",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-phone.jpg"
+  ],
+  "review": {
+    "window": [
+      0,
+      40
+    ],
+    "scenes": [
+      {
+        "id": "hook",
+        "start": 0,
+        "end": 4.85
+      },
+      {
+        "id": "brand",
+        "start": 4.5,
+        "end": 8.35
+      },
+      {
+        "id": "register",
+        "start": 8,
+        "end": 19.35
+      },
+      {
+        "id": "repay",
+        "start": 19,
+        "end": 31.35
+      },
+      {
+        "id": "rules",
+        "start": 31,
+        "end": 36.35
+      },
+      {
+        "id": "outro",
+        "start": 36,
+        "end": 40
+      }
+    ],
+    "beats": [
+      {
+        "time": 0.3,
+        "label": "hook",
+        "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-01-at-0.3s.png"
+      },
+      {
+        "time": 2.425,
+        "label": "hook mid",
+        "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-02-at-2.425s.png"
+      },
+      {
+        "time": 4.8,
+        "label": "brand",
+        "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-03-at-4.8s.png"
+      },
+      {
+        "time": 6.425,
+        "label": "brand mid",
+        "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-04-at-6.425s.png"
+      },
+      {
+        "time": 8.3,
+        "label": "register",
+        "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-05-at-8.3s.png"
+      },
+      {
+        "time": 13.675,
+        "label": "register mid",
+        "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-06-at-13.675s.png"
+      },
+      {
+        "time": 19.3,
+        "label": "repay",
+        "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-07-at-19.3s.png"
+      },
+      {
+        "time": 25.175,
+        "label": "repay mid",
+        "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-08-at-25.175s.png"
+      },
+      {
+        "time": 31.3,
+        "label": "rules",
+        "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-09-at-31.3s.png"
+      },
+      {
+        "time": 33.675,
+        "label": "rules mid",
+        "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-10-at-33.675s.png"
+      },
+      {
+        "time": 36.3,
+        "label": "outro",
+        "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-11-at-36.3s.png"
+      },
+      {
+        "time": 38,
+        "label": "outro mid",
+        "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\beat-12-at-38s.png"
+      }
+    ],
+    "seams": [
+      {
+        "time": 4.5,
+        "from": "hook",
+        "to": "brand",
+        "times": [
+          4.3,
+          4.4,
+          4.5,
+          4.6,
+          4.7
+        ],
+        "paths": [
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-01-1-at-4.3s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-01-2-at-4.4s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-01-3-at-4.5s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-01-4-at-4.6s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-01-5-at-4.7s.png"
+        ],
+        "sheet": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-01.jpg"
+      },
+      {
+        "time": 4.85,
+        "from": "brand",
+        "to": "register",
+        "times": [
+          4.65,
+          4.75,
+          4.85,
+          4.95,
+          5.05
+        ],
+        "paths": [
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-02-1-at-4.65s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-02-2-at-4.75s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-02-3-at-4.85s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-02-4-at-4.95s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-02-5-at-5.05s.png"
+        ],
+        "sheet": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-02.jpg"
+      },
+      {
+        "time": 8,
+        "from": "brand",
+        "to": "register",
+        "times": [
+          7.8,
+          7.9,
+          8,
+          8.1,
+          8.2
+        ],
+        "paths": [
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-03-1-at-7.8s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-03-2-at-7.9s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-03-3-at-8s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-03-4-at-8.1s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-03-5-at-8.2s.png"
+        ],
+        "sheet": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-03.jpg"
+      },
+      {
+        "time": 8.35,
+        "from": "register",
+        "to": "repay",
+        "times": [
+          8.15,
+          8.25,
+          8.35,
+          8.45,
+          8.55
+        ],
+        "paths": [
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-04-1-at-8.15s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-04-2-at-8.25s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-04-3-at-8.35s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-04-4-at-8.45s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-04-5-at-8.55s.png"
+        ],
+        "sheet": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-04.jpg"
+      },
+      {
+        "time": 19,
+        "from": "register",
+        "to": "repay",
+        "times": [
+          18.8,
+          18.9,
+          19,
+          19.1,
+          19.2
+        ],
+        "paths": [
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-05-1-at-18.8s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-05-2-at-18.9s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-05-3-at-19s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-05-4-at-19.1s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-05-5-at-19.2s.png"
+        ],
+        "sheet": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-05.jpg"
+      },
+      {
+        "time": 19.35,
+        "from": "repay",
+        "to": "rules",
+        "times": [
+          19.15,
+          19.25,
+          19.35,
+          19.45,
+          19.55
+        ],
+        "paths": [
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-06-1-at-19.15s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-06-2-at-19.25s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-06-3-at-19.35s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-06-4-at-19.45s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-06-5-at-19.55s.png"
+        ],
+        "sheet": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-06.jpg"
+      },
+      {
+        "time": 31,
+        "from": "repay",
+        "to": "rules",
+        "times": [
+          30.8,
+          30.9,
+          31,
+          31.1,
+          31.2
+        ],
+        "paths": [
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-07-1-at-30.8s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-07-2-at-30.9s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-07-3-at-31s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-07-4-at-31.1s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-07-5-at-31.2s.png"
+        ],
+        "sheet": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-07.jpg"
+      },
+      {
+        "time": 31.35,
+        "from": "rules",
+        "to": "outro",
+        "times": [
+          31.15,
+          31.25,
+          31.35,
+          31.45,
+          31.55
+        ],
+        "paths": [
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-08-1-at-31.15s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-08-2-at-31.25s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-08-3-at-31.35s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-08-4-at-31.45s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-08-5-at-31.55s.png"
+        ],
+        "sheet": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-08.jpg"
+      },
+      {
+        "time": 36,
+        "from": "rules",
+        "to": "outro",
+        "times": [
+          35.8,
+          35.9,
+          36,
+          36.1,
+          36.2
+        ],
+        "paths": [
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-09-1-at-35.8s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-09-2-at-35.9s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-09-3-at-36s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-09-4-at-36.1s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-09-5-at-36.2s.png"
+        ],
+        "sheet": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-09.jpg"
+      },
+      {
+        "time": 36.35,
+        "from": "outro",
+        "to": null,
+        "times": [
+          36.15,
+          36.25,
+          36.35,
+          36.45,
+          36.55
+        ],
+        "paths": [
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-10-1-at-36.15s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-10-2-at-36.25s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-10-3-at-36.35s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-10-4-at-36.45s.png",
+          "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\seam-10-5-at-36.55s.png"
+        ],
+        "sheet": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-10.jpg"
+      }
+    ],
+    "sheets": {
+      "beats": [
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-beats.jpg"
+      ],
+      "seams": [
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-01.jpg",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-02.jpg",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-03.jpg",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-04.jpg",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-05.jpg",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-06.jpg",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-07.jpg",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-08.jpg",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-09.jpg",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-seam-10.jpg"
+      ],
+      "phone": [
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\review\\review-phone.jpg"
+      ]
+    },
+    "notes": []
+  },
+  "_meta": {
+    "version": "0.9.102",
+    "latestVersion": "0.9.102",
+    "updateAvailable": false,
+    "checkedAt": "2026-11-27T03:46:12.709Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "trung-anh-hoc-ai-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check public/app.js && node --check public/storefront.js && node --check public/hyperframes-hub.js"
+  },
+  "dependencies": {
+    "ffprobe-static": "3.1.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

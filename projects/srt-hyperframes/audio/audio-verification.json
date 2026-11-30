@@ -1,0 +1,240 @@
+{
+  "ok": true,
+  "video": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": "30/1",
+    "frames": 1200,
+    "duration": 40,
+    "bitstreamSHA256": "SHA256=06acfd8f946de715445c9cd7bbfab71d1041d33d4c68cf8b15b124dfa979d763",
+    "unchangedFromOriginal": true
+  },
+  "audio": {
+    "codec": "aac",
+    "sampleRate": 48000,
+    "channels": 2,
+    "bitrate": 196403,
+    "encodeTargetBitrate": 192000,
+    "startTime": 0,
+    "duration": 40,
+    "decodedFrames": 1920000,
+    "integratedLUFS": -21.72,
+    "truePeakDbTP": -1.7,
+    "loudnessRangeLU": 10.6,
+    "samplePeakDbFS": -1.94,
+    "clippedSamples": 0,
+    "rmsDbFS": -25.35,
+    "allFortySecondsContainSignal": true,
+    "seconds": [
+      {
+        "second": 0,
+        "rmsDbFS": -27.31
+      },
+      {
+        "second": 1,
+        "rmsDbFS": -27.54
+      },
+      {
+        "second": 2,
+        "rmsDbFS": -28.2
+      },
+      {
+        "second": 3,
+        "rmsDbFS": -31.55
+      },
+      {
+        "second": 4,
+        "rmsDbFS": -20.9
+      },
+      {
+        "second": 5,
+        "rmsDbFS": -23.92
+      },
+      {
+        "second": 6,
+        "rmsDbFS": -31.53
+      },
+      {
+        "second": 7,
+        "rmsDbFS": -30.28
+      },
+      {
+        "second": 8,
+        "rmsDbFS": -21.52
+      },
+      {
+        "second": 9,
+        "rmsDbFS": -27.52
+      },
+      {
+        "second": 10,
+        "rmsDbFS": -30.28
+      },
+      {
+        "second": 11,
+        "rmsDbFS": -31.5
+      },
+      {
+        "second": 12,
+        "rmsDbFS": -28.17
+      },
+      {
+        "second": 13,
+        "rmsDbFS": -22.82
+      },
+      {
+        "second": 14,
+        "rmsDbFS": -23.08
+      },
+      {
+        "second": 15,
+        "rmsDbFS": -32.36
+      },
+      {
+        "second": 16,
+        "rmsDbFS": -27.53
+      },
+      {
+        "second": 17,
+        "rmsDbFS": -20.49
+      },
+      {
+        "second": 18,
+        "rmsDbFS": -31.51
+      },
+      {
+        "second": 19,
+        "rmsDbFS": -22.16
+      },
+      {
+        "second": 20,
+        "rmsDbFS": -32.36
+      },
+      {
+        "second": 21,
+        "rmsDbFS": -30.15
+      },
+      {
+        "second": 22,
+        "rmsDbFS": -28.29
+      },
+      {
+        "second": 23,
+        "rmsDbFS": -20.5
+      },
+      {
+        "second": 24,
+        "rmsDbFS": -31.36
+      },
+      {
+        "second": 25,
+        "rmsDbFS": -31.74
+      },
+      {
+        "second": 26,
+        "rmsDbFS": -28.21
+      },
+      {
+        "second": 27,
+        "rmsDbFS": -31.62
+      },
+      {
+        "second": 28,
+        "rmsDbFS": -19.86
+      },
+      {
+        "second": 29,
+        "rmsDbFS": -31.33
+      },
+      {
+        "second": 30,
+        "rmsDbFS": -31.71
+      },
+      {
+        "second": 31,
+        "rmsDbFS": -18.03
+      },
+      {
+        "second": 32,
+        "rmsDbFS": -31.52
+      },
+      {
+        "second": 33,
+        "rmsDbFS": -31.5
+      },
+      {
+        "second": 34,
+        "rmsDbFS": -31.65
+      },
+      {
+        "second": 35,
+        "rmsDbFS": -32.3
+      },
+      {
+        "second": 36,
+        "rmsDbFS": -20.43
+      },
+      {
+        "second": 37,
+        "rmsDbFS": -27.53
+      },
+      {
+        "second": 38,
+        "rmsDbFS": -34.29
+      },
+      {
+        "second": 39,
+        "rmsDbFS": -42.85
+      }
+    ]
+  },
+  "sync": {
+    "method": "Cross-correlation of each AAC-decoded click against the exact PCM master, search ±1ms; scene timing is extracted from actual GSAP scripts.",
+    "clickAlignment": [
+      {
+        "timeMs": 7000,
+        "selector": "#brand-nav",
+        "correlation": 0.9613,
+        "lagMs": 0
+      },
+      {
+        "timeMs": 10050,
+        "selector": "#register-month",
+        "correlation": 0.9781,
+        "lagMs": 0
+      },
+      {
+        "timeMs": 13300,
+        "selector": "#register-amount",
+        "correlation": 0.9673,
+        "lagMs": 0
+      },
+      {
+        "timeMs": 17000,
+        "selector": "#register-send",
+        "correlation": 0.9677,
+        "lagMs": 0
+      },
+      {
+        "timeMs": 21100,
+        "selector": "#repay-open",
+        "correlation": 0.9767,
+        "lagMs": 0
+      },
+      {
+        "timeMs": 23550,
+        "selector": "#repay-copy",
+        "correlation": 0.9766,
+        "lagMs": 0
+      },
+      {
+        "timeMs": 28300,
+        "selector": "#repay-send",
+        "correlation": 0.9059,
+        "lagMs": 0
+      }
+    ]
+  },
+  "scope": "Metadata, bitstream identity, decoded energy, loudness, true peak and click offsets measured. Not assessed by listening."
+}

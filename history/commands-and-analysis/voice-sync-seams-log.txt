@@ -1,0 +1,150 @@
+◆  Capturing review frames (beats, seams, phone) from srt-hyperframes
+
+   Fonts: 5 loaded
+   Review: 12 beat(s) and 10 seam(s) within 0–42.133333s
+[hyperframes] snapshot: frame 1/62 at 0.3s
+[hyperframes] snapshot: frame 2/62 at 3.425s
+[hyperframes] snapshot: frame 3/62 at 6.8s
+[hyperframes] snapshot: frame 4/62 at 9.175s
+[hyperframes] snapshot: frame 5/62 at 11.8s
+[hyperframes] snapshot: frame 6/62 at 16.325s
+[hyperframes] snapshot: frame 7/62 at 21.1s
+[hyperframes] snapshot: frame 8/62 at 25.85s
+[hyperframes] snapshot: frame 9/62 at 30.85s
+[hyperframes] snapshot: frame 10/62 at 34.125s
+[hyperframes] snapshot: frame 11/62 at 37.65s
+[hyperframes] snapshot: frame 12/62 at 39.742s
+[hyperframes] snapshot: frame 13/62 at 6.3s
+[hyperframes] snapshot: frame 14/62 at 6.4s
+[hyperframes] snapshot: frame 15/62 at 6.5s
+[hyperframes] snapshot: frame 16/62 at 6.6s
+[hyperframes] snapshot: frame 17/62 at 6.7s
+[hyperframes] snapshot: frame 18/62 at 6.65s
+[hyperframes] snapshot: frame 19/62 at 6.75s
+[hyperframes] snapshot: frame 20/62 at 6.85s
+[hyperframes] snapshot: frame 21/62 at 6.95s
+[hyperframes] snapshot: frame 22/62 at 7.05s
+[hyperframes] snapshot: frame 23/62 at 11.3s
+[hyperframes] snapshot: frame 24/62 at 11.4s
+[hyperframes] snapshot: frame 25/62 at 11.5s
+[hyperframes] snapshot: frame 26/62 at 11.6s
+[hyperframes] snapshot: frame 27/62 at 11.7s
+[hyperframes] snapshot: frame 28/62 at 11.65s
+[hyperframes] snapshot: frame 29/62 at 11.75s
+[hyperframes] snapshot: frame 30/62 at 11.85s
+[hyperframes] snapshot: frame 31/62 at 11.95s
+[hyperframes] snapshot: frame 32/62 at 12.05s
+[hyperframes] snapshot: frame 33/62 at 20.6s
+[hyperframes] snapshot: frame 34/62 at 20.7s
+[hyperframes] snapshot: frame 35/62 at 20.8s
+[hyperframes] snapshot: frame 36/62 at 20.9s
+[hyperframes] snapshot: frame 37/62 at 21s
+[hyperframes] snapshot: frame 38/62 at 20.95s
+[hyperframes] snapshot: frame 39/62 at 21.05s
+[hyperframes] snapshot: frame 40/62 at 21.15s
+[hyperframes] snapshot: frame 41/62 at 21.25s
+[hyperframes] snapshot: frame 42/62 at 21.35s
+[hyperframes] snapshot: frame 43/62 at 30.35s
+[hyperframes] snapshot: frame 44/62 at 30.45s
+[hyperframes] snapshot: frame 45/62 at 30.55s
+[hyperframes] snapshot: frame 46/62 at 30.65s
+[hyperframes] snapshot: frame 47/62 at 30.75s
+[hyperframes] snapshot: frame 48/62 at 30.7s
+[hyperframes] snapshot: frame 49/62 at 30.8s
+[hyperframes] snapshot: frame 50/62 at 30.9s
+[hyperframes] snapshot: frame 51/62 at 31s
+[hyperframes] snapshot: frame 52/62 at 31.1s
+[hyperframes] snapshot: frame 53/62 at 37.15s
+[hyperframes] snapshot: frame 54/62 at 37.25s
+[hyperframes] snapshot: frame 55/62 at 37.35s
+[hyperframes] snapshot: frame 56/62 at 37.45s
+[hyperframes] snapshot: frame 57/62 at 37.55s
+[hyperframes] snapshot: frame 58/62 at 37.5s
+[hyperframes] snapshot: frame 59/62 at 37.6s
+[hyperframes] snapshot: frame 60/62 at 37.7s
+[hyperframes] snapshot: frame 61/62 at 37.8s
+[hyperframes] snapshot: frame 62/62 at 37.9s
+   Revision: 11bc63a0-4013-4fbb-927c-a11419f612a0 (recorded-revision)
+   State: C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\outputs\srt-hyperframes\.hyperframes\video-state.json
+
+◇  62 snapshots saved to C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\beat-01-at-0.3s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\beat-02-at-3.425s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\beat-03-at-6.8s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\beat-04-at-9.175s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\beat-05-at-11.8s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\beat-06-at-16.325s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\beat-07-at-21.1s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\beat-08-at-25.85s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\beat-09-at-30.85s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\beat-10-at-34.125s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\beat-11-at-37.65s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\beat-12-at-39.742s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-01-1-at-6.3s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-01-2-at-6.4s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-01-3-at-6.5s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-01-4-at-6.6s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-01-5-at-6.7s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-02-1-at-6.65s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-02-2-at-6.75s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-02-3-at-6.85s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-02-4-at-6.95s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-02-5-at-7.05s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-03-1-at-11.3s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-03-2-at-11.4s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-03-3-at-11.5s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-03-4-at-11.6s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-03-5-at-11.7s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-04-1-at-11.65s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-04-2-at-11.75s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-04-3-at-11.85s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-04-4-at-11.95s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-04-5-at-12.05s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-05-1-at-20.6s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-05-2-at-20.7s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-05-3-at-20.8s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-05-4-at-20.9s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-05-5-at-21s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-06-1-at-20.95s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-06-2-at-21.05s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-06-3-at-21.15s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-06-4-at-21.25s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-06-5-at-21.35s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-07-1-at-30.35s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-07-2-at-30.45s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-07-3-at-30.55s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-07-4-at-30.65s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-07-5-at-30.75s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-08-1-at-30.7s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-08-2-at-30.8s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-08-3-at-30.9s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-08-4-at-31s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-08-5-at-31.1s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-09-1-at-37.15s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-09-2-at-37.25s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-09-3-at-37.35s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-09-4-at-37.45s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-09-5-at-37.55s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-10-1-at-37.5s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-10-2-at-37.6s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-10-3-at-37.7s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-10-4-at-37.8s.png
+   C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\seam-10-5-at-37.9s.png
+   Beat sheet (settled frame per scene): C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\review-beats.jpg
+     0.3s hook · 3.425s hook mid · 6.8s brand · 9.175s brand mid · 11.8s register · 16.325s register mid · 21.1s repay · 25.85s repay mid · 30.85s rules · 34.125s rules mid · 37.65s outro · 39.742s outro mid
+   Seam 1 at 6.5s (hook -> brand): C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\review-seam-01.jpg
+   Seam 2 at 6.85s (brand -> register): C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\review-seam-02.jpg
+   Seam 3 at 11.5s (brand -> register): C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\review-seam-03.jpg
+   Seam 4 at 11.85s (register -> repay): C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\review-seam-04.jpg
+   Seam 5 at 20.8s (register -> repay): C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\review-seam-05.jpg
+   Seam 6 at 21.15s (repay -> rules): C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\review-seam-06.jpg
+   Seam 7 at 30.55s (repay -> rules): C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\review-seam-07.jpg
+   Seam 8 at 30.9s (rules -> outro): C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\review-seam-08.jpg
+   Seam 9 at 37.35s (rules -> outro): C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\review-seam-09.jpg
+   Seam 10 at 37.7s (outro -> end): C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\review-seam-10.jpg
+   Phone sheet (beats at 360 px wide): C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h\work\voice-sync-seams\review-phone.jpg
+npm notice
+npm notice New major version of npm available! 10.8.2 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

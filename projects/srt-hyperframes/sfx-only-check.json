@@ -1,0 +1,3424 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 11,
+    "infoCount": 36,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 21.067,
+        "selector": "#register-canvas > div:nth-of-type(1) > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 85.69,
+          "top": 58.21,
+          "right": 366.95,
+          "bottom": 77.71,
+          "width": 281.26,
+          "height": 19.5
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(1) > div:nth-of-type(1)",
+        "text": "PHẦN 1 · ĐĂNG KÝ NẠP TIỀN",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 85.69,
+          "y": 58.21,
+          "width": 281.26,
+          "height": 19.5
+        },
+        "firstSeen": 20.949,
+        "lastSeen": 21.067,
+        "occurrences": 2,
+        "heldMs": 117.99999999999855,
+        "times": [
+          20.949,
+          21.067
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 21.067,
+        "selector": "#register-canvas > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 85.69,
+          "top": 87.98,
+          "right": 511.77,
+          "bottom": 135.2,
+          "width": 426.08,
+          "height": 47.22
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "text": "6 bước cho một đợt nạp.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 85.69,
+          "y": 87.98,
+          "width": 426.08,
+          "height": 47.22
+        },
+        "firstSeen": 20.949,
+        "lastSeen": 21.067,
+        "occurrences": 2,
+        "heldMs": 117.99999999999855,
+        "times": [
+          20.949,
+          21.067
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 21.067,
+        "selector": "#register-canvas > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 161.65,
+          "top": 151.62,
+          "right": 516.37,
+          "bottom": 170.1,
+          "width": 354.72,
+          "height": 18.48
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+        "text": "mkt.onefest.vn · Mục 3: Đăng ký nạp tiền đăng tin",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 161.65,
+          "y": 151.62,
+          "width": 354.72,
+          "height": 18.48
+        },
+        "firstSeen": 20.949,
+        "lastSeen": 21.067,
+        "occurrences": 2,
+        "heldMs": 117.99999999999855,
+        "times": [
+          20.949,
+          21.067
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 21.067,
+        "selector": "#register-calc > div:nth-of-type(1) > h3:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 135.99,
+          "top": 212.18,
+          "right": 442.29,
+          "bottom": 241.95,
+          "width": 306.3,
+          "height": 29.77
+        },
+        "containerSelector": "#repay-alert",
+        "text": "4Chọn số tiền nạp từng đợt",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 135.99,
+          "y": 212.18,
+          "width": 306.3,
+          "height": 29.77
+        },
+        "firstSeen": 20.949,
+        "lastSeen": 21.067,
+        "occurrences": 2,
+        "heldMs": 117.99999999999855,
+        "times": [
+          20.949,
+          21.067
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 21.067,
+        "selector": "#register-due-card > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 853.18,
+          "top": 404.4,
+          "right": 1015.72,
+          "bottom": 424.93,
+          "width": 162.54,
+          "height": 20.53
+        },
+        "containerSelector": "div.badge.danger",
+        "text": "Truy thu · Bạn chi trả",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 853.18,
+          "y": 404.4,
+          "width": 162.54,
+          "height": 20.53
+        },
+        "firstSeen": 20.949,
+        "lastSeen": 21.067,
+        "occurrences": 2,
+        "heldMs": 117.99999999999855,
+        "times": [
+          20.949,
+          21.067
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 21.067,
+        "selector": "#register-canvas > div:nth-of-type(3) > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 65.16,
+          "top": 670,
+          "right": 383.41,
+          "bottom": 686.43,
+          "width": 318.25,
+          "height": 16.43
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(5) > span:nth-of-type(1)",
+        "text": "CHỌN MỨC NẠP → XEM HỖ TRỢ → GỬI ĐĂNG KÝ",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 65.16,
+          "y": 670,
+          "width": 318.25,
+          "height": 16.43
+        },
+        "firstSeen": 20.949,
+        "lastSeen": 21.067,
+        "occurrences": 2,
+        "heldMs": 117.99999999999855,
+        "times": [
+          20.949,
+          21.067
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 21.067,
+        "selector": "#register-canvas > div:nth-of-type(3) > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 1170.11,
+          "top": 670,
+          "right": 1214.84,
+          "bottom": 686.43,
+          "width": 44.73,
+          "height": 16.43
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(5) > span:nth-of-type(2)",
+        "text": "01 / 02",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 1170.11,
+          "y": 670,
+          "width": 44.73,
+          "height": 16.43
+        },
+        "firstSeen": 20.949,
+        "lastSeen": 21.067,
+        "occurrences": 2,
+        "heldMs": 117.99999999999855,
+        "times": [
+          20.949,
+          21.067
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 30.6,
+        "selector": "#repay-canvas > div:nth-of-type(1) > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 99.89,
+          "top": 64.94,
+          "right": 336.97,
+          "bottom": 83.94,
+          "width": 237.08,
+          "height": 19
+        },
+        "containerSelector": "#rules-canvas > div:nth-of-type(1) > div:nth-of-type(1)",
+        "text": "PHẦN 2 · NỘP TRUY THU",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 99.89,
+          "y": 64.94,
+          "width": 237.08,
+          "height": 19
+        },
+        "firstSeen": 30.6,
+        "lastSeen": 30.835,
+        "occurrences": 2,
+        "heldMs": 234.99999999999943,
+        "times": [
+          30.6,
+          30.835
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 30.6,
+        "selector": "#repay-canvas > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 99.89,
+          "top": 93.95,
+          "right": 610.53,
+          "bottom": 139.96,
+          "width": 510.64,
+          "height": 46.01
+        },
+        "containerSelector": "#rules-canvas > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "text": "Gửi bill để mở khóa tháng mới.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 99.89,
+          "y": 93.95,
+          "width": 510.64,
+          "height": 46.01
+        },
+        "firstSeen": 30.6,
+        "lastSeen": 30.835,
+        "occurrences": 2,
+        "heldMs": 234.99999999999943,
+        "times": [
+          30.6,
+          30.835
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 30.6,
+        "selector": "#repay-bill > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 478.97,
+          "top": 270.98,
+          "right": 729.14,
+          "bottom": 322.79,
+          "width": 250.17,
+          "height": 51.81
+        },
+        "containerSelector": "#rules-left > table:nth-of-type(1) > thead:nth-of-type(1) > tr:nth-of-type(1) > th:nth-of-type(3)",
+        "text": "Đính kèm bill đúng giao dịch, sau đó gửi xác nhận.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 478.97,
+          "y": 270.98,
+          "width": 250.17,
+          "height": 51.81
+        },
+        "firstSeen": 30.6,
+        "lastSeen": 30.835,
+        "occurrences": 2,
+        "heldMs": 234.99999999999943,
+        "times": [
+          30.6,
+          30.835
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 30.6,
+        "selector": "#repay-canvas > div:nth-of-type(5) > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 79.89,
+          "top": 662.06,
+          "right": 434.82,
+          "bottom": 678.06,
+          "width": 354.93,
+          "height": 16
+        },
+        "containerSelector": "#rules-canvas > div:nth-of-type(4) > span:nth-of-type(1)",
+        "text": "CHUYỂN KHOẢN ĐÚNG NỘI DUNG · GỬI BILL ĐÚNG HẠN",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 79.89,
+          "y": 662.06,
+          "width": 354.93,
+          "height": 16
+        },
+        "firstSeen": 30.6,
+        "lastSeen": 30.835,
+        "occurrences": 2,
+        "heldMs": 234.99999999999943,
+        "times": [
+          30.6,
+          30.835
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 11.704,
+        "selector": "#brand-pill1",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 204.17,
+          "top": 175.96,
+          "right": 333.23,
+          "bottom": 198.21,
+          "width": 129.05,
+          "height": 22.25
+        },
+        "containerSelector": "#register-canvas > div:nth-of-type(2)",
+        "text": "mkt.onefest.vn",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/brand.html",
+        "bbox": {
+          "x": 204.17,
+          "y": 175.96,
+          "width": 129.05,
+          "height": 22.25
+        },
+        "firstSeen": 11.704,
+        "lastSeen": 11.704,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.704
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 11.704,
+        "selector": "#brand-pill2",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 892.8,
+          "top": 199.22,
+          "right": 1064.86,
+          "bottom": 221.47,
+          "width": 172.06,
+          "height": 22.25
+        },
+        "containerSelector": "#register-canvas > div:nth-of-type(2)",
+        "text": "batdongsan.com.vn",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/brand.html",
+        "bbox": {
+          "x": 892.8,
+          "y": 199.22,
+          "width": 172.06,
+          "height": 22.25
+        },
+        "firstSeen": 11.704,
+        "lastSeen": 11.704,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.704
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 11.704,
+        "selector": "#brand-pill3",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 222.37,
+          "top": 351.91,
+          "right": 357.75,
+          "bottom": 374.16,
+          "width": 135.37,
+          "height": 22.25
+        },
+        "containerSelector": "#register-canvas > div:nth-of-type(2)",
+        "text": "Mỗi tháng 2 đợt",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/brand.html",
+        "bbox": {
+          "x": 222.37,
+          "y": 351.91,
+          "width": 135.37,
+          "height": 22.25
+        },
+        "firstSeen": 11.704,
+        "lastSeen": 11.704,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.704
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 11.704,
+        "selector": "#brand-pill4",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 928.19,
+          "top": 356.97,
+          "right": 1023.5,
+          "bottom": 379.21,
+          "width": 95.31,
+          "height": 22.25
+        },
+        "containerSelector": "#register-canvas > div:nth-of-type(2)",
+        "text": "Hỗ trợ 50%",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/brand.html",
+        "bbox": {
+          "x": 928.19,
+          "y": 356.97,
+          "width": 95.31,
+          "height": 22.25
+        },
+        "firstSeen": 11.704,
+        "lastSeen": 11.704,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.704
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 11.704,
+        "selector": "#brand-entry > h2:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 509.26,
+          "top": 400.45,
+          "right": 770.73,
+          "bottom": 446.96,
+          "width": 261.47,
+          "height": 46.52
+        },
+        "containerSelector": "#register-canvas > div:nth-of-type(2)",
+        "text": "mkt.onefest.vn",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {
+          "data-var-text": "system"
+        },
+        "sourceFile": "compositions/brand.html",
+        "bbox": {
+          "x": 509.26,
+          "y": 400.45,
+          "width": 261.47,
+          "height": 46.52
+        },
+        "firstSeen": 11.704,
+        "lastSeen": 11.704,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.704
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 11.704,
+        "selector": "#brand-nav",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 487.36,
+          "top": 488.22,
+          "right": 758.33,
+          "bottom": 512.49,
+          "width": 270.97,
+          "height": 24.27
+        },
+        "containerSelector": "#register-canvas > div:nth-of-type(2)",
+        "text": "3. Đăng ký nạp tiền đăng tin",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/brand.html",
+        "bbox": {
+          "x": 487.36,
+          "y": 488.22,
+          "width": 270.97,
+          "height": 24.27
+        },
+        "firstSeen": 11.704,
+        "lastSeen": 11.704,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.704
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 11.704,
+        "selector": "#brand-nav > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 778.55,
+          "top": 489.23,
+          "right": 792.63,
+          "bottom": 513.5,
+          "width": 14.08,
+          "height": 24.27
+        },
+        "containerSelector": "#register-canvas > div:nth-of-type(2)",
+        "text": "↗",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/brand.html",
+        "bbox": {
+          "x": 778.55,
+          "y": 489.23,
+          "width": 14.08,
+          "height": 24.27
+        },
+        "firstSeen": 11.704,
+        "lastSeen": 11.704,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.704
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 11.704,
+        "selector": "#brand-canvas > p:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 450.24,
+          "top": 612.8,
+          "right": 829.74,
+          "bottom": 632.01,
+          "width": 379.5,
+          "height": 19.21
+        },
+        "containerSelector": "#register-canvas > div:nth-of-type(2)",
+        "text": "Một hệ thống · Đăng ký nạp tiền & xác nhận truy thu",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.67,
+        "dataAttributes": {},
+        "sourceFile": "compositions/brand.html",
+        "bbox": {
+          "x": 450.24,
+          "y": 612.8,
+          "width": 379.5,
+          "height": 19.21
+        },
+        "firstSeen": 11.704,
+        "lastSeen": 11.704,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.704
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 11.704,
+        "selector": "#brand-canvas",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -7.17,
+          "top": -4.03,
+          "right": 1287.17,
+          "bottom": 724.03,
+          "width": 1294.34,
+          "height": 728.06
+        },
+        "containerSelector": "#brand > div:nth-of-type(1) > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1280,
+          "bottom": 720,
+          "width": 1280,
+          "height": 720
+        },
+        "overflow": {
+          "left": 7.17,
+          "right": 7.17,
+          "top": 4.03,
+          "bottom": 4.03
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/brand.html",
+        "bbox": {
+          "x": -7.17,
+          "y": -4.03,
+          "width": 1294.34,
+          "height": 728.06
+        },
+        "firstSeen": 11.704,
+        "lastSeen": 11.704,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.704
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 20.949,
+        "selector": "#register-total",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 129.32,
+          "top": 433.49,
+          "right": 319.34,
+          "bottom": 471.62,
+          "width": 190.02,
+          "height": 38.13
+        },
+        "containerSelector": "#repay-history > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+        "text": "2.000.000đ",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 129.32,
+          "y": 433.49,
+          "width": 190.02,
+          "height": 38.13
+        },
+        "firstSeen": 20.949,
+        "lastSeen": 20.949,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.949
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 20.949,
+        "selector": "#register-support-card > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 488.83,
+          "top": 403.39,
+          "right": 647.78,
+          "bottom": 423.46,
+          "width": 158.95,
+          "height": 20.07
+        },
+        "containerSelector": "#repay-history > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "text": "Công ty hỗ trợ · 50%",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 488.83,
+          "y": 403.39,
+          "width": 158.95,
+          "height": 20.07
+        },
+        "firstSeen": 20.949,
+        "lastSeen": 20.949,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.949
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-canvas > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 161.65,
+          "top": 151.62,
+          "right": 516.37,
+          "bottom": 170.1,
+          "width": 354.72,
+          "height": 18.48
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "mkt.onefest.vn · Mục 3: Đăng ký nạp tiền đăng tin",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 161.65,
+          "y": 151.62,
+          "width": 354.72,
+          "height": 18.48
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "div.bar > span:nth-of-type(5)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1135.08,
+          "top": 151.62,
+          "right": 1189.18,
+          "bottom": 170.1,
+          "width": 54.1,
+          "height": 18.48
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "DB0123",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 1135.08,
+          "y": 151.62,
+          "width": 54.1,
+          "height": 18.48
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-calc > div:nth-of-type(1) > h3:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 135.99,
+          "top": 212.18,
+          "right": 442.29,
+          "bottom": 241.95,
+          "width": 306.3,
+          "height": 29.77
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "Chọn số tiền nạp từng đợt",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 135.99,
+          "y": 212.18,
+          "width": 306.3,
+          "height": 29.77
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-calc > div:nth-of-type(1) > h3:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 106.28,
+          "top": 220.4,
+          "right": 117.43,
+          "bottom": 239.9,
+          "width": 11.15,
+          "height": 19.5
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "4",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 106.28,
+          "y": 220.4,
+          "width": 11.15,
+          "height": 19.5
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-loaded",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1099.12,
+          "top": 219.37,
+          "right": 1169.67,
+          "bottom": 238.87,
+          "width": 70.56,
+          "height": 19.5
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "✓ Đã nạp",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 1099.12,
+          "y": 219.37,
+          "width": 70.56,
+          "height": 19.5
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-calc > div:nth-of-type(2) > div:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 176.65,
+          "top": 284.04,
+          "right": 278.82,
+          "bottom": 308.67,
+          "width": 102.17,
+          "height": 24.64
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "Không nạp",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 176.65,
+          "y": 284.04,
+          "width": 102.17,
+          "height": 24.64
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-calc > div:nth-of-type(2) > div:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 453.69,
+          "top": 284.04,
+          "right": 551.46,
+          "bottom": 308.67,
+          "width": 97.77,
+          "height": 24.64
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "1.000.000",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 453.69,
+          "y": 284.04,
+          "width": 97.77,
+          "height": 24.64
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-amount",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 723.45,
+          "top": 284.04,
+          "right": 831.39,
+          "bottom": 308.67,
+          "width": 107.94,
+          "height": 24.64
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "2.000.000",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 723.45,
+          "y": 284.04,
+          "width": 107.94,
+          "height": 24.64
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-calc > div:nth-of-type(2) > div:nth-of-type(4)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1000.69,
+          "top": 284.04,
+          "right": 1103.83,
+          "bottom": 308.67,
+          "width": 103.15,
+          "height": 24.64
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "3.000.000",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 1000.69,
+          "y": 284.04,
+          "width": 103.15,
+          "height": 24.64
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-calc > p:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 96.98,
+          "top": 339.47,
+          "right": 501.28,
+          "bottom": 358.97,
+          "width": 404.3,
+          "height": 19.5
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "Chẵn theo triệu · Tổng 2 đợt tối đa 5.000.000đ/tháng",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 96.98,
+          "y": 339.47,
+          "width": 404.3,
+          "height": 19.5
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-total-card > div:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 117.51,
+          "top": 404.4,
+          "right": 267.67,
+          "bottom": 424.93,
+          "width": 150.16,
+          "height": 20.53
+        },
+        "containerSelector": "#repay-history > div:nth-of-type(2)",
+        "text": "Tổng nạp cả tháng",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 117.51,
+          "y": 404.4,
+          "width": 150.16,
+          "height": 20.53
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-total",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 117.51,
+          "top": 435.19,
+          "right": 311.92,
+          "bottom": 474.2,
+          "width": 194.41,
+          "height": 39.01
+        },
+        "containerSelector": "#repay-history > div:nth-of-type(2)",
+        "text": "2.000.000đ",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 117.51,
+          "y": 435.19,
+          "width": 194.41,
+          "height": 39.01
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-support-card > div:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 485.34,
+          "top": 404.4,
+          "right": 647.96,
+          "bottom": 424.93,
+          "width": 162.62,
+          "height": 20.53
+        },
+        "containerSelector": "#repay-history > div:nth-of-type(2)",
+        "text": "Công ty hỗ trợ · 50%",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 485.34,
+          "y": 404.4,
+          "width": 162.62,
+          "height": 20.53
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-support",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 485.34,
+          "top": 435.19,
+          "right": 672.88,
+          "bottom": 474.2,
+          "width": 187.54,
+          "height": 39.01
+        },
+        "containerSelector": "#repay-history > div:nth-of-type(2)",
+        "text": "1.000.000đ",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 485.34,
+          "y": 435.19,
+          "width": 187.54,
+          "height": 39.01
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-due-card > div:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 853.18,
+          "top": 404.4,
+          "right": 1015.72,
+          "bottom": 424.93,
+          "width": 162.54,
+          "height": 20.53
+        },
+        "containerSelector": "#repay-history > div:nth-of-type(2)",
+        "text": "Truy thu · Bạn chi trả",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 853.18,
+          "y": 404.4,
+          "width": 162.54,
+          "height": 20.53
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-due",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 853.18,
+          "top": 435.19,
+          "right": 1040.72,
+          "bottom": 474.2,
+          "width": 187.54,
+          "height": 39.01
+        },
+        "containerSelector": "#repay-history > div:nth-of-type(2)",
+        "text": "1.000.000đ",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 853.18,
+          "y": 435.19,
+          "width": 187.54,
+          "height": 39.01
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-send",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 161.65,
+          "top": 535.27,
+          "right": 279.19,
+          "bottom": 559.91,
+          "width": 117.53,
+          "height": 24.64
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "Gửi đăng ký",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 161.65,
+          "y": 535.27,
+          "width": 117.53,
+          "height": 24.64
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-send > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 132.22,
+          "top": 537.84,
+          "right": 142.84,
+          "bottom": 557.34,
+          "width": 10.62,
+          "height": 19.5
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "5",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 132.22,
+          "y": 537.84,
+          "width": 10.62,
+          "height": 19.5
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-sendrow > div:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 329.48,
+          "top": 549.65,
+          "right": 636.5,
+          "bottom": 569.15,
+          "width": 307.02,
+          "height": 19.5
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "Trước ngày nạp: sửa bằng “Lưu thay đổi”.",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 329.48,
+          "y": 549.65,
+          "width": 307.02,
+          "height": 19.5
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "div.small > b:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 329.48,
+          "top": 525.78,
+          "right": 628.45,
+          "bottom": 545.28,
+          "width": 298.97,
+          "height": 19.5
+        },
+        "containerSelector": "#repay-canvas > div:nth-of-type(2)",
+        "text": "6 · Xem trạng thái trong Lịch sử của tôi",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 329.48,
+          "y": 525.78,
+          "width": 298.97,
+          "height": 19.5
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 21.067,
+        "selector": "#register-canvas",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -16.96,
+          "top": -9.54,
+          "right": 1296.96,
+          "bottom": 729.54,
+          "width": 1313.92,
+          "height": 739.08
+        },
+        "containerSelector": "#register > div:nth-of-type(1) > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1280,
+          "bottom": 720,
+          "width": 1280,
+          "height": 720
+        },
+        "overflow": {
+          "left": 16.96,
+          "right": 16.96,
+          "top": 9.54,
+          "bottom": 9.54
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": -16.96,
+          "y": -9.54,
+          "width": 1313.92,
+          "height": 739.08
+        },
+        "firstSeen": 21.067,
+        "lastSeen": 21.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 30.6,
+        "selector": "#repay-bill > div:nth-of-type(1) > div:nth-of-type(1) > h3:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 169.91,
+          "top": 233.97,
+          "right": 339.19,
+          "bottom": 258.98,
+          "width": 169.28,
+          "height": 25.01
+        },
+        "containerSelector": "#rules-left > h3:nth-of-type(1)",
+        "text": "4Đính kèm ảnh bill",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 169.91,
+          "y": 233.97,
+          "width": 169.28,
+          "height": 25.01
+        },
+        "firstSeen": 30.6,
+        "lastSeen": 30.835,
+        "occurrences": 2,
+        "heldMs": 234.99999999999943,
+        "times": [
+          30.6,
+          30.835
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 30.835,
+        "selector": "#repay-bill > div:nth-of-type(1) > div:nth-of-type(1) > h3:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 125.2,
+          "top": 235.15,
+          "right": 136.4,
+          "bottom": 254.76,
+          "width": 11.2,
+          "height": 19.61
+        },
+        "containerSelector": "#rules-left > p:nth-of-type(1)",
+        "text": "4",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 125.2,
+          "y": 235.15,
+          "width": 11.2,
+          "height": 19.61
+        },
+        "firstSeen": 30.835,
+        "lastSeen": 30.835,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.835
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 30.835,
+        "selector": "div.card > div:nth-of-type(1) > b:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 164.66,
+          "top": 335.24,
+          "right": 374.49,
+          "bottom": 355.87,
+          "width": 209.83,
+          "height": 20.63
+        },
+        "containerSelector": "#rules-row0 > td:nth-of-type(1)",
+        "text": "GIAO DỊCH THÀNH CÔNG",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 164.66,
+          "y": 335.24,
+          "width": 209.83,
+          "height": 20.63
+        },
+        "firstSeen": 30.835,
+        "lastSeen": 30.835,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.835
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 30.835,
+        "selector": "#repay-bill > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 184.75,
+          "top": 367.22,
+          "right": 354.42,
+          "bottom": 402.3,
+          "width": 169.67,
+          "height": 35.08
+        },
+        "containerSelector": "#rules-row1 > td:nth-of-type(2)",
+        "text": "1.000.000đ",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 184.75,
+          "y": 367.22,
+          "width": 169.67,
+          "height": 35.08
+        },
+        "firstSeen": 30.835,
+        "lastSeen": 30.835,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.835
+        ]
+      }
+    ],
+    "duration": 42.133333,
+    "samples": [
+      2.341,
+      7.022,
+      11.704,
+      16.385,
+      21.067,
+      25.748,
+      30.43,
+      35.111,
+      39.793
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 47,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.97:1; WCAG AA requires 4.5:1.",
+        "text": "Truy thu · Bạn chi trả",
+        "fg": "rgb(184,200,229)",
+        "bg": "rgb(216,34,46)",
+        "ratio": 2.97,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(239,243,249)",
+        "large": false,
+        "selector": "div > div:nth-of-type(3) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 853.1752319335938,
+          "y": 404.3961181640625,
+          "width": 309.31329345703125,
+          "height": 20.529998779296875
+        },
+        "time": 21.067,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4.37:1; WCAG AA requires 4.5:1.",
+        "text": "2",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(220,61,71)",
+        "ratio": 4.37,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(11,11,11)",
+        "large": false,
+        "selector": "div > div:nth-of-type(4) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 961.9512329101562,
+          "y": 404.1161804199219,
+          "width": 28.99420166015625,
+          "height": 28.99420166015625
+        },
+        "time": 21.067,
+        "times": [
+          21.067
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4.17:1; WCAG AA requires 4.5:1.",
+        "text": "5",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(64,118,237)",
+        "ratio": 4.17,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(17,17,17)",
+        "large": false,
+        "selector": "div > div:nth-of-type(4) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(1) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 504,
+          "y": 364.59375,
+          "width": 29,
+          "height": 29
+        },
+        "time": 30.43,
+        "times": [
+          30.43
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      2.341,
+      11.704,
+      21.067,
+      30.43,
+      39.793
+    ],
+    "checked": 89,
+    "passed": 86
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 15,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 19 px (2.6% of the 720 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"SRT ĐÔNG BẮC · HƯỚNG DẪN NỘI BỘ\" at 13 px: set reading text to at least 19 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "SRT ĐÔNG BẮC · HƯỚNG DẪN NỘI BỘ",
+        "selector": "#hook-canvas > div:nth-of-type(6) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 80,
+          "y": 662,
+          "width": 238.16,
+          "height": 16
+        },
+        "time": 0,
+        "times": [
+          0,
+          0,
+          1.122,
+          1.247,
+          1.247
+        ],
+        "fontPx": 13,
+        "floorPx": 19,
+        "seconds": 6.856,
+        "elements": [
+          {
+            "selector": "#hook-canvas > div:nth-of-type(6) > span:nth-of-type(1)",
+            "text": "SRT ĐÔNG BẮC · HƯỚNG DẪN NỘI BỘ",
+            "fontPx": 13,
+            "time": 0,
+            "seconds": 6.856
+          },
+          {
+            "selector": "#hook-canvas > div:nth-of-type(6) > span:nth-of-type(2)",
+            "text": "ĐĂNG KÝ NẠP TIỀN ĐĂNG TIN",
+            "fontPx": 13,
+            "time": 0,
+            "seconds": 6.856
+          },
+          {
+            "selector": "#hook-calendar > div:nth-of-type(1)",
+            "text": "LỊCH NẠP HẰNG THÁNG",
+            "fontPx": 15,
+            "time": 1.247,
+            "seconds": 5.609
+          },
+          {
+            "selector": "#hook-pill",
+            "text": "MỖI THÁNG 2 ĐỢT",
+            "fontPx": 17,
+            "time": 1.122,
+            "seconds": 5.734
+          },
+          {
+            "selector": "#hook-calendar > div:nth-of-type(3)",
+            "text": "Đăng ký trước ngày nạpChủ động cho tháng mới",
+            "fontPx": 18,
+            "time": 1.247,
+            "seconds": 5.609
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Tự khóa suất… không ai giành đâu!\" (7 words) is on screen 1.70 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Tự khóa suất… không ai giành đâu!",
+        "selector": "#hook-warning",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 765.07,
+          "y": 515.66,
+          "width": 201.37999999999988,
+          "height": 64.41000000000008
+        },
+        "time": 5.103,
+        "words": 7,
+        "seconds": 1.698,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 4.737,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.862,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.986,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.111,
+            "opacity": 0.65,
+            "heightPx": 64
+          },
+          {
+            "time": 5.236,
+            "opacity": 0.98,
+            "heightPx": 67
+          },
+          {
+            "time": 5.36,
+            "opacity": 1,
+            "heightPx": 67
+          },
+          {
+            "time": 5.485,
+            "opacity": 1,
+            "heightPx": 67
+          },
+          {
+            "time": 6.357,
+            "opacity": 1,
+            "heightPx": 67
+          },
+          {
+            "time": 6.482,
+            "opacity": 1,
+            "heightPx": 67
+          },
+          {
+            "time": 6.607,
+            "opacity": 0.98,
+            "heightPx": 67
+          },
+          {
+            "time": 6.731,
+            "opacity": 0.81,
+            "heightPx": 68
+          },
+          {
+            "time": 6.856,
+            "opacity": 0.14,
+            "heightPx": 71
+          },
+          {
+            "time": 6.981,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.105,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 19 px (2.6% of the 720 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"Một hệ thống · Đăng ký nạp tiền & xác...\" at 15 px: set reading text to at least 19 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Một hệ thống · Đăng ký nạp tiền & xác nhận truy thu",
+        "selector": "#brand-canvas > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/brand.html",
+        "bbox": {
+          "x": 455.27,
+          "y": 606.1,
+          "width": 369.44,
+          "height": 18.7
+        },
+        "time": 6.607,
+        "times": [
+          6.607,
+          6.981,
+          7.105,
+          7.105,
+          7.23
+        ],
+        "fontPx": 14.77,
+        "floorPx": 19,
+        "seconds": 5.236,
+        "elements": [
+          {
+            "selector": "#brand-canvas > p:nth-of-type(1)",
+            "text": "Một hệ thống · Đăng ký nạp tiền & xác nhận truy thu",
+            "fontPx": 14.77,
+            "time": 6.607,
+            "seconds": 5.236
+          },
+          {
+            "selector": "#brand-pill1",
+            "text": "mkt.onefest.vn",
+            "fontPx": 17,
+            "time": 6.981,
+            "seconds": 4.862
+          },
+          {
+            "selector": "#brand-pill2",
+            "text": "batdongsan.com.vn",
+            "fontPx": 17,
+            "time": 7.105,
+            "seconds": 4.738
+          },
+          {
+            "selector": "#brand-pill3",
+            "text": "Mỗi tháng 2 đợt",
+            "fontPx": 17,
+            "time": 7.105,
+            "seconds": 4.738
+          },
+          {
+            "selector": "#brand-pill4",
+            "text": "Hỗ trợ 50%",
+            "fontPx": 17,
+            "time": 7.23,
+            "seconds": 4.613
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 19 px (2.6% of the 720 px short side, what a phone can read) and 20 text elements stay under it for 0.5 s or more, the smallest \"CHỌN MỨC NẠP → XEM HỖ TRỢ → GỬI ĐĂNG KÝ\" at 13 px: set reading text to at least 19 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "CHỌN MỨC NẠP → XEM HỖ TRỢ → GỬI ĐĂNG KÝ",
+        "selector": "#register-canvas > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 94.45,
+          "y": 654.21,
+          "width": 302.03,
+          "height": 15.59
+        },
+        "time": 11.593,
+        "times": [
+          11.593,
+          11.593,
+          11.593,
+          11.593,
+          11.593,
+          11.593,
+          11.718,
+          11.718,
+          12.216,
+          13.587,
+          13.587,
+          15.582,
+          15.582,
+          15.582,
+          15.582,
+          15.582,
+          19.072,
+          19.072,
+          19.072,
+          20.319
+        ],
+        "fontPx": 12.66,
+        "floorPx": 19,
+        "seconds": 9.599,
+        "elements": [
+          {
+            "selector": "#register-canvas > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "CHỌN MỨC NẠP → XEM HỖ TRỢ → GỬI ĐĂNG KÝ",
+            "fontPx": 12.66,
+            "time": 11.593,
+            "seconds": 9.599
+          },
+          {
+            "selector": "#register-canvas > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "01 / 02",
+            "fontPx": 12.66,
+            "time": 11.593,
+            "seconds": 9.599
+          },
+          {
+            "selector": "#register-canvas > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "mkt.onefest.vn · Mục 3: Đăng ký nạp tiền đăng tin",
+            "fontPx": 13.64,
+            "time": 11.593,
+            "seconds": 9.599
+          },
+          {
+            "selector": "div.bar > span:nth-of-type(5)",
+            "text": "DB0123",
+            "fontPx": 13.64,
+            "time": 11.593,
+            "seconds": 9.599
+          },
+          {
+            "selector": "#register-send > span:nth-of-type(1)",
+            "text": "5",
+            "fontPx": 14.25,
+            "time": 19.072,
+            "seconds": 2.12
+          },
+          {
+            "selector": "#register-canvas > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "PHẦN 1 · ĐĂNG KÝ NẠP TIỀN",
+            "fontPx": 14.61,
+            "time": 11.593,
+            "seconds": 9.599
+          },
+          {
+            "selector": "#register-form > p:nth-of-type(1)",
+            "text": "Chọn tháng hiện tại hoặc tháng sau theo đợt đăng ký.",
+            "fontPx": 14.61,
+            "time": 11.593,
+            "seconds": 3.615
+          },
+          {
+            "selector": "#register-f1 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "1",
+            "fontPx": 14.97,
+            "time": 11.718,
+            "seconds": 3.49
+          },
+          {
+            "selector": "span.small",
+            "text": "Dùng chung trangNghiệm thu",
+            "fontPx": 14.97,
+            "time": 11.718,
+            "seconds": 3.49
+          },
+          {
+            "selector": "#register-f2 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "2",
+            "fontPx": 15,
+            "time": 12.216,
+            "seconds": 2.992
+          },
+          {
+            "selector": "#register-f3 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "3",
+            "fontPx": 15,
+            "time": 13.587,
+            "seconds": 1.621
+          },
+          {
+            "selector": "#register-f3 > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Cần đổi email? Liên hệ Phòng Marketing.",
+            "fontPx": 15,
+            "time": 13.587,
+            "seconds": 1.621
+          },
+          {
+            "selector": "#register-calc > div:nth-of-type(1) > h3:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "4",
+            "fontPx": 15,
+            "time": 15.582,
+            "seconds": 5.61
+          },
+          {
+            "selector": "#register-calc > p:nth-of-type(1)",
+            "text": "Chẵn theo triệu · Tổng 2 đợt tối đa 5.000.000đ/tháng",
+            "fontPx": 15,
+            "time": 15.582,
+            "seconds": 5.61
+          },
+          {
+            "selector": "#register-sendrow > div:nth-of-type(2)",
+            "text": "Trước ngày nạp: sửa bằng “Lưu thay đổi”.",
+            "fontPx": 15,
+            "time": 19.072,
+            "seconds": 2.12
+          },
+          {
+            "selector": "div.small > b:nth-of-type(1)",
+            "text": "6 · Xem trạng thái trong Lịch sử của tôi",
+            "fontPx": 15,
+            "time": 19.072,
+            "seconds": 2.12
+          },
+          {
+            "selector": "#register-loaded",
+            "text": "✓ Đã nạp",
+            "fontPx": 15,
+            "time": 20.319,
+            "seconds": 0.873
+          },
+          {
+            "selector": "#register-total-card > div:nth-of-type(1)",
+            "text": "Tổng nạp cả tháng",
+            "fontPx": 16,
+            "time": 15.582,
+            "seconds": 5.61
+          },
+          {
+            "selector": "#register-support-card > div:nth-of-type(1)",
+            "text": "Công ty hỗ trợ · 50%",
+            "fontPx": 16,
+            "time": 15.582,
+            "seconds": 5.61
+          },
+          {
+            "selector": "#register-due-card > div:nth-of-type(1)",
+            "text": "Truy thu · Bạn chi trả",
+            "fontPx": 16,
+            "time": 15.582,
+            "seconds": 5.61
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"db0123@batdongsan.com.vn ▣ Đã khóa\" (6 words) is on screen 1.63 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "db0123@batdongsan.com.vn ▣ Đã khóa",
+        "selector": "#register-f3 > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 420,
+          "y": 467.86,
+          "width": 274.55999999999995,
+          "height": 24
+        },
+        "time": 13.572,
+        "words": 6,
+        "seconds": 1.629,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 13.213,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.338,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.463,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.587,
+            "opacity": 0.63,
+            "heightPx": 24
+          },
+          {
+            "time": 13.712,
+            "opacity": 0.99,
+            "heightPx": 24
+          },
+          {
+            "time": 13.837,
+            "opacity": 1,
+            "heightPx": 24
+          },
+          {
+            "time": 13.961,
+            "opacity": 1,
+            "heightPx": 24
+          },
+          {
+            "time": 14.709,
+            "opacity": 1,
+            "heightPx": 24
+          },
+          {
+            "time": 14.834,
+            "opacity": 1,
+            "heightPx": 24
+          },
+          {
+            "time": 14.959,
+            "opacity": 1,
+            "heightPx": 24
+          },
+          {
+            "time": 15.083,
+            "opacity": 1,
+            "heightPx": 24
+          },
+          {
+            "time": 15.208,
+            "opacity": 0.36,
+            "heightPx": 24
+          },
+          {
+            "time": 15.333,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.457,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"6 · Xem trạng thái trong Lịch sử của tôi Trước ngày nạp: ...\" (17 words) is on screen 2.10 s (±0.01 s), under its 4.20 s floor: hold it about 0.5 s + 0.3 s a word (5.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "6 · Xem trạng thái trong Lịch sử của tôi Trước ngày nạp: sửa bằng “Lưu thay đổi”.",
+        "selector": "#register-sendrow > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/register.html",
+        "bbox": {
+          "x": 337.5,
+          "y": 523.35,
+          "width": 299.0899999999999,
+          "height": 42.25
+        },
+        "time": 19.002,
+        "words": 17,
+        "seconds": 2.104,
+        "floorSeconds": 4.2,
+        "measured": [
+          {
+            "time": 18.698,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.823,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.948,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.072,
+            "opacity": 0.88,
+            "heightPx": 42
+          },
+          {
+            "time": 19.197,
+            "opacity": 1,
+            "heightPx": 42
+          },
+          {
+            "time": 19.321,
+            "opacity": 1,
+            "heightPx": 42
+          },
+          {
+            "time": 19.446,
+            "opacity": 1,
+            "heightPx": 42
+          },
+          {
+            "time": 20.693,
+            "opacity": 1,
+            "heightPx": 42
+          },
+          {
+            "time": 20.817,
+            "opacity": 1,
+            "heightPx": 42
+          },
+          {
+            "time": 20.942,
+            "opacity": 0.94,
+            "heightPx": 42
+          },
+          {
+            "time": 21.067,
+            "opacity": 0.56,
+            "heightPx": 43
+          },
+          {
+            "time": 21.191,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.316,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.441,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Mở trong 5 ngày cuối tháng · VD: 26/11 – 30/11\" (11 words) is on screen 2.77 s (±0.01 s), under its 2.85 s floor: hold it about 0.5 s + 0.3 s a word (3.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Mở trong 5 ngày cuối tháng · VD: 26/11 – 30/11",
+        "selector": "#repay-alert",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 136.47,
+          "y": 236.53,
+          "width": 443.17999999999995,
+          "height": 24.78
+        },
+        "time": 20.903,
+        "words": 11,
+        "seconds": 2.766,
+        "floorSeconds": 2.85,
+        "measured": [
+          {
+            "time": 20.568,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.693,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.817,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.942,
+            "opacity": 0.78,
+            "heightPx": 25
+          },
+          {
+            "time": 21.067,
+            "opacity": 1,
+            "heightPx": 25
+          },
+          {
+            "time": 21.191,
+            "opacity": 1,
+            "heightPx": 25
+          },
+          {
+            "time": 21.316,
+            "opacity": 1,
+            "heightPx": 25
+          },
+          {
+            "time": 23.186,
+            "opacity": 1,
+            "heightPx": 25
+          },
+          {
+            "time": 23.31,
+            "opacity": 1,
+            "heightPx": 25
+          },
+          {
+            "time": 23.435,
+            "opacity": 1,
+            "heightPx": 25
+          },
+          {
+            "time": 23.56,
+            "opacity": 1,
+            "heightPx": 25
+          },
+          {
+            "time": 23.684,
+            "opacity": 0.32,
+            "heightPx": 25
+          },
+          {
+            "time": 23.809,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.934,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"✓ Đã sao chép nội dung chuyển khoản\" (7 words) is on screen 0.53 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "✓ Đã sao chép nội dung chuyển khoản",
+        "selector": "#repay-copied",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 629.5,
+          "y": 578,
+          "width": 340.98,
+          "height": 23
+        },
+        "time": 25.438,
+        "words": 7,
+        "seconds": 0.529,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 25.18,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.305,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.43,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.554,
+            "opacity": 1,
+            "heightPx": 23
+          },
+          {
+            "time": 25.679,
+            "opacity": 1,
+            "heightPx": 23
+          },
+          {
+            "time": 25.804,
+            "opacity": 1,
+            "heightPx": 23
+          },
+          {
+            "time": 25.928,
+            "opacity": 1,
+            "heightPx": 23
+          },
+          {
+            "time": 26.053,
+            "opacity": 0.06,
+            "heightPx": 23
+          },
+          {
+            "time": 26.178,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.302,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Xác nhận đã nộp truy thu Đính kèm bill đúng giao dịch, sa...\" (41 words) is on screen 4.73 s (±0.01 s), under its 9.60 s floor: hold it about 0.5 s + 0.3 s a word (12.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Xác nhận đã nộp truy thu Đính kèm bill đúng giao dịch, sau đó gửi xác nhận. 5 Gửi bill xác nhận đã nộp✓ Đã gửi bill, chờ kế toán xác nhận Kế toán kiểm tra → xác nhận “Đã truy thu”",
+        "selector": "#repay-bill > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 542,
+          "y": 368.39,
+          "width": 229,
+          "height": 24
+        },
+        "time": 26.108,
+        "words": 41,
+        "seconds": 4.729,
+        "floorSeconds": 9.6,
+        "measured": [
+          {
+            "time": 25.804,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.928,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.053,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.178,
+            "opacity": 0.92,
+            "heightPx": 24
+          },
+          {
+            "time": 26.302,
+            "opacity": 1,
+            "heightPx": 24
+          },
+          {
+            "time": 26.427,
+            "opacity": 1,
+            "heightPx": 24
+          },
+          {
+            "time": 26.551,
+            "opacity": 1,
+            "heightPx": 24
+          },
+          {
+            "time": 30.416,
+            "opacity": 1,
+            "heightPx": 24
+          },
+          {
+            "time": 30.54,
+            "opacity": 1,
+            "heightPx": 24
+          },
+          {
+            "time": 30.665,
+            "opacity": 0.99,
+            "heightPx": 24
+          },
+          {
+            "time": 30.79,
+            "opacity": 0.76,
+            "heightPx": 24
+          },
+          {
+            "time": 30.914,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.039,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.164,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 19 px (2.6% of the 720 px short side, what a phone can read) and 26 text elements stay under it for 0.5 s or more, the smallest \"✓ Đã gửi bill, chờ kế toán xác nhận\" at 12 px: set reading text to at least 19 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "✓ Đã gửi bill, chờ kế toán xác nhận",
+        "selector": "#repay-status",
+        "dataAttributes": {},
+        "sourceFile": "compositions/repay.html",
+        "bbox": {
+          "x": 835.19,
+          "y": 371.41,
+          "width": 207.14,
+          "height": 15.17
+        },
+        "time": 27.299,
+        "times": [
+          20.942,
+          20.942,
+          20.942,
+          20.942,
+          20.942,
+          20.942,
+          20.942,
+          20.942,
+          20.942,
+          24.058,
+          24.058,
+          24.058,
+          24.058,
+          24.058,
+          24.058,
+          24.058,
+          24.058,
+          26.178,
+          26.178,
+          26.178,
+          26.178,
+          26.178,
+          26.178,
+          27.299,
+          27.424,
+          29.045
+        ],
+        "fontPx": 11.97,
+        "floorPx": 19,
+        "seconds": 3.616,
+        "elements": [
+          {
+            "selector": "#repay-status",
+            "text": "✓ Đã gửi bill, chờ kế toán xác nhận",
+            "fontPx": 11.97,
+            "time": 27.299,
+            "seconds": 3.616
+          },
+          {
+            "selector": "div.card > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "103882948478TRAN THI THANH THUY",
+            "fontPx": 12,
+            "time": 26.178,
+            "seconds": 4.737
+          },
+          {
+            "selector": "#repay-canvas > div:nth-of-type(5) > span:nth-of-type(1)",
+            "text": "CHUYỂN KHOẢN ĐÚNG NỘI DUNG · GỬI BILL ĐÚNG HẠN",
+            "fontPx": 12.89,
+            "time": 20.942,
+            "seconds": 9.973
+          },
+          {
+            "selector": "#repay-canvas > div:nth-of-type(5) > span:nth-of-type(2)",
+            "text": "02 / 02",
+            "fontPx": 12.89,
+            "time": 20.942,
+            "seconds": 9.973
+          },
+          {
+            "selector": "#repay-canvas > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(4)",
+            "text": "mkt.onefest.vn · Lịch sử của tôi",
+            "fontPx": 13.88,
+            "time": 20.942,
+            "seconds": 9.973
+          },
+          {
+            "selector": "#repay-qr > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Quét mã để chuyển khoản",
+            "fontPx": 14,
+            "time": 24.058,
+            "seconds": 1.995
+          },
+          {
+            "selector": "#repay-open > span:nth-of-type(1)",
+            "text": "2",
+            "fontPx": 14.55,
+            "time": 20.942,
+            "seconds": 2.743
+          },
+          {
+            "selector": "#repay-send > span:nth-of-type(1)",
+            "text": "5",
+            "fontPx": 14.6,
+            "time": 26.178,
+            "seconds": 4.737
+          },
+          {
+            "selector": "#repay-canvas > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "PHẦN 2 · NỘP TRUY THU",
+            "fontPx": 14.87,
+            "time": 20.942,
+            "seconds": 9.973
+          },
+          {
+            "selector": "#repay-history > h3:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "1",
+            "fontPx": 14.87,
+            "time": 20.942,
+            "seconds": 2.743
+          },
+          {
+            "selector": "#repay-history > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "THÁNG ĐĂNG KÝ",
+            "fontPx": 14.87,
+            "time": 20.942,
+            "seconds": 2.743
+          },
+          {
+            "selector": "#repay-history > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "TRUY THU",
+            "fontPx": 14.87,
+            "time": 20.942,
+            "seconds": 2.743
+          },
+          {
+            "selector": "div.badge.danger",
+            "text": "Chưa nộp truy thu",
+            "fontPx": 14.87,
+            "time": 20.942,
+            "seconds": 2.743
+          },
+          {
+            "selector": "#repay-qr > div:nth-of-type(2) > h3:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "3",
+            "fontPx": 15,
+            "time": 24.058,
+            "seconds": 1.995
+          },
+          {
+            "selector": "#repay-qr > div:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "Thay T11 = tháng nộp · DB0123 = Mã NV",
+            "fontPx": 15,
+            "time": 24.058,
+            "seconds": 1.995
+          },
+          {
+            "selector": "#repay-bill > div:nth-of-type(1) > div:nth-of-type(1) > h3:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "4",
+            "fontPx": 15,
+            "time": 26.178,
+            "seconds": 4.737
+          },
+          {
+            "selector": "#repay-bill > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "bill-truy-thu-T11.jpg ✓",
+            "fontPx": 15,
+            "time": 26.178,
+            "seconds": 4.737
+          },
+          {
+            "selector": "#repay-accounting",
+            "text": "Kế toán kiểm tra → xác nhận “Đã truy thu”",
+            "fontPx": 15,
+            "time": 29.045,
+            "seconds": 1.87
+          },
+          {
+            "selector": "#repay-copy",
+            "text": "Sao chép",
+            "fontPx": 15.23,
+            "time": 24.058,
+            "seconds": 1.995
+          },
+          {
+            "selector": "#repay-qr > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Số tài khoản",
+            "fontPx": 16,
+            "time": 24.058,
+            "seconds": 1.995
+          },
+          {
+            "selector": "#repay-qr > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "Chủ tài khoản",
+            "fontPx": 16,
+            "time": 24.058,
+            "seconds": 1.995
+          },
+          {
+            "selector": "#repay-qr > div:nth-of-type(2) > div:nth-of-type(5)",
+            "text": "Nội dung chuyển khoản",
+            "fontPx": 16,
+            "time": 24.058,
+            "seconds": 1.995
+          },
+          {
+            "selector": "div.card > div:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "GIAO DỊCH THÀNH CÔNG",
+            "fontPx": 16,
+            "time": 26.178,
+            "seconds": 4.737
+          },
+          {
+            "selector": "div.field > b:nth-of-type(1)",
+            "text": "Truy thu dang tin T11 DB0123",
+            "fontPx": 18,
+            "time": 24.058,
+            "seconds": 1.995
+          },
+          {
+            "selector": "#repay-bill > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "Đính kèm bill đúng giao dịch,sau đó gửi xác nhận.",
+            "fontPx": 18,
+            "time": 26.178,
+            "seconds": 4.737
+          },
+          {
+            "selector": "#repay-unlock",
+            "text": "✓ Đã mở khóa đăng ký tháng mới!",
+            "fontPx": 18,
+            "time": 27.424,
+            "seconds": 3.491
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 19 px (2.6% of the 720 px short side, what a phone can read) and 31 text elements stay under it for 0.5 s or more, the smallest \"HỖ TRỢ 50% · TRUY THU 50%\" at 13 px: set reading text to at least 19 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "HỖ TRỢ 50% · TRUY THU 50%",
+        "selector": "#rules-canvas > div:nth-of-type(4) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/rules.html",
+        "bbox": {
+          "x": 91.31,
+          "y": 655.9,
+          "width": 184.14,
+          "height": 15.68
+        },
+        "time": 30.665,
+        "times": [
+          30.665,
+          30.665,
+          30.665,
+          30.79,
+          30.79,
+          30.79,
+          30.79,
+          30.79,
+          30.79,
+          30.79,
+          30.79,
+          30.79,
+          30.79,
+          30.914,
+          30.914,
+          30.914,
+          30.914,
+          30.914,
+          30.914,
+          30.914,
+          30.914,
+          30.914,
+          31.912,
+          31.912,
+          31.912,
+          34.28,
+          34.28,
+          34.28,
+          35.776,
+          35.776,
+          35.776
+        ],
+        "fontPx": 12.74,
+        "floorPx": 19,
+        "seconds": 6.981,
+        "elements": [
+          {
+            "selector": "#rules-canvas > div:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "HỖ TRỢ 50% · TRUY THU 50%",
+            "fontPx": 12.74,
+            "time": 30.665,
+            "seconds": 6.981
+          },
+          {
+            "selector": "#rules-canvas > div:nth-of-type(4) > span:nth-of-type(2)",
+            "text": "SRT ĐÔNG BẮC",
+            "fontPx": 12.74,
+            "time": 30.665,
+            "seconds": 6.981
+          },
+          {
+            "selector": "#rules-left > table:nth-of-type(1) > thead:nth-of-type(1) > tr:nth-of-type(1) > th:nth-of-type(1)",
+            "text": "TỔNG NẠP",
+            "fontPx": 13.98,
+            "time": 30.79,
+            "seconds": 6.856
+          },
+          {
+            "selector": "#rules-left > table:nth-of-type(1) > thead:nth-of-type(1) > tr:nth-of-type(1) > th:nth-of-type(2)",
+            "text": "HỖ TRỢ 50%",
+            "fontPx": 13.98,
+            "time": 30.79,
+            "seconds": 6.856
+          },
+          {
+            "selector": "#rules-left > table:nth-of-type(1) > thead:nth-of-type(1) > tr:nth-of-type(1) > th:nth-of-type(3)",
+            "text": "TRUY THU",
+            "fontPx": 13.98,
+            "time": 30.79,
+            "seconds": 6.856
+          },
+          {
+            "selector": "#rules-canvas > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "GHI NHỚ TRƯỚC KHI ĐĂNG KÝ",
+            "fontPx": 14.7,
+            "time": 30.665,
+            "seconds": 6.981
+          },
+          {
+            "selector": "#rules-left > p:nth-of-type(1)",
+            "text": "Công ty hỗ trợ 50% · Tối đa 5 triệu/tháng",
+            "fontPx": 14.98,
+            "time": 30.79,
+            "seconds": 6.856
+          },
+          {
+            "selector": "#rules-note1 > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 16,
+            "time": 31.912,
+            "seconds": 5.734
+          },
+          {
+            "selector": "#rules-note2 > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 16,
+            "time": 34.28,
+            "seconds": 3.366
+          },
+          {
+            "selector": "#rules-note3 > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 16,
+            "time": 35.776,
+            "seconds": 1.87
+          },
+          {
+            "selector": "#rules-resend",
+            "text": "Gửi lại bill",
+            "fontPx": 16.38,
+            "time": 34.28,
+            "seconds": 3.366
+          },
+          {
+            "selector": "#rules-row0 > td:nth-of-type(1)",
+            "text": "1.000.000đ",
+            "fontPx": 17.98,
+            "time": 30.79,
+            "seconds": 6.856
+          },
+          {
+            "selector": "#rules-row0 > td:nth-of-type(2)",
+            "text": "500.000đ",
+            "fontPx": 17.98,
+            "time": 30.79,
+            "seconds": 6.856
+          },
+          {
+            "selector": "#rules-row0 > td:nth-of-type(3)",
+            "text": "500.000đ",
+            "fontPx": 17.98,
+            "time": 30.79,
+            "seconds": 6.856
+          },
+          {
+            "selector": "#rules-row1 > td:nth-of-type(1)",
+            "text": "2.000.000đ",
+            "fontPx": 17.98,
+            "time": 30.79,
+            "seconds": 6.856
+          },
+          {
+            "selector": "#rules-row1 > td:nth-of-type(2)",
+            "text": "1.000.000đ",
+            "fontPx": 17.98,
+            "time": 30.79,
+            "seconds": 6.856
+          },
+          {
+            "selector": "#rules-row1 > td:nth-of-type(3)",
+            "text": "1.000.000đ",
+            "fontPx": 17.98,
+            "time": 30.79,
+            "seconds": 6.856
+          },
+          {
+            "selector": "#rules-row2 > td:nth-of-type(1)",
+            "text": "3.000.000đ",
+            "fontPx": 18,
+            "time": 30.914,
+            "seconds": 6.732
+          },
+          {
+            "selector": "#rules-row2 > td:nth-of-type(2)",
+            "text": "1.500.000đ",
+            "fontPx": 18,
+            "time": 30.914,
+            "seconds": 6.732
+          },
+          {
+            "selector": "#rules-row2 > td:nth-of-type(3)",
+            "text": "1.500.000đ",
+            "fontPx": 18,
+            "time": 30.914,
+            "seconds": 6.732
+          },
+          {
+            "selector": "#rules-row3 > td:nth-of-type(1)",
+            "text": "4.000.000đ",
+            "fontPx": 18,
+            "time": 30.914,
+            "seconds": 6.732
+          },
+          {
+            "selector": "#rules-row3 > td:nth-of-type(2)",
+            "text": "2.000.000đ",
+            "fontPx": 18,
+            "time": 30.914,
+            "seconds": 6.732
+          },
+          {
+            "selector": "#rules-row3 > td:nth-of-type(3)",
+            "text": "2.000.000đ",
+            "fontPx": 18,
+            "time": 30.914,
+            "seconds": 6.732
+          },
+          {
+            "selector": "#rules-row4 > td:nth-of-type(1)",
+            "text": "5.000.000đ",
+            "fontPx": 18,
+            "time": 30.914,
+            "seconds": 6.732
+          },
+          {
+            "selector": "#rules-row4 > td:nth-of-type(2)",
+            "text": "2.500.000đ",
+            "fontPx": 18,
+            "time": 30.914,
+            "seconds": 6.732
+          },
+          {
+            "selector": "#rules-row4 > td:nth-of-type(3)",
+            "text": "2.500.000đ",
+            "fontPx": 18,
+            "time": 30.914,
+            "seconds": 6.732
+          },
+          {
+            "selector": "#rules-note1 > div:nth-of-type(1)",
+            "text": "Chưa gửi bill tháng trước→",
+            "fontPx": 18,
+            "time": 31.912,
+            "seconds": 5.734
+          },
+          {
+            "selector": "#rules-note1 > div:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "Khóa đăng ký tháng mới",
+            "fontPx": 18,
+            "time": 31.912,
+            "seconds": 5.734
+          },
+          {
+            "selector": "#rules-note2 > div:nth-of-type(1)",
+            "text": "Bill sai, Kế toán trả lại→ Bấm",
+            "fontPx": 18,
+            "time": 34.28,
+            "seconds": 3.366
+          },
+          {
+            "selector": "#rules-note3 > div:nth-of-type(1)",
+            "text": "Đợt đã khóa / nạp ngày khác→ Liên hệ",
+            "fontPx": 18,
+            "time": 35.776,
+            "seconds": 1.87
+          },
+          {
+            "selector": "#rules-note3 > div:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "Phòng Marketing /Giám đốc Kinh doanh",
+            "fontPx": 18,
+            "time": 35.776,
+            "seconds": 1.87
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Đợt đã khóa / nạp ngày khác → Liên hệ Phòng Marketing / G...\" (14 words) is on screen 1.93 s (±0.01 s), under its 3.53 s floor: hold it about 0.5 s + 0.3 s a word (4.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Đợt đã khóa / nạp ngày khác → Liên hệ Phòng Marketing / Giám đốc Kinh doanh",
+        "selector": "#rules-note3 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/rules.html",
+        "bbox": {
+          "x": 782.33,
+          "y": 489.81,
+          "width": 256.66999999999996,
+          "height": 80.58999999999997
+        },
+        "time": 35.706,
+        "words": 14,
+        "seconds": 1.932,
+        "floorSeconds": 3.525,
+        "measured": [
+          {
+            "time": 35.402,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.527,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.651,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.776,
+            "opacity": 0.86,
+            "heightPx": 81
+          },
+          {
+            "time": 35.901,
+            "opacity": 1,
+            "heightPx": 81
+          },
+          {
+            "time": 36.025,
+            "opacity": 1,
+            "heightPx": 81
+          },
+          {
+            "time": 36.15,
+            "opacity": 1,
+            "heightPx": 81
+          },
+          {
+            "time": 37.147,
+            "opacity": 1,
+            "heightPx": 81
+          },
+          {
+            "time": 37.272,
+            "opacity": 1,
+            "heightPx": 81
+          },
+          {
+            "time": 37.396,
+            "opacity": 1,
+            "heightPx": 81
+          },
+          {
+            "time": 37.521,
+            "opacity": 0.92,
+            "heightPx": 81
+          },
+          {
+            "time": 37.646,
+            "opacity": 0.47,
+            "heightPx": 83
+          },
+          {
+            "time": 37.77,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.895,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 19 px (2.6% of the 720 px short side, what a phone can read) and \"Phòng Marketing & Kế toán · SRT Đông Bắc\" renders at 17 px for 4.24 s: set reading text to at least 19 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Phòng Marketing & Kế toán · SRT Đông Bắc",
+        "selector": "#outro-credit",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 462.75,
+          "y": 591.23,
+          "width": 354.48,
+          "height": 22
+        },
+        "time": 37.895,
+        "times": [
+          37.895
+        ],
+        "fontPx": 17,
+        "floorPx": 19,
+        "seconds": 4.238,
+        "elements": [
+          {
+            "selector": "#outro-credit",
+            "text": "Phòng Marketing & Kế toán · SRT Đông Bắc",
+            "fontPx": 17,
+            "time": 37.895,
+            "seconds": 4.238
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"mkt.onefest.vn\" (3 words) is on screen 1.57 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "mkt.onefest.vn",
+        "selector": "#outro-cta",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 542.41,
+          "y": 481.76,
+          "width": 195.17999999999995,
+          "height": 33
+        },
+        "time": 40.567,
+        "words": 3,
+        "seconds": 1.57,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 40.264,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.388,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.513,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.637,
+            "opacity": 0.95,
+            "heightPx": 33
+          },
+          {
+            "time": 40.762,
+            "opacity": 1,
+            "heightPx": 33
+          },
+          {
+            "time": 40.887,
+            "opacity": 1,
+            "heightPx": 33
+          },
+          {
+            "time": 41.011,
+            "opacity": 1,
+            "heightPx": 33
+          },
+          {
+            "time": 41.759,
+            "opacity": 1,
+            "heightPx": 33
+          },
+          {
+            "time": 41.884,
+            "opacity": 1,
+            "heightPx": 33
+          },
+          {
+            "time": 42.009,
+            "opacity": 1,
+            "heightPx": 33
+          },
+          {
+            "time": 42.133,
+            "opacity": 1,
+            "heightPx": 33
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"Chốt deal mỏi tay!\" (4 words) is on screen 1.37 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "Chốt deal mỏi tay!",
+        "selector": "#outro-deal",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 521.11,
+          "y": 541.92,
+          "width": 237.76,
+          "height": 32.15999999999997
+        },
+        "time": 40.77,
+        "words": 4,
+        "seconds": 1.367,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 40.513,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.637,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.762,
+            "opacity": 0.38,
+            "heightPx": 11
+          },
+          {
+            "time": 40.887,
+            "opacity": 1,
+            "heightPx": 32
+          },
+          {
+            "time": 41.011,
+            "opacity": 1,
+            "heightPx": 31
+          },
+          {
+            "time": 41.136,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 41.261,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 41.759,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 41.884,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 42.009,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 42.133,
+            "opacity": 1,
+            "heightPx": 30
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 339
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "fca32411-9b6c-40dc-8548-ccded6d41bfe",
+    "revision": "c7196833-7474-499c-8134-1fc0ccca8709",
+    "report": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\outputs\\srt-hyperframes\\.hyperframes\\artifacts\\checks\\fca32411-9b6c-40dc-8548-ccded6d41bfe.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.102",
+    "latestVersion": "0.9.102",
+    "updateAvailable": false,
+    "checkedAt": "2026-11-27T03:46:12.709Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 2
+  }
+}

@@ -1,0 +1,3 @@
+export const routes={home:'/',workspace:'/studio',saas:'/skills/saas',land:'/skills/land',threads:'/sounds/threads',earshot:'/sounds/earshot',subtitles:'/tools/subtitles',mixer:'/tools/mixer',hyperframes:'/tools/hyperframes'};
+export const routeNames={home:'Thư viện skill',workspace:'Tổng quan & tác vụ',saas:'SaaS Animation',land:'Vẽ lô bất động sản',threads:'SFX Threads',earshot:'Thư viện Earshot',subtitles:'Sub & dịch phụ đề',mixer:'Timeline âm thanh',hyperframes:'HyperFrames Studio'};
+export function routeId(path){return Object.keys(routes).find(id=>routes[id]===(path.replace(/\/$/,'')||'/'))||'home'}

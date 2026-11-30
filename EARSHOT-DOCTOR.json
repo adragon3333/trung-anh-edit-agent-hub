@@ -1,0 +1,116 @@
+{
+ "earshot": "1.0.0",
+ "python": "3.12.15",
+ "earshot_home": "C:\\Users\\Admin\\.cache\\earshot",
+ "threads": 4,
+ "precision": "bf16",
+ "clap_model": "laion/larger_clap_general",
+ "ast_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+ "packages": {
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "soundfile": "0.14.0",
+  "soxr": "1.2.0",
+  "numba": "0.68.1",
+  "librosa": "not installed (pip install \"librosa>=0.10\" (the measure extra))",
+  "PIL": "13.0.0",
+  "matplotlib": "not installed (pip install \"matplotlib>=3.8\" \"pillow>=10\" (the images extra))",
+  "torch": "not installed (pip install \"torch>=2.6\" \"transformers>=4.40\" \"librosa>=0.10\" (the listen extra; or: pip install \"earshot[listen] @ git+https://github.com/Leonxlnx/earshot\"))",
+  "transformers": "not installed (pip install \"torch>=2.6\" \"transformers>=4.40\" \"librosa>=0.10\" (the listen extra; or: pip install \"earshot[listen] @ git+https://github.com/Leonxlnx/earshot\"))",
+  "mcp": "not installed (pip install \"mcp>=2\" (the mcp extra))",
+  "requests": "2.34.2"
+ },
+ "extras": {
+  "listen": false,
+  "measure": false,
+  "images": false,
+  "mcp": false,
+  "llm": true
+ },
+ "ffmpeg": "C:\\vonia\\bin\\ffmpeg.EXE",
+ "ffprobe": "MISSING",
+ "torch_cuda_used": false,
+ "offline": null,
+ "models": {
+  "laion/larger_clap_general": {
+   "revision": "16c8cc3159a3c8a31e8ff5ef1f66b0d9ab3667db",
+   "cached": "missing",
+   "loads": null,
+   "weights": "model.safetensors",
+   "snapshot": null,
+   "missing": [
+    "config.json",
+    "preprocessor_config.json",
+    "merges.txt",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "vocab.json",
+    "model.safetensors"
+   ]
+  },
+  "MIT/ast-finetuned-audioset-10-10-0.4593": {
+   "revision": "f826b80d28226b62986cc218e5cec390b1096902",
+   "cached": "missing",
+   "loads": null,
+   "weights": "model.safetensors",
+   "snapshot": null,
+   "missing": [
+    "config.json",
+    "preprocessor_config.json",
+    "model.safetensors"
+   ]
+  }
+ },
+ "models_cached": {
+  "laion/larger_clap_general": false,
+  "MIT/ast-finetuned-audioset-10-10-0.4593": false
+ },
+ "llm_keys_present": {
+  "GEMINI_API_KEY": false,
+  "GOOGLE_API_KEY": false
+ },
+ "data_files": {
+  "vocab.json": true,
+  "vocab_stats.json": true,
+  "realness_model.json": true,
+  "launch_profile.json": true
+ },
+ "bank": {
+  "version": "forge_v2r6+forge04r1+fit1+pluck1",
+  "sounds": 252,
+  "types": {
+   "forge": 237,
+   "fit": 15
+  },
+  "pluck": 3,
+  "files": [
+   {
+    "file": "forge_v2.json",
+    "entries": 183
+   },
+   {
+    "file": "forge04.json",
+    "entries": 51
+   },
+   {
+    "file": "fit.json",
+    "entries": 15
+   },
+   {
+    "file": "pluck.json",
+    "entries": 3
+   }
+  ],
+  "extra": []
+ },
+ "recipes": {
+  "cookbook": 99,
+  "sketches": 40
+ },
+ "problems": [],
+ "notes": [
+  "Making sounds works; listening to them (describe, match, compare, timeline, critique, make with listen) needs the models' packages: pip install \"torch>=2.6\" \"transformers>=4.40\" \"librosa>=0.10\" (the listen extra; or: pip install \"earshot[listen] @ git+https://github.com/Leonxlnx/earshot\")."
+ ],
+ "summary": "earshot 1.0.0. Sound bank forge_v2r6+forge04r1+fit1+pluck1: 252 sounds (234 forge, 3 plucks, 15 fitted from CC0 recordings). Cookbook: 99 recipes built from the catalogue's parts (59 answer requests, 40 sketches; `earshot recipe --list`). earshot looks healthy. Making sounds works; listening to them (describe, match, compare, timeline, critique, make with listen) needs the models' packages: pip install \"torch>=2.6\" \"transformers>=4.40\" \"librosa>=0.10\" (the listen extra; or: pip install \"earshot[listen] @ git+https://github.com/Leonxlnx/earshot\")."
+}

@@ -1,0 +1,47 @@
+GHI CHÚ DỰNG — KHÔNG ĐƯA PHẦN NÀY VÀO VOICE
+
+Nguồn: C:/Users/Admin/Videos/2026-11-27 15-21-43.mp4
+Thông số: 1920x1080, 30fps, 594.333 giây.
+Đã xem contact sheet lấy mẫu mỗi 15 giây và các frame chi tiết tại các thao tác quan trọng. Không coi đây là kiểm duyệt realtime toàn bộ 9m54s.
+
+Các khoảng dưới đây là mốc tìm cảnh trong video gốc, chưa phải timecode bản dựng cuối:
+00:00–00:20: website, wp-admin, màn hình đăng nhập và dashboard.
+00:20–01:50: Posts / Add Post, định dạng nội dung, ảnh, danh mục, Featured image, Publish.
+01:50–03:20: Products / Add new product, tên và mô tả dài, Simple product và giá.
+03:20–04:55: Variable product; Attributes / Pack size; giá trị 1 Bag | 2 Bag | 3 Bag; Variations; Bulk actions / Set regular prices / Set sale prices.
+04:55–06:20: mô tả ngắn, ảnh, gallery, danh mục, BYUS Coffee details, Publish và xem sản phẩm ngoài website.
+06:20–06:55: mở lại danh sách/sản phẩm để chỉnh sửa. Có thể rút ngắn nếu lặp thao tác đã giải thích.
+06:55–09:05: trang chủ, Edit Page / Edit with UX Builder, banner / Change media, chỉnh text, Apply / Update.
+09:05–09:54: WooCommerce / Settings / Shipping, Philippines, Standard delivery / Cost, Zone regions.
+
+Điểm cần nhấn khi dựng:
+- Zoom vào đường dẫn quản trị và nút Log In; che tài khoản/autofill nếu có trong bản xuất.
+- Khoanh đỏ Posts, Add Post, các nút B/I, Add Media, biểu tượng sửa/căn ảnh.
+- Zoom sang cột phải để nhấn Categories, Featured image và Publish. Không gọi đây là cột trái.
+- Nhấn sự khác nhau giữa Product description và Product short description.
+- Dừng nhịp ngắn ở Simple product / Variable product.
+- Phóng to ký tự | và ô Used for variations; dùng callout “Mỗi lựa chọn cách nhau bằng dấu |”.
+- Nhấn Save attributes trước Variations, rồi giá và Save changes.
+- Video có thao tác Bulk actions / Set regular prices và Set sale prices. Hướng dẫn giá riêng là nhánh giải thích; nếu muốn minh họa đủ cần giữ/có cảnh mở Edit của một biến thể.
+- Không làm người xem hiểu ảnh trong bài = Featured image, hoặc Product image = Product gallery.
+- Origin / Processing method / Tasting notes / Brewing guide là trường riêng của website này.
+- Zoom Edit Page / Edit with UX Builder, Change media, OK, Apply và Update theo từng lời đọc.
+- Khoanh đỏ WooCommerce / Settings / Shipping, đúng dòng Philippines và Standard delivery.
+- Giá trị 150 là Cost trong cấu hình tại thời điểm quay; không mô tả đây là mặc định chung của WooCommerce.
+- Zone regions chọn thêm nơi nào thì cùng cấu hình vùng được áp dụng nơi đó. Phí khác nhau cần vùng riêng; phạm vi quốc gia được phép bán/giao còn liên quan Settings / General.
+- Cắt cửa sổ OBS đầu clip, đoạn cửa sổ chat che màn hình khoảng 02:10–02:25 và các khoảng chờ/gõ/chuyển tab dư.
+- Crop/che thanh “ChatGPT started debugging this browser” nếu không thuộc nội dung hướng dẫn.
+
+Các bước bổ sung trong lời đọc nhưng chưa có cảnh minh họa đầy đủ ở nguồn: kiểm tra quốc gia được phép bán/giao tại General; thử địa chỉ ở checkout. Có thể dùng callout ngắn hoặc quay bổ sung khi dựng, không trình bày như cảnh đã có.
+
+Âm thanh / sub cho bước sau:
+- Người dùng tạo voice trước. Lấy file voice cuối làm đồng hồ cho cảnh, zoom, khoanh đỏ và sub từng từ.
+- Không chia đều thời gian theo số từ rồi coi là khớp audio.
+- SFX, BGM, voice là ba lớp độc lập; không bỏ SFX khi người dùng chỉ yêu cầu không BGM.
+- Thời lượng cuối xác định sau khi có voice; không ép lời đọc vào thời lượng screen recording có nhiều đoạn chờ.
+
+Đối chiếu kỹ thuật:
+https://woocommerce.com/document/variable-product/
+https://woocommerce.com/document/managing-product-taxonomies/
+https://woocommerce.com/document/setting-up-shipping-zones/
+https://woocommerce.com/document/before-you-start/

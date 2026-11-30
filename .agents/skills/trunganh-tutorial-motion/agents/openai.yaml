@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trung Anh — Tutorial Motion"
+  short_description: "Dựng hướng dẫn UI vui, zoom rõ và SFX theo thao tác"
+  default_prompt: "Dùng $trunganh-tutorial-motion để dựng video hướng dẫn theo phong cách tham chiếu, đồng bộ chuyển động, phụ đề và SFX với voice."

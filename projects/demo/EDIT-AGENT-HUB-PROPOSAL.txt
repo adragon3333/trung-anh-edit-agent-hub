@@ -1,0 +1,58 @@
+ĐỀ XUẤT DUYỆT PHẠM VI — LOCAL EDIT AGENT HUB
+Ngày kiểm kê: 30/11/2026. Chưa bắt đầu tạo project website.
+
+MỤC TIÊU
+Website localhost làm trung tâm các workflow edit video cho agent: xem demo, tìm skill, chuẩn bị brief, chọn file, tái sử dụng SFX/subtitle, theo dõi render và xuất project. Không chỉ bày các file SKILL.md rồi giả lập nút chạy.
+
+GIAO DIỆN THAM CHIẾU
+https://editornghiepdu.vn/
+Đã xem trực tiếp trang chủ: header viên thuốc nền trắng, ô tìm kiếm rộng, nút cam, nền kem, hero carousel có thẻ demo giữa lớn và các thẻ hai bên nghiêng, khu tên/description/CTA dưới demo, các hàng skill dạng thẻ, danh mục và mục hướng dẫn.
+Định hướng: tái hiện sát bố cục, tỷ lệ, nhịp spacing, carousel và cách trình bày cho thư viện riêng của người dùng. Tên/logo/nội dung/demo dùng của dự án này. Không đưa giá CUTO, lượt tải, huy hiệu xác minh giả vào thư viện cá nhân. Danh mục skill + trang workspace thực thi là hai lớp riêng.
+
+4 NHÓM CHÍNH NGƯỜI DÙNG YÊU CẦU
+1. SaaS Motion / HyperFrames
+Nguồn: hyperframes, hyperframes-cli, hyperframes-registry, media-use tại C:/Users/Admin/.codex/skills.
+Đã có bằng chứng render thực tế ở chat này: UI demo, counter, con trỏ/click, zoom-blur, toast, SFX; HTML/CSS/GSAP→Chromium→FFmpeg→MP4.
+Đưa lên UI: demo có sẵn, chọn tỷ lệ/thời lượng, logo/palette, brief, voice tùy chọn, chỉnh scene, render và tải source.
+
+2. Vẽ lô bất động sản
+Nguồn mới: C:/Users/Admin/Downloads/ve-lo-bds.zip → editvelobds.
+Đã đọc SKILL.md và toàn bộ ba references. ZIP gồm scaffold overlay, tài liệu tracking homography/optical flow, reveal viền kiểu Saber, fill, nhãn diện tích/giá, tối vùng ngoài, font Việt, QC.
+Chưa cài editvelobds vào thư mục skills và chưa chạy demo mới. Scaffold có track rỗng, không phải app auto-tracking sẵn.
+UI cần: chọn video flycam + frame mốc, đánh các điểm ranh, thứ tự đỉnh, diện tích/nhãn do người dùng cung cấp, theo dõi tracking và sửa anchor. Không tự suy ra ranh pháp lý/diện tích từ ảnh.
+
+3. Kho SFX từ ThreadViral
+Repo: C:/Users/Admin/Documents/Codex/2026-11-04/https-github-com-tamhihihi-threadviral-ver2/work/repo-b
+Manifest: assets/library/resources-manifest.json. Đã kiểm tra tồn tại 134/134 file sound_effect, khoảng 1.87 MiB; nhiều file thực tế nằm trong source/_thumb-cache/preview/, không phải folder sound rỗng.
+UI: nghe thử, waveform/duration, tìm/lọc whoosh/pop/click/ting/meme, yêu thích, gắn cue ms, volume, mixer SFX/BGM/voice tách riêng.
+Giữ metadata nguồn và variant preview. Có file không đồng nghĩa đã xác minh quyền dùng thương mại; không dán nhãn miễn phí bản quyền tự động. Khi cần chất lượng master cho phép nhập file riêng.
+
+4. Sub tự động và dịch sub
+Nguồn: ThreadViral tvcore/tts.py, procedural.py, subtitle_styles.py, studio/subtitles.js, 18 preset trong studio/subtitle-presets.json; media-use/hyperframes captions; local faster-whisper multilingual small đã chạy trước.
+Tách hai tác vụ: (a) nhận dạng voice và chạy karaoke theo từ; (b) dịch transcript/sub sang ngôn ngữ khác, giữ mốc theo câu/cụm.
+Edge TTS có WordBoundary thực. Voice ngoài như ElevenLabs cần nhận dạng/align lại theo file cuối. Có nhánh fallback chia đều từ và preview elapsed/duration trong mã Threads; không dùng làm bằng chứng khớp voice.
+gtavi-clips có translate.py/GoogleTranslator, nhưng dịch từng câu rồi chia đều thời lượng các từ dịch. Chỉ lấy phần dùng được; không quảng cáo word-sync chính xác ở ngôn ngữ dịch. Không mang hashtag/giao diện GTA vào hub.
+UI: upload video/voice, chọn ngôn ngữ, sửa transcript từng từ và timeline, 18 style, active-word highlight/single/mixed, xuất SRT/VTT/ASS/JSON và burn-in MP4. Dịch có provider/API cần cấu hình, chưa kiểm tra dịch runtime trong lần kiểm kê này.
+
+NHÓM BỔ SUNG ĐỀ XUẤT
+5. Tutorial Editor: video quay màn hình + voice, bỏ thời gian chờ, zoom/pan, khoanh đỏ, che tài khoản/chat, sub theo voice. Đây là workflow từ dự án BYUS đang bàn, chưa có bản dựng BYUS hoàn chỉnh; cần đóng gói thành module thật.
+6. Talking-head / Typography BĐS: ocean-city-hook đã cài và trùng zip typo-bds trước; chữ đậm + viết tay, shadow mềm, zoom theo từ nhấn, face lock. Phần Adobe/plugin cần kiểm tra môi trường, không tuyên bố chạy chỉ vì có JSX. Quy tắc SFX riêng của skill phải giữ theo từng workflow.
+7. Video quảng cáo dọc: viet-ad-video/Remotion. Là skill riêng, palette/example phải thay theo brand hiện tại.
+8. Cắt clip/reframe: lấy phần local moments/cut trong gtavi-clips; tùy chọn giai đoạn sau, bỏ phần tìm chiến dịch/đăng mạng xã hội.
+9. Media Library bổ trợ từ manifest Threads: 453 sticker, 356 ảnh nền, 32 video nền, 53 font, 39 BGM, 10 poster, 35 voice preview. Tất cả các đường dẫn manifest tồn tại. Voice preview chỉ là mẫu âm thanh, không phải model TTS. Các media A/V phần lớn preview, phải hiển thị đúng nguồn/giới hạn.
+
+PHẦN HẠ TẦNG DÙNG CHUNG
+- Danh mục skill + trang chi tiết: demo, input yêu cầu, khả năng thật, trạng thái runtime, tài liệu/prompt, bản ZIP.
+- Workspace dự án: tệp đầu vào, brief, transcript, scene timeline, điểm zoom/callout/cue, preview, render queue/log/cancel/retry.
+- Chọn riêng bật/tắt/giữ/xuất stem cho voice, SFX, BGM. Đặc biệt “không nhạc nền” vẫn giữ SFX.
+- Chọn agent/provider Codex/Gemini theo connector thực có. Copy prompt và đóng gói handoff hoạt động độc lập; nút Run cần backend/worker thật, không giả định trình duyệt có thể tự chạy SKILL.md hay tự truy cập session Codex.
+- Local backend phục vụ file/audio và xử lý FFmpeg, nhận dạng giọng nói, tracking; frontend giữ task/asset IDs. Chạy localhost, không publish.
+- Render QA: metadata/duration/fps/audio, decode full, keyframes, sync đầu/giữa/cuối, cảnh báo thiếu asset, không hứa đã nghe nếu chỉ đo.
+
+ĐỀ XUẤT THỨ TỰ LÀM
+Giai đoạn 1: nền UI sát reference + 4 nhóm yêu cầu + thư viện tài nguyên + workspace/queue và adapters nền tảng. Ưu tiên chạy thử end-to-end phụ đề/SFX và tái mở dự án SaaS mẫu. Vẽ lô có màn hình đánh ranh và kiểm tra tracking, không chỉ trang giới thiệu.
+Giai đoạn 2: Tutorial Editor, talking-head/face lock, quảng cáo dọc, cắt clip. Chỉ nhận các nhóm này khi người dùng duyệt.
+Thông tin cần duyệt: chọn 4 nhóm lõi hay thêm nhóm bổ sung nào; ưu tiên thư viện để agent dùng hay website có nút thao tác/render trực tiếp. Đề xuất website có thao tác/render trực tiếp bằng backend local; agent là lớp điều phối.
+
+GIỚI HẠN KIỂM KÊ
+Lần này chỉ đọc/kiểm tra tài nguyên, chưa sửa source Threads, chưa cài zip mới, chưa code website và chưa khởi chạy project mới. Số lượng file xác minh theo đường dẫn manifest, chưa audit hash/chất lượng/license từng asset và chưa nghe 134 SFX.

@@ -1,0 +1,195 @@
+{
+  "runtime": {
+    "version": "0.9.102",
+    "cli": true,
+    "node": true,
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "license": "Apache-2.0",
+    "repoPath": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\outputs\\trung-anh-edit-agent-hub-git\\vendor\\hyperframes-source.json",
+    "projectRoot": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\outputs\\trung-anh-edit-agent-hub-git\\data\\hyperframes\\projects",
+    "blocks": 210,
+    "components": 238,
+    "templates": 9
+  },
+  "templates": 9,
+  "items": 448,
+  "studioUrl": "http://127.0.0.1:64725/#project/a4de053176cb",
+  "project": "a4de053176cb",
+  "importedProject": "0d42a506481f",
+  "renderDuration": "10.000000",
+  "fullDecode": "passed",
+  "jobs": [
+    {
+      "id": "ec5e49abba74",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796034576.2161183,
+      "result": {
+        "files": [],
+        "project": {
+          "id": "a4de053176cb",
+          "name": "Trung Anh — HyperFrames QA",
+          "template": "blank",
+          "created": 1796034592.4847758,
+          "root": ".",
+          "brief": "Runtime integration smoke test"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    },
+    {
+      "id": "f21e55b6f1f3",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796034593.3546453,
+      "result": {
+        "files": [
+          {
+            "name": "preview.log",
+            "url": "/files/f21e55b6f1f3/preview.log",
+            "id": "f21e55b6f1f3/preview.log"
+          }
+        ],
+        "project": {
+          "id": "a4de053176cb",
+          "name": "Trung Anh — HyperFrames QA",
+          "template": "blank",
+          "created": 1796034592.4847758,
+          "root": ".",
+          "brief": "Runtime integration smoke test",
+          "port": 64725,
+          "previewUrl": "http://127.0.0.1:64725/#project/a4de053176cb"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    },
+    {
+      "id": "d77576c8833a",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796034597.3756137,
+      "result": {
+        "files": [
+          {
+            "name": "check.json",
+            "url": "/files/d77576c8833a/check.json",
+            "id": "d77576c8833a/check.json"
+          }
+        ],
+        "project": {
+          "id": "a4de053176cb",
+          "name": "Trung Anh — HyperFrames QA",
+          "template": "blank",
+          "created": 1796034592.4847758,
+          "root": ".",
+          "brief": "Runtime integration smoke test",
+          "port": 64725,
+          "previewUrl": "http://127.0.0.1:64725/#project/a4de053176cb"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    },
+    {
+      "id": "4f235b4d8ecb",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796034605.4128933,
+      "result": {
+        "files": [
+          {
+            "name": "result.mp4",
+            "url": "/files/4f235b4d8ecb/result.mp4",
+            "id": "4f235b4d8ecb/result.mp4"
+          },
+          {
+            "name": "check.json",
+            "url": "/files/4f235b4d8ecb/check.json",
+            "id": "4f235b4d8ecb/check.json"
+          },
+          {
+            "name": "probe.json",
+            "url": "/files/4f235b4d8ecb/probe.json",
+            "id": "4f235b4d8ecb/probe.json"
+          }
+        ],
+        "project": {
+          "id": "a4de053176cb",
+          "name": "Trung Anh — HyperFrames QA",
+          "template": "blank",
+          "created": 1796034592.4847758,
+          "root": ".",
+          "brief": "Runtime integration smoke test",
+          "port": 64725,
+          "previewUrl": "http://127.0.0.1:64725/#project/a4de053176cb"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    },
+    {
+      "id": "e23fcf9a728b",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796034656.8665564,
+      "result": {
+        "files": [
+          {
+            "name": "hyperframes-project.zip",
+            "url": "/files/e23fcf9a728b/hyperframes-project.zip",
+            "id": "e23fcf9a728b/hyperframes-project.zip"
+          }
+        ],
+        "project": {
+          "id": "a4de053176cb",
+          "name": "Trung Anh — HyperFrames QA",
+          "template": "blank",
+          "created": 1796034592.4847758,
+          "root": ".",
+          "brief": "Runtime integration smoke test",
+          "port": 64725,
+          "previewUrl": "http://127.0.0.1:64725/#project/a4de053176cb"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    },
+    {
+      "id": "3e3bfd18b8ee",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796034657.8906453,
+      "result": {
+        "files": [],
+        "project": {
+          "id": "0d42a506481f",
+          "name": "QA Imported HyperFrames",
+          "template": "import",
+          "created": 1796034658.5256815,
+          "root": "source"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    },
+    {
+      "id": "53487707fffe",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796034658.9000685,
+      "result": {
+        "files": [
+          {
+            "name": "add.json",
+            "url": "/files/53487707fffe/add.json",
+            "id": "53487707fffe/add.json"
+          }
+        ],
+        "project": {
+          "id": "0d42a506481f",
+          "name": "QA Imported HyperFrames",
+          "template": "import",
+          "created": 1796034658.5256815,
+          "root": "source"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    }
+  ]
+}

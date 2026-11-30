@@ -1,0 +1,25 @@
+{
+  "catalog": 922,
+  "domains": {
+    "ui": 365,
+    "motion": 799,
+    "game": 654,
+    "ambience": 47,
+    "music": 113
+  },
+  "generated_ids": [
+    "success/rise",
+    "tick/wood",
+    "pad/warm",
+    "kick/soft"
+  ],
+  "job_ids": [
+    "e2a54db356a8",
+    "4881df5b13d0",
+    "f398e1f12a76",
+    "ed178517dc13"
+  ],
+  "exact_id_generation": "passed",
+  "wav_range_and_source_separation": "passed",
+  "invalid_id": "rejected"
+}

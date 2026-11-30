@@ -1,0 +1,2099 @@
+{
+  "sampleRate": 48000,
+  "durationMs": 40000,
+  "provenance": "Extracted by executing the actual scene GSAP scripts against a recording timeline.",
+  "music": {
+    "file": "assets/sfx/bgm.wav",
+    "gainDb": -19,
+    "fadeInMs": 1100,
+    "fadeOutMs": 2100
+  },
+  "voice": null,
+  "limiter": {
+    "ceilingDbTP": -2,
+    "lookaheadMs": 5,
+    "autoMakeup": false
+  },
+  "cues": [
+    {
+      "id": "sfx-001",
+      "kind": "paper",
+      "timeMs": 150,
+      "action": "Paper card arrival",
+      "selector": "#hook-calendar",
+      "gainDb": -6,
+      "file": "assets/sfx/paper.wav"
+    },
+    {
+      "id": "sfx-002",
+      "kind": "paper",
+      "timeMs": 450,
+      "action": "Paper card arrival",
+      "selector": "#hook-note",
+      "gainDb": -6,
+      "file": "assets/sfx/paper.wav"
+    },
+    {
+      "id": "sfx-003",
+      "kind": "pop",
+      "timeMs": 1800,
+      "action": "Title / logo / control arrival",
+      "selector": "#hook-payoff",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-004",
+      "kind": "paper",
+      "timeMs": 2050,
+      "action": "Paper card arrival",
+      "selector": "#hook-warning",
+      "gainDb": -6,
+      "file": "assets/sfx/paper.wav"
+    },
+    {
+      "id": "sfx-005",
+      "kind": "whoosh",
+      "timeMs": 4500,
+      "action": "Zoom-blur cross dissolve",
+      "selector": "#hook-canvas",
+      "gainDb": -6,
+      "file": "assets/sfx/whoosh.wav"
+    },
+    {
+      "id": "sfx-006",
+      "kind": "pop",
+      "timeMs": 4620,
+      "action": "Title / logo / control arrival",
+      "selector": "#brand-mark",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-007",
+      "kind": "pop",
+      "timeMs": 4850,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#brand-pill1",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-008",
+      "kind": "pop",
+      "timeMs": 4930,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#brand-pill2",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-009",
+      "kind": "pop",
+      "timeMs": 5010,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#brand-pill3",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-010",
+      "kind": "pop",
+      "timeMs": 5090,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#brand-pill4",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-011",
+      "kind": "pop",
+      "timeMs": 5100,
+      "action": "Title / logo / control arrival",
+      "selector": "#brand-entry",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-012",
+      "kind": "click",
+      "timeMs": 7000,
+      "action": "Cursor click",
+      "selector": "#brand-nav",
+      "gainDb": -4.5,
+      "file": "assets/sfx/click.wav"
+    },
+    {
+      "id": "sfx-013",
+      "kind": "whoosh",
+      "timeMs": 8000,
+      "action": "Zoom-blur cross dissolve",
+      "selector": "#brand-canvas",
+      "gainDb": -6,
+      "file": "assets/sfx/whoosh.wav"
+    },
+    {
+      "id": "sfx-014",
+      "kind": "pop",
+      "timeMs": 8300,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#register-f1",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-015",
+      "kind": "pop",
+      "timeMs": 8650,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#register-f2",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-016",
+      "kind": "pop",
+      "timeMs": 9000,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#register-f3",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-017",
+      "kind": "click",
+      "timeMs": 10050,
+      "action": "Cursor click",
+      "selector": "#register-month",
+      "gainDb": -4.5,
+      "file": "assets/sfx/click.wav"
+    },
+    {
+      "id": "sfx-018",
+      "kind": "paper",
+      "timeMs": 12500,
+      "action": "UI panel arrival",
+      "selector": "#register-calc",
+      "gainDb": -6,
+      "file": "assets/sfx/paper.wav"
+    },
+    {
+      "id": "sfx-019",
+      "kind": "click",
+      "timeMs": 13300,
+      "action": "Cursor click",
+      "selector": "#register-amount",
+      "gainDb": -4.5,
+      "file": "assets/sfx/click.wav"
+    },
+    {
+      "id": "sfx-020",
+      "kind": "pop",
+      "timeMs": 13450,
+      "action": "Counter tick",
+      "selector": "counter-value",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-021",
+      "kind": "pop",
+      "timeMs": 13600,
+      "action": "Counter tick",
+      "selector": "counter-value",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-022",
+      "kind": "pop",
+      "timeMs": 13750,
+      "action": "Counter tick",
+      "selector": "counter-value",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-023",
+      "kind": "pop",
+      "timeMs": 13900,
+      "action": "Counter tick",
+      "selector": "counter-value",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-024",
+      "kind": "pop",
+      "timeMs": 14050,
+      "action": "Counter tick",
+      "selector": "counter-value",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-025",
+      "kind": "pop",
+      "timeMs": 14200,
+      "action": "Counter tick",
+      "selector": "counter-value",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-026",
+      "kind": "pop",
+      "timeMs": 14350,
+      "action": "Counter tick",
+      "selector": "counter-value",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-027",
+      "kind": "pop",
+      "timeMs": 14500,
+      "action": "Counter tick",
+      "selector": "counter-value",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-028",
+      "kind": "pop",
+      "timeMs": 16100,
+      "action": "Title / logo / control arrival",
+      "selector": "#register-sendrow",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-029",
+      "kind": "click",
+      "timeMs": 17000,
+      "action": "Cursor click",
+      "selector": "#register-send",
+      "gainDb": -4.5,
+      "file": "assets/sfx/click.wav"
+    },
+    {
+      "id": "sfx-030",
+      "kind": "ting",
+      "timeMs": 17250,
+      "action": "Success badge / toast",
+      "selector": "#register-loaded",
+      "gainDb": -4.5,
+      "file": "assets/sfx/ting.wav"
+    },
+    {
+      "id": "sfx-031",
+      "kind": "whoosh",
+      "timeMs": 19000,
+      "action": "Zoom-blur cross dissolve",
+      "selector": "#register-canvas",
+      "gainDb": -6,
+      "file": "assets/sfx/whoosh.wav"
+    },
+    {
+      "id": "sfx-032",
+      "kind": "pop",
+      "timeMs": 19250,
+      "action": "Title / logo / control arrival",
+      "selector": "#repay-history",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-033",
+      "kind": "click",
+      "timeMs": 21100,
+      "action": "Cursor click",
+      "selector": "#repay-open",
+      "gainDb": -4.5,
+      "file": "assets/sfx/click.wav"
+    },
+    {
+      "id": "sfx-034",
+      "kind": "paper",
+      "timeMs": 22000,
+      "action": "UI panel arrival",
+      "selector": "#repay-qr",
+      "gainDb": -6,
+      "file": "assets/sfx/paper.wav"
+    },
+    {
+      "id": "sfx-035",
+      "kind": "click",
+      "timeMs": 23550,
+      "action": "Cursor click",
+      "selector": "#repay-copy",
+      "gainDb": -4.5,
+      "file": "assets/sfx/click.wav"
+    },
+    {
+      "id": "sfx-036",
+      "kind": "ting",
+      "timeMs": 23650,
+      "action": "Success badge / toast",
+      "selector": "#repay-copied",
+      "gainDb": -4.5,
+      "file": "assets/sfx/ting.wav"
+    },
+    {
+      "id": "sfx-037",
+      "kind": "paper",
+      "timeMs": 26500,
+      "action": "UI panel arrival",
+      "selector": "#repay-bill",
+      "gainDb": -6,
+      "file": "assets/sfx/paper.wav"
+    },
+    {
+      "id": "sfx-038",
+      "kind": "click",
+      "timeMs": 28300,
+      "action": "Cursor click",
+      "selector": "#repay-send",
+      "gainDb": -4.5,
+      "file": "assets/sfx/click.wav"
+    },
+    {
+      "id": "sfx-039",
+      "kind": "pop",
+      "timeMs": 28500,
+      "action": "Bill submitted badge",
+      "selector": "#repay-status",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-040",
+      "kind": "pop",
+      "timeMs": 28650,
+      "action": "Title / logo / control arrival",
+      "selector": "#repay-accounting",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-041",
+      "kind": "ting",
+      "timeMs": 28650,
+      "action": "Success badge / toast",
+      "selector": "#repay-unlock",
+      "gainDb": -4.5,
+      "file": "assets/sfx/ting.wav"
+    },
+    {
+      "id": "sfx-042",
+      "kind": "whoosh",
+      "timeMs": 31000,
+      "action": "Zoom-blur cross dissolve",
+      "selector": "#repay-canvas",
+      "gainDb": -6,
+      "file": "assets/sfx/whoosh.wav"
+    },
+    {
+      "id": "sfx-043",
+      "kind": "paper",
+      "timeMs": 31150,
+      "action": "UI panel arrival",
+      "selector": "#rules-left",
+      "gainDb": -6,
+      "file": "assets/sfx/paper.wav"
+    },
+    {
+      "id": "sfx-044",
+      "kind": "paper",
+      "timeMs": 31220,
+      "action": "UI panel arrival",
+      "selector": "#rules-right",
+      "gainDb": -6,
+      "file": "assets/sfx/paper.wav"
+    },
+    {
+      "id": "sfx-045",
+      "kind": "pop",
+      "timeMs": 31500,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#rules-row0",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-046",
+      "kind": "pop",
+      "timeMs": 31550,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#rules-row1",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-047",
+      "kind": "pop",
+      "timeMs": 31550,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#rules-note1",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-048",
+      "kind": "pop",
+      "timeMs": 31600,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#rules-row2",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-049",
+      "kind": "pop",
+      "timeMs": 31650,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#rules-row3",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-050",
+      "kind": "pop",
+      "timeMs": 31700,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#rules-row4",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-051",
+      "kind": "pop",
+      "timeMs": 31750,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#rules-note2",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-052",
+      "kind": "pop",
+      "timeMs": 31950,
+      "action": "Pill / form / staggered row arrival",
+      "selector": "#rules-note3",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-053",
+      "kind": "whoosh",
+      "timeMs": 36000,
+      "action": "Zoom-blur cross dissolve",
+      "selector": "#rules-canvas",
+      "gainDb": -6,
+      "file": "assets/sfx/whoosh.wav"
+    },
+    {
+      "id": "sfx-054",
+      "kind": "pop",
+      "timeMs": 36150,
+      "action": "Title / logo / control arrival",
+      "selector": "#outro-mark",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-055",
+      "kind": "pop",
+      "timeMs": 36350,
+      "action": "Title / logo / control arrival",
+      "selector": "#outro-line1",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-056",
+      "kind": "pop",
+      "timeMs": 36550,
+      "action": "Title / logo / control arrival",
+      "selector": "#outro-line2",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-057",
+      "kind": "pop",
+      "timeMs": 36800,
+      "action": "Title / logo / control arrival",
+      "selector": "#outro-cta",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    },
+    {
+      "id": "sfx-058",
+      "kind": "pop",
+      "timeMs": 37000,
+      "action": "Title / logo / control arrival",
+      "selector": "#outro-credit",
+      "gainDb": -6,
+      "file": "assets/sfx/pop.wav"
+    }
+  ],
+  "visuals": [
+    {
+      "scene": "hook",
+      "source": "compositions/hook.html",
+      "selector": "#hook-title",
+      "type": "fromTo",
+      "startMs": 0,
+      "durationMs": 550,
+      "from": {
+        "opacity": 1,
+        "y": 20
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.55,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "hook",
+      "source": "compositions/hook.html",
+      "selector": "#hook-calendar",
+      "type": "fromTo",
+      "startMs": 150,
+      "durationMs": 650,
+      "from": {
+        "opacity": 0,
+        "y": 35,
+        "rotation": 7
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "rotation": 3,
+        "duration": 0.65,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "hook",
+      "source": "compositions/hook.html",
+      "selector": "#hook-note",
+      "type": "fromTo",
+      "startMs": 450,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": -20,
+        "rotation": -5
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "rotation": -2,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "hook",
+      "source": "compositions/hook.html",
+      "selector": "#hook-payoff",
+      "type": "fromTo",
+      "startMs": 1800,
+      "durationMs": 550,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.55,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "hook",
+      "source": "compositions/hook.html",
+      "selector": "#hook-warning",
+      "type": "fromTo",
+      "startMs": 2050,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 24,
+        "rotation": 0
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "rotation": -3,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "hook",
+      "source": "compositions/hook.html",
+      "selector": "#hook-canvas",
+      "type": "to",
+      "startMs": 4500,
+      "durationMs": 350,
+      "from": {},
+      "to": {
+        "scale": 1.06,
+        "opacity": 0,
+        "filter": "blur(10px)",
+        "duration": 0.35,
+        "ease": "power2.in"
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-canvas",
+      "type": "fromTo",
+      "startMs": 4500,
+      "durationMs": 350,
+      "from": {
+        "scale": 0.94,
+        "opacity": 0,
+        "filter": "blur(10px)"
+      },
+      "to": {
+        "scale": 1,
+        "opacity": 1,
+        "filter": "blur(0px)",
+        "duration": 0.35,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-mark",
+      "type": "fromTo",
+      "startMs": 4620,
+      "durationMs": 550,
+      "from": {
+        "opacity": 0,
+        "y": 16,
+        "scale": 0.8
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.55,
+        "ease": "power3.out",
+        "scale": 1
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-ring-a",
+      "type": "fromTo",
+      "startMs": 4650,
+      "durationMs": 1600,
+      "from": {
+        "scale": 0.6,
+        "opacity": 0.6
+      },
+      "to": {
+        "scale": 1.4,
+        "opacity": 0,
+        "duration": 1.6,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-pill1",
+      "type": "fromTo",
+      "startMs": 4850,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-pill2",
+      "type": "fromTo",
+      "startMs": 4930,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-ring-b",
+      "type": "fromTo",
+      "startMs": 5000,
+      "durationMs": 1600,
+      "from": {
+        "scale": 0.6,
+        "opacity": 0.6
+      },
+      "to": {
+        "scale": 1.4,
+        "opacity": 0,
+        "duration": 1.6,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-pill3",
+      "type": "fromTo",
+      "startMs": 5010,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-pill4",
+      "type": "fromTo",
+      "startMs": 5090,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-entry",
+      "type": "fromTo",
+      "startMs": 5100,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-pill1",
+      "type": "to",
+      "startMs": 5500,
+      "durationMs": 2200,
+      "from": {},
+      "to": {
+        "y": -6,
+        "duration": 1.1,
+        "ease": "sine.inOut",
+        "repeat": 1,
+        "yoyo": true
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-pill2",
+      "type": "to",
+      "startMs": 5500,
+      "durationMs": 2200,
+      "from": {},
+      "to": {
+        "y": 6,
+        "duration": 1.1,
+        "ease": "sine.inOut",
+        "repeat": 1,
+        "yoyo": true
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-pill3",
+      "type": "to",
+      "startMs": 5500,
+      "durationMs": 2200,
+      "from": {},
+      "to": {
+        "y": -6,
+        "duration": 1.1,
+        "ease": "sine.inOut",
+        "repeat": 1,
+        "yoyo": true
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-pill4",
+      "type": "to",
+      "startMs": 5500,
+      "durationMs": 2200,
+      "from": {},
+      "to": {
+        "y": 6,
+        "duration": 1.1,
+        "ease": "sine.inOut",
+        "repeat": 1,
+        "yoyo": true
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-cursor",
+      "type": "fromTo",
+      "startMs": 6100,
+      "durationMs": 200,
+      "from": {
+        "x": 1080,
+        "y": 590,
+        "opacity": 0
+      },
+      "to": {
+        "opacity": 1,
+        "duration": 0.2
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-cursor",
+      "type": "to",
+      "startMs": 6300,
+      "durationMs": 550,
+      "from": {},
+      "to": {
+        "x": 0,
+        "y": 0,
+        "duration": 0.55,
+        "ease": "power2.inOut"
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-nav",
+      "type": "fromTo",
+      "startMs": 7000,
+      "durationMs": 150,
+      "from": {
+        "scale": 1
+      },
+      "to": {
+        "scale": 0.95,
+        "duration": 0.075,
+        "repeat": 1,
+        "yoyo": true,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-ring",
+      "type": "fromTo",
+      "startMs": 7000,
+      "durationMs": 450,
+      "from": {
+        "x": 0,
+        "y": 0,
+        "opacity": 0.9,
+        "scale": 0.25
+      },
+      "to": {
+        "opacity": 0,
+        "scale": 1.2,
+        "duration": 0.45,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "brand",
+      "source": "compositions/brand.html",
+      "selector": "#brand-canvas",
+      "type": "to",
+      "startMs": 8000,
+      "durationMs": 350,
+      "from": {},
+      "to": {
+        "scale": 1.06,
+        "opacity": 0,
+        "filter": "blur(10px)",
+        "duration": 0.35,
+        "ease": "power2.in"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-canvas",
+      "type": "fromTo",
+      "startMs": 8000,
+      "durationMs": 350,
+      "from": {
+        "scale": 0.94,
+        "opacity": 0,
+        "filter": "blur(10px)"
+      },
+      "to": {
+        "scale": 1,
+        "opacity": 1,
+        "filter": "blur(0px)",
+        "duration": 0.35,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-f1",
+      "type": "fromTo",
+      "startMs": 8300,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-f2",
+      "type": "fromTo",
+      "startMs": 8650,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-f3",
+      "type": "fromTo",
+      "startMs": 9000,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-cursor",
+      "type": "fromTo",
+      "startMs": 9000,
+      "durationMs": 200,
+      "from": {
+        "x": 1080,
+        "y": 550,
+        "opacity": 0
+      },
+      "to": {
+        "opacity": 1,
+        "duration": 0.2
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-cursor",
+      "type": "to",
+      "startMs": 9400,
+      "durationMs": 550,
+      "from": {},
+      "to": {
+        "x": 0,
+        "y": 0,
+        "duration": 0.55,
+        "ease": "power2.inOut"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-month",
+      "type": "fromTo",
+      "startMs": 10050,
+      "durationMs": 150,
+      "from": {
+        "scale": 1
+      },
+      "to": {
+        "scale": 0.95,
+        "duration": 0.075,
+        "repeat": 1,
+        "yoyo": true,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-ring",
+      "type": "fromTo",
+      "startMs": 10050,
+      "durationMs": 450,
+      "from": {
+        "x": 0,
+        "y": 0,
+        "opacity": 0.9,
+        "scale": 0.25
+      },
+      "to": {
+        "opacity": 0,
+        "scale": 1.2,
+        "duration": 0.45,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-form",
+      "type": "to",
+      "startMs": 12150,
+      "durationMs": 300,
+      "from": {},
+      "to": {
+        "opacity": 0,
+        "y": -10,
+        "duration": 0.3
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-calc",
+      "type": "fromTo",
+      "startMs": 12500,
+      "durationMs": 400,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.4,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-cursor",
+      "type": "to",
+      "startMs": 12650,
+      "durationMs": 550,
+      "from": {},
+      "to": {
+        "x": 0,
+        "y": 0,
+        "duration": 0.55,
+        "ease": "power2.inOut"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-amount",
+      "type": "fromTo",
+      "startMs": 13300,
+      "durationMs": 150,
+      "from": {
+        "scale": 1
+      },
+      "to": {
+        "scale": 0.95,
+        "duration": 0.075,
+        "repeat": 1,
+        "yoyo": true,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-ring",
+      "type": "fromTo",
+      "startMs": 13300,
+      "durationMs": 450,
+      "from": {
+        "x": 0,
+        "y": 0,
+        "opacity": 0.9,
+        "scale": 0.25
+      },
+      "to": {
+        "opacity": 0,
+        "scale": 1.2,
+        "duration": 0.45,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-amount",
+      "type": "to",
+      "startMs": 13300,
+      "durationMs": 150,
+      "from": {},
+      "to": {
+        "backgroundColor": "#2563EB",
+        "borderColor": "#85B2FF",
+        "duration": 0.15
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "counter-value",
+      "type": "fromTo",
+      "startMs": 13300,
+      "durationMs": 1250,
+      "from": {
+        "v": 0
+      },
+      "to": {
+        "v": 2000000,
+        "duration": 1.25,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-sendrow",
+      "type": "fromTo",
+      "startMs": 16100,
+      "durationMs": 350,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.35,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-cursor",
+      "type": "to",
+      "startMs": 16300,
+      "durationMs": 550,
+      "from": {},
+      "to": {
+        "x": 0,
+        "y": 0,
+        "duration": 0.55,
+        "ease": "power2.inOut"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-send",
+      "type": "fromTo",
+      "startMs": 17000,
+      "durationMs": 150,
+      "from": {
+        "scale": 1
+      },
+      "to": {
+        "scale": 0.95,
+        "duration": 0.075,
+        "repeat": 1,
+        "yoyo": true,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-ring",
+      "type": "fromTo",
+      "startMs": 17000,
+      "durationMs": 450,
+      "from": {
+        "x": 0,
+        "y": 0,
+        "opacity": 0.9,
+        "scale": 0.25
+      },
+      "to": {
+        "opacity": 0,
+        "scale": 1.2,
+        "duration": 0.45,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-loaded",
+      "type": "fromTo",
+      "startMs": 17250,
+      "durationMs": 360,
+      "from": {
+        "scale": 0,
+        "opacity": 0
+      },
+      "to": {
+        "scale": 1,
+        "opacity": 1,
+        "duration": 0.36,
+        "ease": "back.out(1.7)"
+      }
+    },
+    {
+      "scene": "register",
+      "source": "compositions/register.html",
+      "selector": "#register-canvas",
+      "type": "to",
+      "startMs": 19000,
+      "durationMs": 350,
+      "from": {},
+      "to": {
+        "scale": 1.06,
+        "opacity": 0,
+        "filter": "blur(10px)",
+        "duration": 0.35,
+        "ease": "power2.in"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-canvas",
+      "type": "fromTo",
+      "startMs": 19000,
+      "durationMs": 350,
+      "from": {
+        "scale": 0.94,
+        "opacity": 0,
+        "filter": "blur(10px)"
+      },
+      "to": {
+        "scale": 1,
+        "opacity": 1,
+        "filter": "blur(0px)",
+        "duration": 0.35,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-history",
+      "type": "fromTo",
+      "startMs": 19250,
+      "durationMs": 400,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.4,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-alert",
+      "type": "fromTo",
+      "startMs": 19500,
+      "durationMs": 2100,
+      "from": {
+        "backgroundColor": "#E11D481B"
+      },
+      "to": {
+        "backgroundColor": "#E11D4838",
+        "duration": 0.7,
+        "repeat": 2,
+        "yoyo": true
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-cursor",
+      "type": "fromTo",
+      "startMs": 19800,
+      "durationMs": 200,
+      "from": {
+        "x": 1100,
+        "y": 550,
+        "opacity": 0
+      },
+      "to": {
+        "opacity": 1,
+        "duration": 0.2
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-cursor",
+      "type": "to",
+      "startMs": 20350,
+      "durationMs": 550,
+      "from": {},
+      "to": {
+        "x": 0,
+        "y": 0,
+        "duration": 0.55,
+        "ease": "power2.inOut"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-open",
+      "type": "fromTo",
+      "startMs": 21100,
+      "durationMs": 150,
+      "from": {
+        "scale": 1
+      },
+      "to": {
+        "scale": 0.95,
+        "duration": 0.075,
+        "repeat": 1,
+        "yoyo": true,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-ring",
+      "type": "fromTo",
+      "startMs": 21100,
+      "durationMs": 450,
+      "from": {
+        "x": 0,
+        "y": 0,
+        "opacity": 0.9,
+        "scale": 0.25
+      },
+      "to": {
+        "opacity": 0,
+        "scale": 1.2,
+        "duration": 0.45,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-history",
+      "type": "to",
+      "startMs": 21700,
+      "durationMs": 250,
+      "from": {},
+      "to": {
+        "opacity": 0,
+        "duration": 0.25
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-qr",
+      "type": "fromTo",
+      "startMs": 22000,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16,
+        "x": 32
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out",
+        "x": 0
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-cursor",
+      "type": "to",
+      "startMs": 22850,
+      "durationMs": 550,
+      "from": {},
+      "to": {
+        "x": 0,
+        "y": 0,
+        "duration": 0.55,
+        "ease": "power2.inOut"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-copy",
+      "type": "fromTo",
+      "startMs": 23550,
+      "durationMs": 150,
+      "from": {
+        "scale": 1
+      },
+      "to": {
+        "scale": 0.95,
+        "duration": 0.075,
+        "repeat": 1,
+        "yoyo": true,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-ring",
+      "type": "fromTo",
+      "startMs": 23550,
+      "durationMs": 450,
+      "from": {
+        "x": 0,
+        "y": 0,
+        "opacity": 0.9,
+        "scale": 0.25
+      },
+      "to": {
+        "opacity": 0,
+        "scale": 1.2,
+        "duration": 0.45,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-copied",
+      "type": "fromTo",
+      "startMs": 23650,
+      "durationMs": 300,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.3,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-copied",
+      "type": "to",
+      "startMs": 25800,
+      "durationMs": 250,
+      "from": {},
+      "to": {
+        "opacity": 0,
+        "y": -20,
+        "duration": 0.25
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-qr",
+      "type": "to",
+      "startMs": 26200,
+      "durationMs": 300,
+      "from": {},
+      "to": {
+        "opacity": 0,
+        "x": -24,
+        "duration": 0.3
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-bill",
+      "type": "fromTo",
+      "startMs": 26500,
+      "durationMs": 450,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.45,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-cursor",
+      "type": "to",
+      "startMs": 27550,
+      "durationMs": 550,
+      "from": {},
+      "to": {
+        "x": 0,
+        "y": 0,
+        "duration": 0.55,
+        "ease": "power2.inOut"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-send",
+      "type": "fromTo",
+      "startMs": 28300,
+      "durationMs": 150,
+      "from": {
+        "scale": 1
+      },
+      "to": {
+        "scale": 0.95,
+        "duration": 0.075,
+        "repeat": 1,
+        "yoyo": true,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-ring",
+      "type": "fromTo",
+      "startMs": 28300,
+      "durationMs": 450,
+      "from": {
+        "x": 0,
+        "y": 0,
+        "opacity": 0.9,
+        "scale": 0.25
+      },
+      "to": {
+        "opacity": 0,
+        "scale": 1.2,
+        "duration": 0.45,
+        "ease": "power2.out"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-status",
+      "type": "fromTo",
+      "startMs": 28500,
+      "durationMs": 360,
+      "from": {
+        "scale": 0,
+        "opacity": 0
+      },
+      "to": {
+        "scale": 1,
+        "opacity": 1,
+        "duration": 0.36,
+        "ease": "back.out(1.7)"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-accounting",
+      "type": "fromTo",
+      "startMs": 28650,
+      "durationMs": 300,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.3,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-unlock",
+      "type": "fromTo",
+      "startMs": 28650,
+      "durationMs": 400,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.4,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-cursor",
+      "type": "to",
+      "startMs": 29100,
+      "durationMs": 200,
+      "from": {},
+      "to": {
+        "opacity": 0,
+        "duration": 0.2
+      }
+    },
+    {
+      "scene": "repay",
+      "source": "compositions/repay.html",
+      "selector": "#repay-canvas",
+      "type": "to",
+      "startMs": 31000,
+      "durationMs": 350,
+      "from": {},
+      "to": {
+        "scale": 1.06,
+        "opacity": 0,
+        "filter": "blur(10px)",
+        "duration": 0.35,
+        "ease": "power2.in"
+      }
+    },
+    {
+      "scene": "rules",
+      "source": "compositions/rules.html",
+      "selector": "#rules-canvas",
+      "type": "fromTo",
+      "startMs": 31000,
+      "durationMs": 350,
+      "from": {
+        "scale": 0.94,
+        "opacity": 0,
+        "filter": "blur(10px)"
+      },
+      "to": {
+        "scale": 1,
+        "opacity": 1,
+        "filter": "blur(0px)",
+        "duration": 0.35,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "rules",
+      "source": "compositions/rules.html",
+      "selector": "#rules-left",
+      "type": "fromTo",
+      "startMs": 31150,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16,
+        "x": -40
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out",
+        "x": 0
+      }
+    },
+    {
+      "scene": "rules",
+      "source": "compositions/rules.html",
+      "selector": "#rules-right",
+      "type": "fromTo",
+      "startMs": 31220,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16,
+        "x": 40
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out",
+        "x": 0
+      }
+    },
+    {
+      "scene": "rules",
+      "source": "compositions/rules.html",
+      "selector": "#rules-row0",
+      "type": "fromTo",
+      "startMs": 31500,
+      "durationMs": 400,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.4,
+        "stagger": 0.05,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "rules",
+      "source": "compositions/rules.html",
+      "selector": "#rules-row1",
+      "type": "fromTo",
+      "startMs": 31550,
+      "durationMs": 400,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.4,
+        "stagger": 0.05,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "rules",
+      "source": "compositions/rules.html",
+      "selector": "#rules-note1",
+      "type": "fromTo",
+      "startMs": 31550,
+      "durationMs": 400,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.4,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "rules",
+      "source": "compositions/rules.html",
+      "selector": "#rules-row2",
+      "type": "fromTo",
+      "startMs": 31600,
+      "durationMs": 400,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.4,
+        "stagger": 0.05,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "rules",
+      "source": "compositions/rules.html",
+      "selector": "#rules-row3",
+      "type": "fromTo",
+      "startMs": 31650,
+      "durationMs": 400,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.4,
+        "stagger": 0.05,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "rules",
+      "source": "compositions/rules.html",
+      "selector": "#rules-row4",
+      "type": "fromTo",
+      "startMs": 31700,
+      "durationMs": 400,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.4,
+        "stagger": 0.05,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "rules",
+      "source": "compositions/rules.html",
+      "selector": "#rules-note2",
+      "type": "fromTo",
+      "startMs": 31750,
+      "durationMs": 400,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.4,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "rules",
+      "source": "compositions/rules.html",
+      "selector": "#rules-note3",
+      "type": "fromTo",
+      "startMs": 31950,
+      "durationMs": 400,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.4,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "rules",
+      "source": "compositions/rules.html",
+      "selector": "#rules-canvas",
+      "type": "to",
+      "startMs": 36000,
+      "durationMs": 350,
+      "from": {},
+      "to": {
+        "scale": 1.06,
+        "opacity": 0,
+        "filter": "blur(10px)",
+        "duration": 0.35,
+        "ease": "power2.in"
+      }
+    },
+    {
+      "scene": "outro",
+      "source": "compositions/outro.html",
+      "selector": "#outro-canvas",
+      "type": "fromTo",
+      "startMs": 36000,
+      "durationMs": 350,
+      "from": {
+        "scale": 0.94,
+        "opacity": 0,
+        "filter": "blur(10px)"
+      },
+      "to": {
+        "scale": 1,
+        "opacity": 1,
+        "filter": "blur(0px)",
+        "duration": 0.35,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "outro",
+      "source": "compositions/outro.html",
+      "selector": "#outro-backdrop",
+      "type": "fromTo",
+      "startMs": 36000,
+      "durationMs": 700,
+      "from": {
+        "scale": 1
+      },
+      "to": {
+        "scale": 0.93,
+        "duration": 0.7,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "outro",
+      "source": "compositions/outro.html",
+      "selector": "#outro-mark",
+      "type": "fromTo",
+      "startMs": 36150,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16,
+        "scale": 0.85
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out",
+        "scale": 1
+      }
+    },
+    {
+      "scene": "outro",
+      "source": "compositions/outro.html",
+      "selector": "#outro-line1",
+      "type": "fromTo",
+      "startMs": 36350,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "outro",
+      "source": "compositions/outro.html",
+      "selector": "#outro-line2",
+      "type": "fromTo",
+      "startMs": 36550,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "outro",
+      "source": "compositions/outro.html",
+      "selector": "#outro-cta",
+      "type": "fromTo",
+      "startMs": 36800,
+      "durationMs": 500,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.5,
+        "ease": "power3.out"
+      }
+    },
+    {
+      "scene": "outro",
+      "source": "compositions/outro.html",
+      "selector": "#outro-credit",
+      "type": "fromTo",
+      "startMs": 37000,
+      "durationMs": 400,
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0,
+        "duration": 0.4,
+        "ease": "power3.out"
+      }
+    }
+  ]
+}

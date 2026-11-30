@@ -1,0 +1,83 @@
+{
+  "ok": true,
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "fps": "30/1",
+    "frames": 1264,
+    "duration": 42.133984,
+    "unchanged": true
+  },
+  "audio": {
+    "codec": "aac",
+    "sampleRate": 48000,
+    "channels": 2,
+    "duration": 42.133,
+    "music": false,
+    "voice": false,
+    "sfxCues": 64,
+    "truePeakDbTP": -1.99,
+    "clippedSamples": 0,
+    "samplePeakDbFS": -2.28396864929156,
+    "silenceWindows": [
+      {
+        "start": 10.3,
+        "end": 10.8,
+        "rmsDbFS": -120
+      },
+      {
+        "start": 29.6,
+        "end": 30.1,
+        "rmsDbFS": -120
+      },
+      {
+        "start": 41.5,
+        "end": 42,
+        "rmsDbFS": -120
+      }
+    ],
+    "clickAlignment": [
+      {
+        "timeMs": 9600,
+        "lagMs": 0,
+        "correlation": 0.9751
+      },
+      {
+        "timeMs": 12600,
+        "lagMs": 0,
+        "correlation": 0.9764
+      },
+      {
+        "timeMs": 15850,
+        "lagMs": 0,
+        "correlation": 0.9753
+      },
+      {
+        "timeMs": 19860,
+        "lagMs": 0,
+        "correlation": 0.9755
+      },
+      {
+        "timeMs": 23280,
+        "lagMs": 0,
+        "correlation": 0.9741
+      },
+      {
+        "timeMs": 25300,
+        "lagMs": 0,
+        "correlation": 0.9755
+      },
+      {
+        "timeMs": 26900,
+        "lagMs": 0,
+        "correlation": 0.9755
+      },
+      {
+        "timeMs": 36240,
+        "lagMs": 0,
+        "correlation": 0.9764
+      }
+    ]
+  },
+  "scope": "Metadata, decoded signal, silence windows and click correlation measured. Not assessed by listening."
+}

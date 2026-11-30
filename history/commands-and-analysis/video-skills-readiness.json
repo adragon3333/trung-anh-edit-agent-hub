@@ -1,0 +1,37 @@
+{
+  "preparedFor": "Next video task; no new video requested yet",
+  "date": "2026-11-27",
+  "incomingArchive": "C:/Users/Admin/Downloads/typo-bds.zip",
+  "archiveSkill": "ocean-city-hook",
+  "installedSkill": "C:/Users/Admin/.codex/skills/ocean-city-hook",
+  "archiveComparison": "All five archive files match installed files byte-for-byte by SHA256; no overwrite or reinstall needed.",
+  "skillsRead": ["ocean-city-hook including both references and JSX", "hyperframes", "hyperframes-cli", "media-use including transcription/captions/mixing", "viet-ad-video"],
+  "threadViral": {
+    "repo": "C:/Users/Admin/Documents/Codex/2026-11-04/https-github-com-tamhihihi-threadviral-ver2/work/repo-b",
+    "chatTitle": "Chạy dự án Threads local",
+    "sources": ["tvcore/tts.py", "tvcore/procedural.py", "tvcore/subtitle_styles.py", "tvcore/render.py", "studio/subtitles.js", "studio/subtitle-presets.json"],
+    "captionModes": ["karaoke", "single", "mixed"],
+    "timingSource": "Edge TTS WordBoundary stored as audio_path.words.jsonl and loaded through read_word_boundaries",
+    "render": "caption_words prefers measured segment.words; preset_ass emits per-word ASS events and highlights",
+    "caveats": ["caption_words evenly distributes tokens if measured words are absent", "studio updateSubtitlePreview currently advances by elapsed time divided by duration, not actual word timestamps", "An externally supplied ElevenLabs MP3 needs its own word timestamps; visual preview must not be mistaken for proof of audio alignment"],
+    "scope": "Inspected source read-only; did not change or start the application"
+  },
+  "agreedCaptionBehavior": {
+    "clock": "Final actual voice recording",
+    "timings": "Per-word start/end timestamps; no arbitrary evenly spaced approximation passed off as synchronized",
+    "style": "Word-by-word reveal or active-word karaoke, following the next task/reference",
+    "textQA": "Correct Vietnamese, names and spoken/displayed forms while preserving actual timings; do not invent spoken words",
+    "motionQA": "Highlight/reveal anchors follow speech, pauses and emphasis; keep captions inside safe area and avoid faces/UI",
+    "reuse": "Reuse ThreadViral style configurations or equivalent HyperFrames caption rendering, selected for the actual next-task platform"
+  },
+  "localTranscription": {
+    "helper": "work/transcribe_voice.py",
+    "testedEarlierInThisChat": true,
+    "engine": "faster-whisper small, multilingual Vietnamese, CPU int8, word_timestamps=True",
+    "modelCachedLocally": true,
+    "limits": "ASR estimates require transcript correction and spot checking; do not promise sample-perfect forced alignment from recognition alone"
+  },
+  "audioPreference": "Voice, SFX and BGM are independent. No BGM does not mean removing SFX. Do not embed the reference voice when the user plans to add it in CapCut.",
+  "styleScope": "ocean-city-hook applies to the requested BDS talking-head hook style, not automatically to every SaaS film. Keep its V4/V5 approval distinction and Adobe/plugin limitations. Paths in that skill are example-machine paths and require existence checks.",
+  "nextStep": "Wait for the user's new task and assets; no speculative video edit or new skill installation."
+}

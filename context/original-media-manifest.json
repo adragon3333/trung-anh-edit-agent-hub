@@ -1,0 +1,27 @@
+{
+  "release_tag": "transfer-2026-11-30",
+  "asset": "original-media.zip",
+  "files": [
+    {
+      "file": "2026-11-27 15-21-43.mp4",
+      "restore_to": "media/original/2026-11-27 15-21-43.mp4",
+      "original_path": "C:\\Users\\Admin\\Videos\\2026-11-27 15-21-43.mp4",
+      "bytes": 446600660,
+      "sha256": "d9961711b5dc62d7da15ab47fea26e4bdea5812b5547b2d66b578acff5644226"
+    },
+    {
+      "file": "typo-bds.zip",
+      "restore_to": "media/original/typo-bds.zip",
+      "original_path": "C:\\Users\\Admin\\Downloads\\typo-bds.zip",
+      "bytes": 7659,
+      "sha256": "42f07cd5bd71aafda8b9a35fe95fc36b550a9092dd881cacef7d2c587b017b14"
+    },
+    {
+      "file": "ve-lo-bds.zip",
+      "restore_to": "media/original/ve-lo-bds.zip",
+      "original_path": "C:\\Users\\Admin\\Downloads\\ve-lo-bds.zip",
+      "bytes": 15099,
+      "sha256": "d1cea866aca810571d4353468fd67f879204df676be7573b35161e7b0129a892"
+    }
+  ]
+}

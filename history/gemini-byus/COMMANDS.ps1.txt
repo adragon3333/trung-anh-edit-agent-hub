@@ -1,0 +1,47 @@
+# CÁC LỆNH ĐÃ DÙNG VÀ MẪU TIẾP TỤC — đọc từng nhóm, không chạy toàn bộ mù quáng.
+# PowerShell. Thay $workspace và $voice bằng đường dẫn thật.
+$workspace = 'C:\Users\Admin\Documents\Codex\2026-11-27\files-pasted-by-the-user-h'
+$source = 'C:\Users\Admin\Videos\2026-11-27 15-21-43.mp4'
+$ffmpeg = 'C:\vonia\bin\ffmpeg.exe'
+$ffprobe = Join-Path $workspace 'work\tooling\node_modules\ffprobe-static\bin\win32\x64\ffprobe.exe'
+
+# ĐÃ CHẠY: probe nguồn BYUS
+& $ffprobe -v error -show_entries format=duration:stream=codec_type,width,height,r_frame_rate -of json $source
+
+# ĐÃ CHẠY: đo mức âm thanh nguồn (mean -50.7dB, max -8dB; không coi là voice mới)
+& $ffmpeg -hide_banner -i $source -map 0:a:0 -af volumedetect -vn -f null -
+
+# ĐÃ CHẠY: scripts sample.py/details.py trong work/admin-guide-review.
+# Bản sao trong scripts là nguyên bản dùng cho đúng máy này; có hardcoded path.
+& 'C:\vonia\python\cpython-3.12.15-windows-x86_64-none\python.exe' scripts/sample.py
+& 'C:\vonia\python\cpython-3.12.15-windows-x86_64-none\python.exe' scripts/details.py
+
+# CHỜ VOICE: mẫu chuyển MP3 cuối sang WAV 16k mono để nhận dạng.
+$voice = 'THAY_BANG_FILE_VOICE_BYUS.mp3'
+& $ffmpeg -v error -i $voice -ac 1 -ar 16000 work/voice-final.wav -y
+
+# CHUẨN BỊ CHO BƯỚC SAU, CHƯA CHẠY CHO BYUS:
+$env:PYTHONUTF8 = '1'
+& 'C:\vonia\python\cpython-3.12.15-windows-x86_64-none\python.exe' scripts/transcribe-final-voice.py work/voice-final.wav work/voice-words.json
+
+# HyperFrames: các lệnh này ĐÃ DÙNG ở video SRT trước, là mẫu cho project BYUS sau.
+# Dùng cwd project mới. Không chạy render SRT để bàn giao nhầm dự án.
+$launcher='C:\Users\Admin\.codex\skills\hyperframes\scripts\plugin-cli.mjs'
+# node $launcher --cli-version 0.9.102 history --since mine --who codex
+# node $launcher --cli-version 0.9.102 timeline --json
+# node $launcher --cli-version 0.9.102 lint --json
+# node $launcher --cli-version 0.9.102 check --json
+# node $launcher --cli-version 0.9.102 snapshot --review --json
+# node $launcher --cli-version 0.9.102 preview --background --port 3019 --json
+# node $launcher --cli-version 0.9.102 render --fps 30 --quality delivery --workers 1 -o output.mp4
+# Env đã dùng: HYPERFRAMES_FFPROBE_PATH, HYPERFRAMES_BROWSER_PATH,
+# HYPERFRAMES_CACHE_DIR, HYPERFRAMES_CONFIG_DIR, PRODUCER_BROWSER_GPU_MODE=software.
+# Node mặc định v20 quá cũ; dùng Node >=22. File môi trường thực tế sẽ thay đổi theo máy.
+
+# MẪU MUX SFX sau khi render hình: không đưa voice/BGM vào lệnh.
+# & $ffmpeg -i picture.mp4 -i sfx-only.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -movflags +faststart final.mp4
+# SFX cần được tạo theo timeline BYUS cuối, không tái dùng timecode 42s của SRT.
+
+# MẪU KIỂM TRA CUỐI
+# & $ffprobe -v error -show_streams -show_format -of json final.mp4
+# & $ffmpeg -v error -i final.mp4 -f null -

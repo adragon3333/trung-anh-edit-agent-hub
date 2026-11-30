@@ -1,0 +1,20 @@
+KỊCH BẢN DEMO MỚI — đã gửi anh để tạo voice; chưa nhận voice cuối.
+Ước tính 50–60 giây; duration thật theo file voice anh gửi. Các tag là hướng dẫn biểu cảm ElevenLabs.
+
+[excited] Chào anh em! Video hướng dẫn đăng ký nạp tiền này nhìn như có cả đội motion đứng sau đúng không? [chuckles] Thực ra, em dựng cùng AI đấy!
+
+[confident] Em là Trung Anh Học AI. Giờ em chỉ anh em cách làm nhé!
+
+Đầu tiên, chuẩn bị kịch bản, logo và ảnh chụp giao diện cần hướng dẫn. Nhớ ghi rõ từng bước bấm, để AI dựng đúng thao tác.
+
+Tiếp theo, mở project trong Codex, yêu cầu cài skill HyperFrames rồi gửi các tài liệu vừa chuẩn bị.
+
+[playfully] Đến phần ra đề này! Nhập prompt: “Tạo video hướng dẫn SaaS, nền xanh đậm, thẻ thông tin chuyển động, con trỏ mô phỏng thao tác và zoom vào nút đang bấm.”
+
+Sau bản đầu tiên, xem lại từng cảnh. Chỗ nào chữ bé, chuyển nhanh hay bấm sai, yêu cầu AI sửa cụ thể chỗ đó.
+
+[excited] Rồi thêm tiếng click, whoosh và ting đúng lúc. Bấm một đằng, tiếng một nẻo là mất vui ngay! [chuckles]
+
+Cuối cùng, gửi voice để AI căn lại hình và phụ đề, rồi xuất MP4.
+
+[cheerfully] Theo dõi Trung Anh Học AI, cùng em làm từng bước nhé!

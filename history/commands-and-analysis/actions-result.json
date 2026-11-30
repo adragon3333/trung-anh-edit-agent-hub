@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "outputDir": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\actions",
+  "frames": [
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\actions\\frame-00-at-2.6s.png",
+      "time": 2.6
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\actions\\frame-01-at-10s.png",
+      "time": 10
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\actions\\frame-02-at-15s.png",
+      "time": 15
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\actions\\frame-03-at-18s.png",
+      "time": 18
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\actions\\frame-04-at-24.5s.png",
+      "time": 24.5
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\actions\\frame-05-at-29.5s.png",
+      "time": 29.5
+    }
+  ],
+  "contactSheets": [
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\actions\\contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.102",
+    "latestVersion": "0.9.102",
+    "updateAvailable": false,
+    "checkedAt": "2026-11-27T03:46:12.709Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 2
+  }
+}

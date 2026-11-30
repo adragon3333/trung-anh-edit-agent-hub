@@ -1,0 +1,13 @@
+BẠN TIẾP NHẬN NHIỆM VỤ DỰNG VIDEO HƯỚNG DẪN QUẢN TRỊ BYUS COFFEE.
+
+Đọc HANDOFF.txt, COMMANDS.ps1.txt, kịch bản và ghi chú dựng trong gói này trước. Không nhầm với video SaaS SRT Đông Bắc 42 giây đã làm trước đó.
+
+Đầu vào video: C:/Users/Admin/Videos/2026-11-27 15-21-43.mp4. Thời lượng 594.333s, 1920x1080, 30fps. Người dùng đã tạo voice cho bài hướng dẫn dài nhưng CHƯA gửi file voice đó trong chat hiện tại. Đợi đúng file voice BYUS rồi mới căn sub/cảnh cuối. Không lấy file Ninh Đôn 42.109s của video SRT làm voice BYUS.
+
+Mục tiêu: dựng từ video quay màn hình thật; cắt đoạn thừa, zoom vào đúng thao tác, zoom out để lấy lại ngữ cảnh, khoanh đỏ/nổi bật con trỏ và nút cần bấm; sub karaoke/từng từ theo voice cuối. Giữ hình đủ rõ để người mới làm theo.
+
+Âm thanh xuất: GIỮ SFX đồng bộ; KHÔNG BGM, KHÔNG nhúng voice vì người dùng tự ghép trong CapCut. “Không nhạc nền” KHÔNG có nghĩa là xóa sound hiệu ứng. Voice chỉ dùng làm nguồn timing. Xuất thêm SRT/ASS/word timestamps và hướng dẫn đặt voice tại 00:00 tốc độ 100% nếu không thay đổi voice.
+
+Không chia đều thời gian theo số từ rồi gọi là khớp voice. Dùng timestamp từng từ từ audio cuối, soát nhận dạng tiếng Việt/tên nút, kiểm tra chỗ im lặng, ngắt câu và drift. Nếu cần cắt silence đầu voice, phải báo offset rõ ràng hoặc giữ nguyên file gốc.
+
+Được tiếp tục công việc dựng/kiểm tra trong phạm vi người dùng đã yêu cầu khi nhận đủ input. Chưa được đăng website, xuất bản công khai hoặc thao tác thay đổi admin thực tế; đây là video hướng dẫn từ nguồn quay có sẵn.

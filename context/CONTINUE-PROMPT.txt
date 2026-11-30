@@ -1,0 +1,3 @@
+Em đọc AGENTS.md, HANDOFF.md và README.md trong repo này trước. Đây là dự án Trung Anh Học AI em tiếp tục từ máy khác. Kiểm tra runtime bằng scripts/doctor.py, giữ nguyên giao diện/trang riêng và nghe Earshot tức thì.
+
+Việc tiếp theo là dựng demo 30–60 giây hướng dẫn tạo lại video SaaS trước, dùng ảnh thao tác/câu lệnh prompt, phong cách YouTube SvyIRniPj-Q. Đọc .agents/skills/trunganh-tutorial-motion/SKILL.md và các skill HyperFrames liên quan. Kịch bản mới ở context/NEXT-DEMO-SCRIPT.txt. Chờ voice mới của anh; không lấy voice SRT/BYUS cũ thay thế. Khi anh gửi voice, căn hình/sub/SFX theo timestamp thật. Phạm vi xuất có voice/BGM hay không phải theo yêu cầu lúc anh gửi; “không BGM” vẫn giữ SFX. Không điều khiển native máy, chỉ các tab cần dùng.

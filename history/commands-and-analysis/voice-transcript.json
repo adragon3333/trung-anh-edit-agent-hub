@@ -1,0 +1,796 @@
+{
+  "duration": 42.109375,
+  "language": "vi",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.42,
+      "text": " Chào anh em. Mỗi tháng hai đợt nạp. Nhớ đăng ký trước nhé.",
+      "words": [
+        {
+          "text": " Chào",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "text": " anh",
+          "start": 0.2,
+          "end": 0.34
+        },
+        {
+          "text": " em.",
+          "start": 0.34,
+          "end": 0.58
+        },
+        {
+          "text": " Mỗi",
+          "start": 1.0,
+          "end": 1.2
+        },
+        {
+          "text": " tháng",
+          "start": 1.2,
+          "end": 1.46
+        },
+        {
+          "text": " hai",
+          "start": 1.46,
+          "end": 1.78
+        },
+        {
+          "text": " đợt",
+          "start": 1.78,
+          "end": 2.0
+        },
+        {
+          "text": " nạp.",
+          "start": 2.0,
+          "end": 2.36
+        },
+        {
+          "text": " Nhớ",
+          "start": 2.52,
+          "end": 2.64
+        },
+        {
+          "text": " đăng",
+          "start": 2.64,
+          "end": 2.8
+        },
+        {
+          "text": " ký",
+          "start": 2.8,
+          "end": 2.96
+        },
+        {
+          "text": " trước",
+          "start": 2.96,
+          "end": 3.16
+        },
+        {
+          "text": " nhé.",
+          "start": 3.16,
+          "end": 3.42
+        }
+      ]
+    },
+    {
+      "start": 3.82,
+      "end": 5.84,
+      "text": " Quên là tự khóa xuất. Không ai giành đâu.",
+      "words": [
+        {
+          "text": " Quên",
+          "start": 3.82,
+          "end": 4.0
+        },
+        {
+          "text": " là",
+          "start": 4.0,
+          "end": 4.2
+        },
+        {
+          "text": " tự",
+          "start": 4.2,
+          "end": 4.38
+        },
+        {
+          "text": " khóa",
+          "start": 4.38,
+          "end": 4.66
+        },
+        {
+          "text": " xuất.",
+          "start": 4.66,
+          "end": 4.84
+        },
+        {
+          "text": " Không",
+          "start": 5.12,
+          "end": 5.18
+        },
+        {
+          "text": " ai",
+          "start": 5.18,
+          "end": 5.38
+        },
+        {
+          "text": " giành",
+          "start": 5.38,
+          "end": 5.54
+        },
+        {
+          "text": " đâu.",
+          "start": 5.54,
+          "end": 5.84
+        }
+      ]
+    },
+    {
+      "start": 6.560000000000001,
+      "end": 11.1,
+      "text": " Vào marketing.onefest.vn. Chọn ngục ba. Đăng ký nạp tiền đăng tin.",
+      "words": [
+        {
+          "text": " Vào",
+          "start": 6.560000000000001,
+          "end": 7.0
+        },
+        {
+          "text": " marketing",
+          "start": 7.0,
+          "end": 7.4
+        },
+        {
+          "text": ".onefest",
+          "start": 7.4,
+          "end": 8.24
+        },
+        {
+          "text": ".vn.",
+          "start": 8.24,
+          "end": 8.98
+        },
+        {
+          "text": " Chọn",
+          "start": 9.24,
+          "end": 9.32
+        },
+        {
+          "text": " ngục",
+          "start": 9.32,
+          "end": 9.48
+        },
+        {
+          "text": " ba.",
+          "start": 9.48,
+          "end": 9.74
+        },
+        {
+          "text": " Đăng",
+          "start": 10.04,
+          "end": 10.12
+        },
+        {
+          "text": " ký",
+          "start": 10.12,
+          "end": 10.36
+        },
+        {
+          "text": " nạp",
+          "start": 10.36,
+          "end": 10.62
+        },
+        {
+          "text": " tiền",
+          "start": 10.62,
+          "end": 10.76
+        },
+        {
+          "text": " đăng",
+          "start": 10.76,
+          "end": 10.92
+        },
+        {
+          "text": " tin.",
+          "start": 10.92,
+          "end": 11.1
+        }
+      ]
+    },
+    {
+      "start": 11.56,
+      "end": 15.12,
+      "text": " Đăng nhập, chọn tháng và khối kinh doanh. Emel cần đổi thì liên hệ marketing.",
+      "words": [
+        {
+          "text": " Đăng",
+          "start": 11.56,
+          "end": 11.66
+        },
+        {
+          "text": " nhập,",
+          "start": 11.66,
+          "end": 11.86
+        },
+        {
+          "text": " chọn",
+          "start": 12.12,
+          "end": 12.24
+        },
+        {
+          "text": " tháng",
+          "start": 12.24,
+          "end": 12.52
+        },
+        {
+          "text": " và",
+          "start": 12.52,
+          "end": 12.74
+        },
+        {
+          "text": " khối",
+          "start": 12.74,
+          "end": 12.96
+        },
+        {
+          "text": " kinh",
+          "start": 12.96,
+          "end": 13.1
+        },
+        {
+          "text": " doanh.",
+          "start": 13.1,
+          "end": 13.36
+        },
+        {
+          "text": " Emel",
+          "start": 13.62,
+          "end": 13.88
+        },
+        {
+          "text": " cần",
+          "start": 13.88,
+          "end": 14.08
+        },
+        {
+          "text": " đổi",
+          "start": 14.08,
+          "end": 14.32
+        },
+        {
+          "text": " thì",
+          "start": 14.32,
+          "end": 14.5
+        },
+        {
+          "text": " liên",
+          "start": 14.5,
+          "end": 14.66
+        },
+        {
+          "text": " hệ",
+          "start": 14.66,
+          "end": 14.8
+        },
+        {
+          "text": " marketing.",
+          "start": 14.8,
+          "end": 15.12
+        }
+      ]
+    },
+    {
+      "start": 15.7,
+      "end": 18.78,
+      "text": " Nạp 2 triệu. Công ty hỗ trợ 1 triệu. Anh em chả 1 triệu.",
+      "words": [
+        {
+          "text": " Nạp",
+          "start": 15.7,
+          "end": 15.9
+        },
+        {
+          "text": " 2",
+          "start": 15.9,
+          "end": 16.1
+        },
+        {
+          "text": " triệu.",
+          "start": 16.1,
+          "end": 16.36
+        },
+        {
+          "text": " Công",
+          "start": 16.6,
+          "end": 16.68
+        },
+        {
+          "text": " ty",
+          "start": 16.68,
+          "end": 16.84
+        },
+        {
+          "text": " hỗ",
+          "start": 16.84,
+          "end": 17.0
+        },
+        {
+          "text": " trợ",
+          "start": 17.0,
+          "end": 17.18
+        },
+        {
+          "text": " 1",
+          "start": 17.18,
+          "end": 17.34
+        },
+        {
+          "text": " triệu.",
+          "start": 17.34,
+          "end": 17.6
+        },
+        {
+          "text": " Anh",
+          "start": 17.88,
+          "end": 17.9
+        },
+        {
+          "text": " em",
+          "start": 17.9,
+          "end": 18.08
+        },
+        {
+          "text": " chả",
+          "start": 18.08,
+          "end": 18.32
+        },
+        {
+          "text": " 1",
+          "start": 18.32,
+          "end": 18.5
+        },
+        {
+          "text": " triệu.",
+          "start": 18.5,
+          "end": 18.78
+        }
+      ]
+    },
+    {
+      "start": 19.08,
+      "end": 22.8,
+      "text": " Kiểm tra rồi bấm gửi đăng ký. Năm ngày cuối tháng, vào lịch sử của tôi.",
+      "words": [
+        {
+          "text": " Kiểm",
+          "start": 19.08,
+          "end": 19.22
+        },
+        {
+          "text": " tra",
+          "start": 19.22,
+          "end": 19.48
+        },
+        {
+          "text": " rồi",
+          "start": 19.48,
+          "end": 19.72
+        },
+        {
+          "text": " bấm",
+          "start": 19.72,
+          "end": 19.86
+        },
+        {
+          "text": " gửi",
+          "start": 19.86,
+          "end": 20.16
+        },
+        {
+          "text": " đăng",
+          "start": 20.16,
+          "end": 20.28
+        },
+        {
+          "text": " ký.",
+          "start": 20.28,
+          "end": 20.52
+        },
+        {
+          "text": " Năm",
+          "start": 20.88,
+          "end": 21.06
+        },
+        {
+          "text": " ngày",
+          "start": 21.06,
+          "end": 21.26
+        },
+        {
+          "text": " cuối",
+          "start": 21.26,
+          "end": 21.44
+        },
+        {
+          "text": " tháng,",
+          "start": 21.44,
+          "end": 21.74
+        },
+        {
+          "text": " vào",
+          "start": 22.04,
+          "end": 22.06
+        },
+        {
+          "text": " lịch",
+          "start": 22.06,
+          "end": 22.24
+        },
+        {
+          "text": " sử",
+          "start": 22.24,
+          "end": 22.4
+        },
+        {
+          "text": " của",
+          "start": 22.4,
+          "end": 22.56
+        },
+        {
+          "text": " tôi.",
+          "start": 22.56,
+          "end": 22.8
+        }
+      ]
+    },
+    {
+      "start": 23.08,
+      "end": 27.28,
+      "text": " Chọn nộp truy thu. Quetquirr. Chuyển đúng nội dùng. Đính bill rồi gửi xác nhận.",
+      "words": [
+        {
+          "text": " Chọn",
+          "start": 23.08,
+          "end": 23.22
+        },
+        {
+          "text": " nộp",
+          "start": 23.22,
+          "end": 23.54
+        },
+        {
+          "text": " truy",
+          "start": 23.54,
+          "end": 23.68
+        },
+        {
+          "text": " thu.",
+          "start": 23.68,
+          "end": 23.9
+        },
+        {
+          "text": " Quetquirr.",
+          "start": 24.38,
+          "end": 24.82
+        },
+        {
+          "text": " Chuyển",
+          "start": 25.06,
+          "end": 25.22
+        },
+        {
+          "text": " đúng",
+          "start": 25.22,
+          "end": 25.42
+        },
+        {
+          "text": " nội",
+          "start": 25.42,
+          "end": 25.58
+        },
+        {
+          "text": " dùng.",
+          "start": 25.58,
+          "end": 25.8
+        },
+        {
+          "text": " Đính",
+          "start": 26.1,
+          "end": 26.2
+        },
+        {
+          "text": " bill",
+          "start": 26.2,
+          "end": 26.38
+        },
+        {
+          "text": " rồi",
+          "start": 26.38,
+          "end": 26.66
+        },
+        {
+          "text": " gửi",
+          "start": 26.66,
+          "end": 26.94
+        },
+        {
+          "text": " xác",
+          "start": 26.94,
+          "end": 27.06
+        },
+        {
+          "text": " nhận.",
+          "start": 27.06,
+          "end": 27.28
+        }
+      ]
+    },
+    {
+      "start": 27.28,
+      "end": 33.76,
+      "text": " Mở khóa tháng mới ngay. Thế toán kiểm tra bill sau nha. Hỗ trợ 50% nhưng thiếu bill vẫn khóa tháng mới nha.",
+      "words": [
+        {
+          "text": " Mở",
+          "start": 27.28,
+          "end": 27.74
+        },
+        {
+          "text": " khóa",
+          "start": 27.74,
+          "end": 28.0
+        },
+        {
+          "text": " tháng",
+          "start": 28.0,
+          "end": 28.14
+        },
+        {
+          "text": " mới",
+          "start": 28.14,
+          "end": 28.3
+        },
+        {
+          "text": " ngay.",
+          "start": 28.3,
+          "end": 28.62
+        },
+        {
+          "text": " Thế",
+          "start": 28.94,
+          "end": 29.1
+        },
+        {
+          "text": " toán",
+          "start": 29.1,
+          "end": 29.32
+        },
+        {
+          "text": " kiểm",
+          "start": 29.32,
+          "end": 29.5
+        },
+        {
+          "text": " tra",
+          "start": 29.5,
+          "end": 29.66
+        },
+        {
+          "text": " bill",
+          "start": 29.66,
+          "end": 29.8
+        },
+        {
+          "text": " sau",
+          "start": 29.8,
+          "end": 30.0
+        },
+        {
+          "text": " nha.",
+          "start": 30.0,
+          "end": 30.28
+        },
+        {
+          "text": " Hỗ",
+          "start": 30.58,
+          "end": 30.72
+        },
+        {
+          "text": " trợ",
+          "start": 30.72,
+          "end": 30.92
+        },
+        {
+          "text": " 50",
+          "start": 30.92,
+          "end": 31.18
+        },
+        {
+          "text": "%",
+          "start": 31.18,
+          "end": 31.56
+        },
+        {
+          "text": " nhưng",
+          "start": 31.56,
+          "end": 31.98
+        },
+        {
+          "text": " thiếu",
+          "start": 31.98,
+          "end": 32.28
+        },
+        {
+          "text": " bill",
+          "start": 32.28,
+          "end": 32.5
+        },
+        {
+          "text": " vẫn",
+          "start": 32.5,
+          "end": 32.76
+        },
+        {
+          "text": " khóa",
+          "start": 32.76,
+          "end": 33.12
+        },
+        {
+          "text": " tháng",
+          "start": 33.12,
+          "end": 33.24
+        },
+        {
+          "text": " mới",
+          "start": 33.24,
+          "end": 33.42
+        },
+        {
+          "text": " nha.",
+          "start": 33.42,
+          "end": 33.76
+        }
+      ]
+    },
+    {
+      "start": 34.28,
+      "end": 36.98,
+      "text": " Gưu bị trả. Bình tĩnh. Bấm gửi lại bill thôi.",
+      "words": [
+        {
+          "text": " Gưu",
+          "start": 34.28,
+          "end": 34.64
+        },
+        {
+          "text": " bị",
+          "start": 34.64,
+          "end": 34.74
+        },
+        {
+          "text": " trả.",
+          "start": 34.74,
+          "end": 35.04
+        },
+        {
+          "text": " Bình",
+          "start": 35.36,
+          "end": 35.46
+        },
+        {
+          "text": " tĩnh.",
+          "start": 35.46,
+          "end": 35.84
+        },
+        {
+          "text": " Bấm",
+          "start": 36.06,
+          "end": 36.24
+        },
+        {
+          "text": " gửi",
+          "start": 36.24,
+          "end": 36.48
+        },
+        {
+          "text": " lại",
+          "start": 36.48,
+          "end": 36.56
+        },
+        {
+          "text": " bill",
+          "start": 36.56,
+          "end": 36.72
+        },
+        {
+          "text": " thôi.",
+          "start": 36.72,
+          "end": 36.98
+        }
+      ]
+    },
+    {
+      "start": 37.480000000000004,
+      "end": 41.74,
+      "text": " SRT Đông Bắc. Đăng ký đúng đợt. Nộp bill đúng hạ. Chốt điều mỏi tay.",
+      "words": [
+        {
+          "text": " SRT",
+          "start": 37.480000000000004,
+          "end": 37.96
+        },
+        {
+          "text": " Đông",
+          "start": 37.96,
+          "end": 38.24
+        },
+        {
+          "text": " Bắc.",
+          "start": 38.24,
+          "end": 38.48
+        },
+        {
+          "text": " Đăng",
+          "start": 38.62,
+          "end": 38.86
+        },
+        {
+          "text": " ký",
+          "start": 38.86,
+          "end": 39.06
+        },
+        {
+          "text": " đúng",
+          "start": 39.06,
+          "end": 39.26
+        },
+        {
+          "text": " đợt.",
+          "start": 39.26,
+          "end": 39.54
+        },
+        {
+          "text": " Nộp",
+          "start": 39.64,
+          "end": 39.92
+        },
+        {
+          "text": " bill",
+          "start": 39.92,
+          "end": 40.06
+        },
+        {
+          "text": " đúng",
+          "start": 40.06,
+          "end": 40.32
+        },
+        {
+          "text": " hạ.",
+          "start": 40.32,
+          "end": 40.54
+        },
+        {
+          "text": " Chốt",
+          "start": 40.72,
+          "end": 41.0
+        },
+        {
+          "text": " điều",
+          "start": 41.0,
+          "end": 41.18
+        },
+        {
+          "text": " mỏi",
+          "start": 41.18,
+          "end": 41.54
+        },
+        {
+          "text": " tay.",
+          "start": 41.54,
+          "end": 41.74
+        }
+      ]
+    }
+  ]
+}

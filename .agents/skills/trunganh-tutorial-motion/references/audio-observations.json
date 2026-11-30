@@ -1,0 +1,450 @@
+[
+  {
+    "start": 0,
+    "end": 8,
+    "top": [
+      [
+        "Speech",
+        0.715
+      ],
+      [
+        "Music",
+        0.677
+      ],
+      [
+        "Synthesizer",
+        0.076
+      ],
+      [
+        "Whoosh, swoosh, swish",
+        0.046
+      ],
+      [
+        "Sampler",
+        0.037
+      ],
+      [
+        "Drum machine",
+        0.029
+      ],
+      [
+        "Musical instrument",
+        0.026
+      ],
+      [
+        "Speech synthesizer",
+        0.026
+      ],
+      [
+        "Electronic music",
+        0.02
+      ],
+      [
+        "Piano",
+        0.017
+      ],
+      [
+        "Music for children",
+        0.016
+      ],
+      [
+        "Sound effect",
+        0.015
+      ]
+    ],
+    "rms_dbfs": -14.18,
+    "peak_dbfs": 1.51
+  },
+  {
+    "start": 8,
+    "end": 16,
+    "top": [
+      [
+        "Music",
+        0.847
+      ],
+      [
+        "Speech",
+        0.834
+      ],
+      [
+        "Speech synthesizer",
+        0.284
+      ],
+      [
+        "Musical instrument",
+        0.042
+      ],
+      [
+        "Synthesizer",
+        0.041
+      ],
+      [
+        "Piano",
+        0.028
+      ],
+      [
+        "Spray",
+        0.025
+      ],
+      [
+        "Narration, monologue",
+        0.023
+      ],
+      [
+        "Keyboard (musical)",
+        0.02
+      ],
+      [
+        "Electric piano",
+        0.019
+      ],
+      [
+        "Sampler",
+        0.017
+      ],
+      [
+        "Male speech, man speaking",
+        0.014
+      ]
+    ],
+    "rms_dbfs": -15.23,
+    "peak_dbfs": 1.51
+  },
+  {
+    "start": 16,
+    "end": 26,
+    "top": [
+      [
+        "Speech",
+        0.808
+      ],
+      [
+        "Music",
+        0.689
+      ],
+      [
+        "Speech synthesizer",
+        0.149
+      ],
+      [
+        "Jingle, tinkle",
+        0.118
+      ],
+      [
+        "Music for children",
+        0.105
+      ],
+      [
+        "Ding-dong",
+        0.045
+      ],
+      [
+        "Chink, clink",
+        0.034
+      ],
+      [
+        "Ping",
+        0.031
+      ],
+      [
+        "Narration, monologue",
+        0.027
+      ],
+      [
+        "Spray",
+        0.026
+      ],
+      [
+        "Ding",
+        0.025
+      ],
+      [
+        "Male speech, man speaking",
+        0.012
+      ]
+    ],
+    "rms_dbfs": -11.75,
+    "peak_dbfs": 1.68
+  },
+  {
+    "start": 26,
+    "end": 32,
+    "top": [
+      [
+        "Speech",
+        0.812
+      ],
+      [
+        "Music",
+        0.751
+      ],
+      [
+        "Whoosh, swoosh, swish",
+        0.098
+      ],
+      [
+        "Spray",
+        0.045
+      ],
+      [
+        "Whip",
+        0.014
+      ],
+      [
+        "Speech synthesizer",
+        0.012
+      ],
+      [
+        "Snake",
+        0.011
+      ],
+      [
+        "Music for children",
+        0.01
+      ],
+      [
+        "Television",
+        0.009
+      ],
+      [
+        "Musical instrument",
+        0.008
+      ],
+      [
+        "Male speech, man speaking",
+        0.008
+      ],
+      [
+        "Drip",
+        0.008
+      ]
+    ],
+    "rms_dbfs": -13.67,
+    "peak_dbfs": 1.54
+  },
+  {
+    "start": 295,
+    "end": 303,
+    "top": [
+      [
+        "Speech",
+        0.678
+      ],
+      [
+        "Music",
+        0.558
+      ],
+      [
+        "Musical instrument",
+        0.083
+      ],
+      [
+        "Electronic tuner",
+        0.064
+      ],
+      [
+        "Speech synthesizer",
+        0.063
+      ],
+      [
+        "Guitar",
+        0.054
+      ],
+      [
+        "Plucked string instrument",
+        0.05
+      ],
+      [
+        "Bass guitar",
+        0.029
+      ],
+      [
+        "Electric guitar",
+        0.019
+      ],
+      [
+        "Chorus effect",
+        0.017
+      ],
+      [
+        "Effects unit",
+        0.017
+      ],
+      [
+        "Reverberation",
+        0.016
+      ]
+    ],
+    "rms_dbfs": -15.4,
+    "peak_dbfs": 1.56
+  },
+  {
+    "start": 448,
+    "end": 454,
+    "top": [
+      [
+        "Speech",
+        0.809
+      ],
+      [
+        "Music",
+        0.747
+      ],
+      [
+        "Spray",
+        0.122
+      ],
+      [
+        "Whoosh, swoosh, swish",
+        0.028
+      ],
+      [
+        "Speech synthesizer",
+        0.027
+      ],
+      [
+        "Narration, monologue",
+        0.02
+      ],
+      [
+        "Static",
+        0.018
+      ],
+      [
+        "Slap, smack",
+        0.015
+      ],
+      [
+        "Musical instrument",
+        0.015
+      ],
+      [
+        "Quack",
+        0.012
+      ],
+      [
+        "Sound effect",
+        0.011
+      ],
+      [
+        "Female speech, woman speaking",
+        0.01
+      ]
+    ],
+    "rms_dbfs": -12.72,
+    "peak_dbfs": 1.61
+  },
+  {
+    "start": 660,
+    "end": 668,
+    "top": [
+      [
+        "Speech",
+        0.782
+      ],
+      [
+        "Music",
+        0.673
+      ],
+      [
+        "Speech synthesizer",
+        0.062
+      ],
+      [
+        "Spray",
+        0.059
+      ],
+      [
+        "Zipper (clothing)",
+        0.033
+      ],
+      [
+        "Jingle, tinkle",
+        0.023
+      ],
+      [
+        "Single-lens reflex camera",
+        0.021
+      ],
+      [
+        "Music for children",
+        0.02
+      ],
+      [
+        "Narration, monologue",
+        0.016
+      ],
+      [
+        "Ding-dong",
+        0.012
+      ],
+      [
+        "Ping",
+        0.011
+      ],
+      [
+        "Conversation",
+        0.011
+      ]
+    ],
+    "rms_dbfs": -13.41,
+    "peak_dbfs": 1.55
+  },
+  {
+    "start": 720,
+    "end": 732,
+    "top": [
+      [
+        "Speech",
+        0.492
+      ],
+      [
+        "Music",
+        0.49
+      ],
+      [
+        "Electric piano",
+        0.09
+      ],
+      [
+        "White noise",
+        0.079
+      ],
+      [
+        "Piano",
+        0.058
+      ],
+      [
+        "Synthesizer",
+        0.053
+      ],
+      [
+        "Electronic tuner",
+        0.05
+      ],
+      [
+        "Musical instrument",
+        0.049
+      ],
+      [
+        "Keyboard (musical)",
+        0.046
+      ],
+      [
+        "Static",
+        0.025
+      ],
+      [
+        "Pink noise",
+        0.017
+      ],
+      [
+        "Harmonic",
+        0.015
+      ]
+    ],
+    "rms_dbfs": -15.62,
+    "peak_dbfs": 1.54
+  }
+]

@@ -1,0 +1,17 @@
+data/*
+!data/.gitkeep
+__pycache__/
+.venv/
+.runtime/
+node_modules/
+hub.local.json
+.env
+.env.*
+!.env.example
+media/original/
+*.log
+*.tmp
+**/.hyperframes/
+**/.cache/
+**/*.egg-info/
+vendor/earshot/build/

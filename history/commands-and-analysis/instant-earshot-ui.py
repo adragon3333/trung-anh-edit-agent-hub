@@ -1,0 +1,25 @@
+from pathlib import Path
+p=Path('outputs/edit-agent-hub/public/earshot-library.js');s=p.read_text(encoding='utf-8')
+s=s.replace("const readyFor=id=>state.catalog.findLast(a=>a.source==='Earshot'&&a.sound===id);", "const wavFor=id=>state.catalog.findLast(a=>a.source==='Earshot'&&a.variant==='generated'&&a.sound===id);\nconst readyFor=id=>state.catalog.find(a=>a.source==='Earshot'&&a.variant==='preview'&&a.sound===id)||wavFor(id);\nconst warmed=new Set();\nfunction warmDemo(id){const a=readyFor(id);if(!a||warmed.has(id))return;warmed.add(id);fetch(a.url,{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('demo');return r.arrayBuffer?.()}).catch(()=>warmed.delete(id))}")
+s=s.replace('Tất cả thiết kế đã có trong danh mục. Bấm nghe để tạo WAV lần đầu bằng CPU; sound đã tạo được giữ lại để tải và dùng tiếp. Một sound có thể thuộc nhiều nhóm.','922 demo MP3 đã lưu tại máy: bấm để nghe, không chờ tạo sound. Xuất WAV mới là thao tác riêng. Một số demo môi trường/loop được cắt khoảng 6 giây.')
+s=s.replace('controls preload="none"></audio>','controls preload="auto"></audio>')
+s=s.replace('Chỉ sound đã tạo','Chỉ WAV đã tạo')
+s=s.replace("(!filter.ready||readyFor(x.id))","(!filter.ready||wavFor(x.id))")
+s=s.replace("${new Set(state.catalog.filter(a=>a.source==='Earshot'&&a.sound).map(a=>a.sound)).size} sound đã tạo", "${new Set(state.catalog.filter(a=>a.source==='Earshot'&&a.variant==='preview'&&a.sound).map(a=>a.sound)).size} demo sẵn có")
+s=s.replace("const cached=readyFor(x.id),job=pending.get(x.id)","const cached=readyFor(x.id),wav=wavFor(x.id),job=pending.get(x.id)")
+s=s.replace("${busy?'disabled aria-busy=\"true\"':''}","${!cached?'disabled':''}")
+s=s.replace("${busy?'<span class=\"busy-spinner\"></span>':icon('play')}","${icon('play')}")
+s=s.replace("${busy?'Đang chuẩn bị demo…':'Nghe demo'}","Nghe demo")
+s=s.replace("${x.dur_s.toFixed(2)} S","${(cached?.duration||x.dur_s).toFixed(2)} S")
+a=s.index('<div class="ear-sound-actions"><span class="${cached?');b=s.index('</div></div></article>',a)
+s=s[:a]+'''<div class="ear-sound-actions"><span class="${cached?'ready':''}">${cached?'Demo có sẵn':'Thiếu demo'}</span>${cached?`<a href="${wav?.url||cached.url}" download="${x.id.replaceAll('/','-')}.${wav?'wav':'mp3'}">${wav?'Tải WAV':'Tải MP3'}</a><button data-ear-cue="${x.id}">+ Cue</button>`:''}${!wav?`<button data-ear-wav="${x.id}" ${busy?'disabled':''}>${busy?'Đang xuất…':'Xuất WAV'}</button>`:''}'''+s[b:]
+a=s.index("async function play(id){const cached=readyFor(id);if(!cached){");b=s.index("if(audio&&playingId===id",a)
+s=s[:a]+"async function play(id){const cached=readyFor(id);if(!cached){toast('Demo chưa sẵn sàng. Hãy tải lại trang.');return}\n"+s[b:]
+s=s.replace("audio.src=cached.url;audio.onplay", "audio.preload='auto';audio.src=cached.url;audio.onplay")
+s=s.replace("'Earshot · Demo WAV đã sẵn sàng'", "'Earshot · Demo phát trực tiếp từ máy'")
+s=s.replace("if(audio&&!audio.paused&&playingId)markPlaying(playingId);", "if(audio&&!audio.paused&&playingId)markPlaying(playingId);rows.slice(page*40,page*40+12).forEach(x=>warmDemo(x.id));")
+s=s.replace("if(b.dataset.earPlay)play(b.dataset.earPlay);", "if(b.dataset.earPlay)play(b.dataset.earPlay);if(b.dataset.earWav)exportWav(b.dataset.earWav);")
+s=s.replace("const a=readyFor(b.dataset.earCue)","const a=wavFor(b.dataset.earCue)||readyFor(b.dataset.earCue)")
+s+="\nasync function exportWav(id){pending.set(id,{status:'queued'});renderRows();try{const j=await api('/api/jobs',{type:'earshot',payload:{sound:id,want:id,seed:0}});pending.set(id,{id:j.id,status:'queued'});toast('Đang xuất WAV riêng; demo vẫn nghe ngay được.')}catch(e){pending.set(id,{status:'failed'});renderRows();toast(e.message)}}\ndocument.addEventListener('pointerover',e=>{const b=e.target.closest('[data-ear-play]');if(b)warmDemo(b.dataset.earPlay)});\n"
+p.write_text(s,encoding='utf-8')
+p=Path('outputs/edit-agent-hub/public/earshot-library.css');s=p.read_text(encoding='utf-8')+'\n.ear-card-body .ear-sound-actions{flex-wrap:wrap}.ear-card-body .ear-sound-actions>span{width:100%}\n';p.write_text(s,encoding='utf-8')

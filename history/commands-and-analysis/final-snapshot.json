@@ -1,0 +1,53 @@
+{
+  "ok": true,
+  "outputDir": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\final-frames",
+  "frames": [
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\final-frames\\frame-00-at-0s.png",
+      "time": 0
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\final-frames\\frame-01-at-5s.png",
+      "time": 5
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\final-frames\\frame-02-at-13s.png",
+      "time": 13
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\final-frames\\frame-03-at-17.15s.png",
+      "time": 17.15
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\final-frames\\frame-04-at-19.05s.png",
+      "time": 19.05
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\final-frames\\frame-05-at-23s.png",
+      "time": 23
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\final-frames\\frame-06-at-28.4s.png",
+      "time": 28.4
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\final-frames\\frame-07-at-33s.png",
+      "time": 33
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\final-frames\\frame-08-at-38s.png",
+      "time": 38
+    }
+  ],
+  "contactSheets": [
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\final-frames\\contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.102",
+    "latestVersion": "0.9.102",
+    "updateAvailable": false,
+    "checkedAt": "2026-11-27T03:46:12.709Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 2
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "outputDir": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\audio-sync-frames",
+  "frames": [
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\audio-sync-frames\\frame-00-at-7s.png",
+      "time": 7
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\audio-sync-frames\\frame-01-at-13.3s.png",
+      "time": 13.3
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\audio-sync-frames\\frame-02-at-17.25s.png",
+      "time": 17.25
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\audio-sync-frames\\frame-03-at-23.65s.png",
+      "time": 23.65
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\audio-sync-frames\\frame-04-at-28.65s.png",
+      "time": 28.65
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\audio-sync-frames\\frame-05-at-38s.png",
+      "time": 38
+    }
+  ],
+  "contactSheets": [
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\audio-sync-frames\\contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.102",
+    "latestVersion": "0.9.102",
+    "updateAvailable": false,
+    "checkedAt": "2026-11-27T03:46:12.709Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 2
+  }
+}

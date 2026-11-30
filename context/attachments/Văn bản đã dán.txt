@@ -1,0 +1,109 @@
+Hãy cài đặt và sử dụng bộ skill **HyperFrames** của HeyGen để tạo một video SaaS Motion Graphics hướng dẫn nội bộ bằng HTML, CSS, JavaScript và GSAP, sau đó render ra file MP4 (1280x720, 16:9, 30fps, thời lượng ~38–42 giây).
+
+### 0. Cài đặt & Tham khảo Skill HyperFrames
+Trước khi bắt đầu code, hãy đọc và cài đặt bộ skill từ các nguồn sau:
+- GitHub chính thức: https://github.com/heygen-com/hyperframes
+- Tham khảo spec skill creative: https://mcpservers.org/vi/agent-skills/heygen-com/hyperframes-creative
+- Lệnh cài skill vào môi trường agent (chạy nếu chưa có):
+  `npx skills add heygen-com/hyperframes`
+  *(Lưu ý: nếu skill `hyperframes-creative` đã được gộp vào skill chính `hyperframes` trong repo mới, hãy dùng bộ skill `hyperframes` mới nhất từ repo `heygen-com/hyperframes` và tuân thủ đúng cấu trúc project, design spec `frame.md`/`design.md` và pipeline render MP4 bằng Chromium + FFmpeg của nó).*
+
+---
+
+### 1. Tài nguyên & Hệ thống thiết kế (Design System)
+- **Thương hiệu:** SRT ĐÔNG BẮC
+- **Logo:** Dùng file logo có sẵn tại `./assets/logo-srt.png` (đặt ở Scene 2 và Scene 6).
+- **Hệ thống:** `mkt.onefest.vn` — Mục `3. Đăng ký nạp tiền đăng tin` (Kênh `batdongsan.com.vn`).
+- **Typography:** Font hỗ trợ tiếng Việt đầy đủ (`Be Vietnam Pro` hoặc `Inter` từ Google Fonts). Mọi con số nhảy counter bắt buộc dùng `font-variant-numeric: tabular-nums` để không bị giật ngang khi đếm số.
+- **Bảng màu (Dark SaaS Navy):**
+  - Nền chính: Gradient tối `#060D1F` → `#0B1A3C`, phủ lớp lưới grid mảnh `1px` (`rgba(255,255,255,0.04)`) và các quầng sáng radial glow mềm phía sau khu vực trọng tâm.
+  - Màu thương hiệu SRT Đông Bắc: Xanh Navy `#13316E`, Đỏ nhấn `#E11D48` / `#D9232E`.
+  - Màu trạng thái UI: Xanh dương CTA `#2563EB`, Xanh lá thành công `#22C55E`, Đỏ cảnh báo `#EF4444`.
+  - Card UI: Nền kính tối `#0F1E3D` (opacity 0.9), viền mảnh `1px solid rgba(255,255,255,0.12)`, bo góc `14px–16px`, đổ bóng sâu.
+
+---
+
+### 2. Ngôn ngữ chuyển động (Motion Choreography & Easing Specs)
+Áp dụng xuyên suốt các kỹ thuật motion sau bằng GSAP Timeline:
+1. **Chuyển cảnh Zoom-Blur Cross-Dissolve:** Khi kết thúc một scene, container cũ thu nhỏ nhẹ (`scale: 1 -> 0.95`) hoặc phóng nhẹ (`scale: 1 -> 1.06`) kèm `filter: blur(10px)` và `opacity: 0` trong `0.35s`; scene mới đi vào từ `scale: 0.94 -> 1.0`, `opacity: 0 -> 1` với easing `power3.out`.
+2. **Tạo chiều sâu bằng độ nghiêng & Blur lớp nền:** Các thẻ thông báo/giấy tờ nổi ở cảnh mở đầu có góc xoay nhẹ (`rotate(-3deg)`, `rotate(4deg)`) và đổ bóng mềm; khi chuyển sang cảnh Outro, các thẻ UI cũ được làm mờ (`blur(6px)`, `opacity: 0.18`) ở lớp nền phía sau.
+3. **Con trỏ chuột giả lập (Simulated SVG Cursor):** Con trỏ mũi tên trắng viền đen di chuyển mượt theo đường cong/tọa độ bằng `power2.inOut`. Tại mỗi điểm click: nút đích co nhẹ (`scale: 0.95 -> 1.0` trong `0.15s`), phát vòng sáng pulse viền xanh/trắng, và kích hoạt hiệu ứng kế tiếp.
+4. **Counter & Micro-interactions:**
+   - Số tiền/số lượng chạy tăng/giảm mượt (`gsap.to` trên object giá trị kết hợp `Math.round` + format `vi-VN`).
+   - Badge số lượng, dấu tích xanh, nhãn delta (`-2`, `+1`) bật ra với `scale: 0 -> 1`, easing `back.out(1.7)`.
+   - Các dòng bảng và thẻ con xuất hiện nối tiếp với `stagger: 0.06s`, trượt lên `y: 16 -> 0`.
+   - Toast notification trượt từ trên xuống (`y: -24 -> 0`, `opacity: 0 -> 1`) với viền phát sáng nhẹ.
+
+---
+
+### 3. Kịch bản & Chuyển động từng Scene (0s – 40s)
+
+**Scene 1 (0s – 4.5s): Hook — Nhắc mốc thời gian & Vấn đề**
+- *Nhịp 1 (0s – 1.8s):* Nền tối, bên trái hiện pill badge viền đỏ `"MỖI THÁNG 2 ĐỢT"` + chữ trắng lớn **`"Đăng ký nạp tiền..."`** trượt từ dưới lên (`y: 20 -> 0`). Bên phải hiện 1 thẻ giấy/card hơi nghiêng (`rotate(3deg)`) mô phỏng lịch đợt nạp kèm ghi chú vàng nổi bên trên (`rotate(-2deg)`): *"Quên đăng ký trước ngày nạp = Tự khóa đợt!"*.
+- *Nhịp 2 (1.8s – 4.5s):* Hiện tiếp dòng chữ nhấn mạnh **`"...đừng để bị khóa tháng mới!"`**, thêm thẻ cảnh báo thứ 2 xoay `-3deg`: `"5 ngày cuối tháng: Nộp bill truy thu đúng hạn"`.
+
+**Scene 2 (4.5s – 8s): Brand Intro & Điều hướng hệ thống**
+- Zoom-blur chuyển cảnh vào trung tâm: xuất hiện **Logo SRT ĐÔNG BẮC** (`./assets/logo-srt.png`) cùng vòng tròn ánh sáng đồng tâm lan tỏa ra ngoài (`scale: 0.6 -> 1.4`, `opacity: 0.6 -> 0`).
+- Xung quanh logo có 4 thẻ pill nhỏ bay lơ lửng tạo quỹ đạo nhẹ: `mkt.onefest.vn`, `batdongsan.com.vn`, `Mỗi tháng 2 đợt`, `Hỗ trợ 50%`.
+- Dưới logo hiện chữ `mkt.onefest.vn` và nút/mục **`3. Đăng ký nạp tiền đăng tin`**. Con trỏ chuột bay vào và **click** vào mục này → chuyển cảnh zoom vào giao diện web.
+
+**Scene 3 (8s – 19s): Phần 1 — 6 Bước Đăng ký nạp tiền (Mockup UI `mkt.onefest.vn`)**
+Hiển thị khung Dashboard web bo góc lớn ở trung tâm với thanh tiêu đề `mkt.onefest.vn · Mục 3: Đăng ký nạp tiền đăng tin`:
+- **Bước 1–3 (8s – 12.5s):** Các ô form hiện ra theo thứ tự `stagger`:
+  - Ô 1: **Đăng nhập** (`Mã nhân viên` + `Mã PIN` — note nhỏ: *Dùng chung trang Nghiệm thu*).
+  - Ô 2: **Chọn Tháng & Khối kinh doanh** (click chọn *Tháng hiện tại / Tháng sau*).
+  - Ô 3: **Email `batdongsan.com.vn`** (tự động điền sẵn & hiện icon ổ khóa xanh: *Đã khóa, cần đổi liên hệ Phòng Marketing*).
+- **Bước 4 (12.5s – 16.5s): Chọn số tiền & Tự động tính toán:**
+  - Hiển thị dãy nút chọn mức nạp từng đợt: `Không nạp` | `1.000.000` | `2.000.000` | `3.000.000` (note nhỏ: *Chẵn theo triệu, tổng 2 đợt tối đa 5.000.000đ/tháng*).
+  - Con trỏ chuột di chuyển và **click** chọn **`2.000.000`** (nút sáng xanh dương).
+  - Ngay lập tức, 3 thẻ số liệu bên dưới chạy counter đồng bộ:
+    - `Tổng nạp cả tháng`: chạy lên **`2.000.000đ`**
+    - `Công ty hỗ trợ`: chạy lên **`1.000.000đ`** (chữ xanh lá)
+    - `Truy thu (bạn chi trả)`: chạy lên **`1.000.000đ`** (chữ đỏ)
+- **Bước 5–6 (16.5s – 19s): Gửi & Trạng thái:**
+  - Con trỏ **click** nút **`Gửi đăng ký`** (hiện note nhỏ: *Trước ngày nạp có thể sửa bằng `Lưu thay đổi` trong `Lịch sử của tôi`*).
+  - Badge trạng thái ở góc thẻ bật pop thành **`Đã nạp`** (xanh lá) kèm dấu tích.
+
+**Scene 4 (19s – 31s): Phần 2 — 5 Bước Nộp truy thu (5 ngày cuối tháng)**
+Zoom-blur chuyển sang giao diện **`Lịch sử của tôi`** (phía trên có thanh cảnh báo đỏ nhấp nháy nhẹ: *"Mở trong 5 ngày cuối tháng · VD: 26/11 – 30/11"*):
+- **Bước 1–2 (19s – 22s):** Dòng tháng cần nộp hiện badge đỏ `Chưa nộp truy thu`. Con trỏ di chuyển và **click** nút đỏ **`Nộp truy thu`**.
+- **Bước 3 (22s – 26.5s): Bật khung Thanh toán QR VietinBank:**
+  - Card chia 2 cột trượt vào:
+    - Cột trái: Mã QR vuông sắc nét (dựng bằng SVG) + logo/tên **VietinBank**.
+    - Cột phải:
+      - Số tài khoản: **`103882948478`**
+      - Chủ tài khoản: **`TRAN THI THANH THUY`**
+      - Nội dung CK: **`Truy thu dang tin T11 DB0123`** *(Thay T11 = tháng nộp, DB0123 = Mã NV)*
+  - Con trỏ **click** nút **`Sao chép`** cạnh nội dung chuyển khoản → bật Toast xanh lá ở góc trên: *"✓ Đã sao chép nội dung chuyển khoản"*.
+- **Bước 4–5 (26.5s – 31s): Gửi bill & Mở khóa ngay:**
+  - Khung `Đính kèm ảnh bill` hiện preview ảnh giao dịch thành công → Con trỏ **click** nút xanh **`Gửi bill xác nhận đã nộp`**.
+  - Trạng thái chuyển sang **`Đã gửi bill, chờ kế toán xác nhận`** → Toast xanh lá nổi bật trượt xuống: **"✓ Đã mở khóa đăng ký tháng mới!"** (kèm tag nhỏ: *Kế toán kiểm tra → xác nhận `Đã truy thu`*).
+
+**Scene 5 (31s – 36s): Bảng Mức Truy Thu & 3 Lưu ý sống còn**
+Bố cục 2 card song song trượt vào từ hai bên:
+- **Card trái — Bảng Mức Truy Thu (Hỗ trợ 50%):**
+  5 dòng hiện ra với `stagger: 0.05s`:
+  - `1.000.000đ` → Hỗ trợ `500.000đ` | Truy thu `500.000đ`
+  - `2.000.000đ` → Hỗ trợ `1.000.000đ` | Truy thu `1.000.000đ`
+  - `3.000.000đ` → Hỗ trợ `1.500.000đ` | Truy thu `1.500.000đ`
+  - `4.000.000đ` → Hỗ trợ `2.000.000đ` | Truy thu `2.000.000đ`
+  - `5.000.000đ` → Hỗ trợ `2.500.000đ` | Truy thu `2.500.000đ`
+- **Card phải — Lưu ý quan trọng (viền đỏ nhạt):**
+  - Chưa gửi bill tháng trước → **Khóa đăng ký tháng mới**.
+  - Bill sai bị Kế toán trả lại → Bấm **`Gửi lại bill`**.
+  - Đợt `Đã khóa` / nạp phát sinh ngày khác → Liên hệ **Phòng Marketing / Giám đốc Kinh doanh**.
+
+**Scene 6 (36s – 40s): Outro**
+- Các card của Scene 5 lùi ra sau, làm mờ nhẹ (`blur(6px)`, `opacity: 0.15`).
+- Chính giữa hiện **Logo SRT ĐÔNG BẮC** (`./assets/logo-srt.png`).
+- Hai dòng headline lớn:
+  - Dòng 1: **"Đăng ký đúng đợt."**
+  - Dòng 2: **"Nộp bill đúng hạn."** (từ *"đúng hạn"* tô màu nhấn xanh/đỏ thương hiệu).
+- Nút pill nổi bật: **`mkt.onefest.vn`**
+- Dòng nhỏ dưới cùng: *Phòng Marketing & Kế toán · SRT Đông Bắc*
+
+---
+
+### 4. Yêu cầu kiểm tra & Xuất file
+- Tách code sạch sẽ theo chuẩn HyperFrames, đảm bảo chữ không bị tràn khung, không đè lên nhau ở mọi frame từ `0s` đến `40s`.
+- Tự kiểm tra preview các frame mốc quan trọng (0s, 5s, 13s, 23s, 33s, 38s) và render thành công ra file `output.mp4` (1280x720).

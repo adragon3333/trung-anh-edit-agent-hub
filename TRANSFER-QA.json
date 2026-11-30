@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-30",
+  "fresh_python_environment": "3.12.15; dependencies installed from repo requirements; Earshot built from vendor",
+  "syntax": "Python entry points/helpers compile, all frontend JS parse; Setup-Windows.ps1 parses",
+  "routes": 9,
+  "earshot_previews": 922,
+  "earshot_sha256": "all matched",
+  "threads_sfx": 134,
+  "skills": 8,
+  "integration": [
+    "earshot synthesis",
+    "mix AAC + limiter + stream duration/non-silence",
+    "land tracking render",
+    "Whisper actual word timestamps",
+    "ASS burn",
+    "translation synthetic text"
+  ],
+  "hyperframes": [
+    "init",
+    "preview HTTP ready",
+    "check",
+    "render draft and full decode",
+    "export",
+    "import",
+    "add agent-cursor"
+  ],
+  "limitations": [
+    "GUI not controlled; QA via code/API/media decode.",
+    "Whisper and headless browser paths reused for integration; dependency environment and FFmpeg/FFprobe restored fresh. Optional model/browser download commands not end-to-end run here.",
+    "HyperFrames preview --stop refused because CLI could not prove process ownership in this environment. No forced stop fallback added."
+  ],
+  "original_media_bytes": 446623764,
+  "original_media_hash_restore": "passed all 3 files",
+  "secret_scan": "no token/private-key patterns in tracked text; local configuration and credentials ignored",
+  "git_file_count_before_final_docs": 3133,
+  "new_demo_status": "waiting for new user voice, script saved, no demo render yet"
+}

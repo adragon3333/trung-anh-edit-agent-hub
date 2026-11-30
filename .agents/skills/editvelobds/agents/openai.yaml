@@ -1,0 +1,4 @@
+interface:
+  display_name: "Edit vẽ lô BĐS"
+  short_description: "Vẽ ranh lô đất và glow Saber trên video flycam"
+  default_prompt: "Dùng $editvelobds để dựng video flycam vẽ ranh lô đất bằng HyperFrames theo footage và sơ đồ tôi cung cấp."

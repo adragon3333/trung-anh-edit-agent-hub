@@ -1,0 +1,27 @@
+{
+  "pass": true,
+  "entry": "/",
+  "routes": [
+    "/studio",
+    "/skills/saas",
+    "/skills/land",
+    "/sounds/threads",
+    "/sounds/earshot",
+    "/tools/subtitles",
+    "/tools/mixer"
+  ],
+  "popup": false,
+  "earshotCards": 40,
+  "threadsCards": 134,
+  "checks": [
+    "deep-link HTTP/reload",
+    "Back/Forward",
+    "sidebar active state",
+    "Earshot preview play/pause",
+    "Threads preview play/pause",
+    "all module pages",
+    "no dialog"
+  ],
+  "visualBrowserReview": false
+}
+HyperFrames page: route, templates, 448 catalog, search, submit payload and separate-tab editor link passed.

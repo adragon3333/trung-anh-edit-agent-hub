@@ -1,0 +1,10 @@
+{
+  "previewsReady": 922,
+  "sizeMiB": 29.13,
+  "audioHeadersValidated": 922,
+  "rangeRequestsTested": 21,
+  "medianLocalResponseMs": 1.64,
+  "maxLocalResponseMs": 2.58,
+  "browserCache": "immutable 1 year",
+  "note": "HTTP response latency, not measured speaker output latency"
+}

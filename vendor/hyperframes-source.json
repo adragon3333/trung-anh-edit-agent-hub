@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/heygen-com/hyperframes",
+  "commit": "afa27ba73510efb2a8bf246914c5ac123ac01d38",
+  "cli_version": "0.9.102",
+  "license": "Apache-2.0",
+  "note": "CLI restored by launcher; full upstream source can be cloned at this commit."
+}

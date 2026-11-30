@@ -1,0 +1,200 @@
+{
+  "runtime": {
+    "version": "0.9.102",
+    "cli": true,
+    "node": true,
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "license": "Apache-2.0",
+    "repoPath": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\work\\hyperframes-repo",
+    "projectRoot": "C:\\Users\\Admin\\Documents\\Codex\\2026-11-27\\files-pasted-by-the-user-h\\outputs\\edit-agent-hub\\data\\hyperframes\\projects",
+    "blocks": 210,
+    "components": 238,
+    "templates": 9
+  },
+  "templates": 9,
+  "items": 448,
+  "studioUrl": "http://127.0.0.1:64367/#project/8771bdc10ba8",
+  "project": "8771bdc10ba8",
+  "importedProject": "8cdf774736ce",
+  "renderDuration": "10.000000",
+  "fullDecode": "passed",
+  "jobs": [
+    {
+      "id": "7089e83b3f8c",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796032222.7826877,
+      "result": {
+        "files": [],
+        "project": {
+          "id": "8771bdc10ba8",
+          "name": "Trung Anh — HyperFrames QA",
+          "template": "blank",
+          "created": 1796032240.912566,
+          "root": ".",
+          "brief": "Runtime integration smoke test"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    },
+    {
+      "id": "756558fb67c9",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796032240.9982557,
+      "result": {
+        "files": [
+          {
+            "name": "preview.log",
+            "url": "/files/756558fb67c9/preview.log",
+            "id": "756558fb67c9/preview.log"
+          }
+        ],
+        "project": {
+          "id": "8771bdc10ba8",
+          "name": "Trung Anh — HyperFrames QA",
+          "template": "blank",
+          "created": 1796032240.912566,
+          "root": ".",
+          "brief": "Runtime integration smoke test",
+          "port": 64367,
+          "previewUrl": "http://127.0.0.1:64367/#project/8771bdc10ba8"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    },
+    {
+      "id": "ac2904714d00",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796032245.0344055,
+      "result": {
+        "files": [
+          {
+            "name": "check.json",
+            "url": "/files/ac2904714d00/check.json",
+            "id": "ac2904714d00/check.json"
+          }
+        ],
+        "project": {
+          "id": "8771bdc10ba8",
+          "name": "Trung Anh — HyperFrames QA",
+          "template": "blank",
+          "created": 1796032240.912566,
+          "root": ".",
+          "brief": "Runtime integration smoke test",
+          "port": 64367,
+          "previewUrl": "http://127.0.0.1:64367/#project/8771bdc10ba8"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    },
+    {
+      "id": "b7c13745a9c2",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796032253.085321,
+      "result": {
+        "files": [
+          {
+            "name": "result.mp4",
+            "url": "/files/b7c13745a9c2/result.mp4",
+            "id": "b7c13745a9c2/result.mp4"
+          },
+          {
+            "name": "check.json",
+            "url": "/files/b7c13745a9c2/check.json",
+            "id": "b7c13745a9c2/check.json"
+          },
+          {
+            "name": "probe.json",
+            "url": "/files/b7c13745a9c2/probe.json",
+            "id": "b7c13745a9c2/probe.json"
+          }
+        ],
+        "project": {
+          "id": "8771bdc10ba8",
+          "name": "Trung Anh — HyperFrames QA",
+          "template": "blank",
+          "created": 1796032240.912566,
+          "root": ".",
+          "brief": "Runtime integration smoke test",
+          "port": 64367,
+          "previewUrl": "http://127.0.0.1:64367/#project/8771bdc10ba8"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    },
+    {
+      "id": "a1c3912bb7b2",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796032310.8849828,
+      "result": {
+        "files": [
+          {
+            "name": "hyperframes-project.zip",
+            "url": "/files/a1c3912bb7b2/hyperframes-project.zip",
+            "id": "a1c3912bb7b2/hyperframes-project.zip"
+          }
+        ],
+        "project": {
+          "id": "8771bdc10ba8",
+          "name": "Trung Anh — HyperFrames QA",
+          "template": "blank",
+          "created": 1796032240.912566,
+          "root": ".",
+          "brief": "Runtime integration smoke test",
+          "port": 64367,
+          "previewUrl": "http://127.0.0.1:64367/#project/8771bdc10ba8"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    },
+    {
+      "id": "8b5894b33d59",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796032311.911525,
+      "result": {
+        "files": [],
+        "project": {
+          "id": "8cdf774736ce",
+          "name": "QA Imported HyperFrames",
+          "template": "import",
+          "created": 1796032312.1664798,
+          "root": "source"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    },
+    {
+      "id": "a771394a8e1e",
+      "type": "hyperframes",
+      "status": "done",
+      "created": 1796032312.922038,
+      "result": {
+        "files": [
+          {
+            "name": "add.json",
+            "url": "/files/a771394a8e1e/add.json",
+            "id": "a771394a8e1e/add.json"
+          }
+        ],
+        "project": {
+          "id": "8cdf774736ce",
+          "name": "QA Imported HyperFrames",
+          "template": "import",
+          "created": 1796032312.1664798,
+          "root": "source"
+        },
+        "note": "Project HyperFrames đã cập nhật; preview không tự mở cửa sổ trình duyệt."
+      }
+    }
+  ],
+  "demoProject": "105449b01d68",
+  "demoStudioUrl": "http://127.0.0.1:59498/#project/105449b01d68",
+  "frameReview": "blank scaffold Title renders correctly",
+  "editorMode": "separate tab, respects X-Frame-Options SAMEORIGIN",
+  "invalidZipTraversal": "rejected"
+}

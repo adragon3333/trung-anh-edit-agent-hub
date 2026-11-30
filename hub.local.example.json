@@ -1,0 +1,6 @@
+{
+  "ffmpeg": "C:/tools/ffmpeg/bin/ffmpeg.exe",
+  "ffprobe": "C:/tools/ffmpeg/bin/ffprobe.exe",
+  "node": "C:/Program Files/nodejs/node.exe",
+  "model": ".runtime/models/whisper-small"
+}

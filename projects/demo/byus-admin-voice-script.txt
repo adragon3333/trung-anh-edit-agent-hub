@@ -1,0 +1,79 @@
+Chào anh chị! Trong video này, mình sẽ hướng dẫn các thao tác quản trị cơ bản trên website BYUS Coffee, gồm đăng tin tức, thêm sản phẩm, chỉnh sửa nội dung trang chủ và cài đặt phí vận chuyển. Mình sẽ đi lần lượt từng phần để anh chị dễ theo dõi và thực hiện lại.
+
+Trước tiên, anh chị mở website, truy cập đường dẫn quản trị bằng cách thêm phần wp-admin phía sau tên miền. Tại màn hình đăng nhập, nhập tên tài khoản và mật khẩu đã được bàn giao, sau đó bấm Log In để vào trang quản trị.
+
+Đầu tiên là phần đăng tin tức. Ở menu bên trái, anh chị chọn Posts, sau đó bấm Add Post để tạo bài viết mới.
+
+Tại đây, ô phía trên là tiêu đề bài viết. Anh chị nhập tiêu đề ngắn gọn, thể hiện đúng nội dung muốn đăng. Phần khung lớn bên dưới dùng để nhập nội dung chi tiết.
+
+Trong quá trình soạn thảo, anh chị có thể bôi đen đoạn chữ cần chỉnh, rồi sử dụng thanh công cụ phía trên để in đậm, in nghiêng, căn lề hoặc tạo danh sách. Ví dụ, bấm biểu tượng chữ B để in đậm và chữ I để in nghiêng. Nên chia nội dung thành các đoạn rõ ràng để người đọc dễ theo dõi.
+
+Để chèn ảnh, anh chị đặt con trỏ tại vị trí muốn thêm ảnh trong bài, rồi chọn Add Media. Nếu ảnh đã có sẵn, chọn ảnh trong Media Library. Nếu là ảnh mới, chuyển sang Upload files để tải ảnh từ máy tính lên. Sau khi chọn đúng ảnh, bấm Insert into post để đưa ảnh vào bài viết.
+
+Muốn chỉnh ảnh vừa chèn, anh chị bấm trực tiếp vào ảnh. Thanh công cụ nhỏ sẽ hiện ra để chọn căn trái, căn giữa hoặc căn phải. Nếu cần chỉnh kích thước, mở phần sửa ảnh bằng biểu tượng cây bút, rồi chọn kích thước phù hợp, chẳng hạn Full Size để dùng kích thước đầy đủ. Sau khi chỉnh, lưu lại thay đổi của ảnh.
+
+Khi đã hoàn thành nội dung, anh chị chuyển sang cột bên phải. Trong mục Categories, chọn danh mục phù hợp với bài viết. Tiếp theo, tại Featured image, chọn Set featured image để tải lên hoặc chọn ảnh đại diện.
+
+Anh chị lưu ý: ảnh chèn trong nội dung và ảnh đại diện là hai phần riêng biệt. Mình chèn ảnh trong bài rồi thì vẫn cần chọn ảnh đại diện nếu muốn bài có hình ở danh sách tin tức.
+
+Cuối cùng, kiểm tra lại tiêu đề, nội dung, danh mục và ảnh đại diện. Anh chị có thể bấm Preview để xem trước, sau đó chọn Publish để đăng bài. Nếu chỉnh sửa một bài đã đăng, nút lưu thay đổi sẽ là Update.
+
+Tiếp theo là phần thêm sản phẩm. Ở menu bên trái, anh chị chọn Products, rồi bấm Add new product.
+
+Đầu tiên, nhập tên sản phẩm vào ô phía trên. Bên dưới là Product description, tức phần mô tả dài. Đây là nơi trình bày chi tiết về sản phẩm, đặc điểm, cách sử dụng hoặc các thông tin cần giới thiệu với khách hàng. Cách định dạng chữ và chèn ảnh tương tự phần tin tức vừa rồi.
+
+Kéo xuống mục Product data để thiết lập thông tin bán hàng. Nếu sản phẩm chỉ có một lựa chọn, anh chị để loại Simple product. Trong phần General, nhập giá bán thông thường tại Regular price. Nếu có chương trình giảm giá, nhập thêm giá khuyến mại tại Sale price.
+
+Với sản phẩm có nhiều lựa chọn, chẳng hạn một gói, hai gói hoặc ba gói, anh chị đổi loại sản phẩm sang Variable product. Lúc này, mình sẽ tạo thuộc tính và các biến thể để khách có thể lựa chọn khi mua hàng.
+
+Đầu tiên, mở tab Attributes và bấm Add new. Tại ô Name, nhập tên thuộc tính. Ví dụ trong video là Pack size, tức quy cách đóng gói.
+
+Ở ô Value, nhập các lựa chọn của thuộc tính. Mỗi lựa chọn cần được ngăn cách bằng dấu gạch đứng. Ví dụ, một gói, dấu gạch đứng, hai gói, dấu gạch đứng, rồi ba gói. Lưu ý đây là dấu gạch đứng, không phải dấu gạch chéo hay dấu phẩy.
+
+Anh chị tích Used for variations để hệ thống sử dụng thuộc tính này tạo biến thể. Nếu muốn thuộc tính hiển thị ở trang sản phẩm, giữ tích Visible on the product page. Sau đó, bấm Save attributes để lưu.
+
+Tiếp theo, chuyển sang tab Variations. Sử dụng chức năng tạo biến thể từ các thuộc tính vừa lưu, rồi xác nhận để hệ thống tạo danh sách lựa chọn. Sau bước này, anh chị sẽ thấy các biến thể tương ứng với từng quy cách đóng gói.
+
+Bây giờ mình cần nhập giá cho các biến thể. Nếu các biến thể dùng chung một mức giá, anh chị có thể chọn Bulk actions, rồi chọn Set regular prices để nhập giá bán thông thường cho toàn bộ. Nếu có giá khuyến mại chung, thực hiện tương tự với Set sale prices.
+
+Nếu mỗi biến thể có một mức giá khác nhau, anh chị mở từng biến thể bằng nút Edit và nhập giá riêng cho lựa chọn đó. Kiểm tra đủ giá cho các biến thể muốn bán, rồi bấm Save changes để lưu lại.
+
+Phía dưới là Product short description, tức mô tả ngắn. Anh chị nên viết phần này thật súc tích, tập trung vào những điểm nổi bật nhất để khách nhanh chóng nắm được thông tin khi mở trang sản phẩm.
+
+Ngoài ra, website có phần BYUS Coffee details để bổ sung thông tin riêng của từng sản phẩm. Origin là xuất xứ. Processing method là phương pháp chế biến. Tasting notes là ghi chú hương vị. Brewing guide là hướng dẫn pha. Anh chị điền nội dung tương ứng với sản phẩm đang đăng.
+
+Sau đó, chuyển sang cột bên phải để hoàn thiện phần hình ảnh và phân loại. Product image là ảnh đại diện chính của sản phẩm. Product gallery là thư viện ảnh bổ sung, dùng để thêm các góc chụp hoặc hình ảnh chi tiết. Còn Product categories là nơi chọn danh mục sản phẩm phù hợp.
+
+Khi đã nhập xong, anh chị kiểm tra lại tên, mô tả, giá bán, các biến thể, hình ảnh và danh mục. Bấm Publish để đăng sản phẩm lên website. Sau khi đăng, chọn View product để kiểm tra trang hiển thị thực tế. Với sản phẩm có biến thể, thử bấm từng lựa chọn để xem thông tin và giá đã đúng chưa.
+
+Nếu cần sửa sản phẩm đã đăng, anh chị quay lại Products, mở sản phẩm cần sửa, cập nhật thông tin rồi bấm Update.
+
+Phần tiếp theo là chỉnh sửa nội dung ở trang chủ. Anh chị mở trang chủ của website khi đang đăng nhập tài khoản quản trị. Trên thanh công cụ phía trên, di chuột vào Edit Page, rồi chọn Edit with UX Builder.
+
+Khi trình chỉnh sửa mở ra, anh chị có thể chọn trực tiếp phần tử muốn sửa ngay trên bản xem trước. Chọn đúng phần tử thì các tùy chỉnh tương ứng sẽ xuất hiện ở bảng bên trái.
+
+Ví dụ, để thay ảnh banner, anh chị bấm vào vùng banner. Trong phần Background bên trái, chọn Change media, rồi chọn ảnh có sẵn hoặc tải ảnh mới lên. Xác nhận ảnh và xem lại cách hiển thị trên banner. Nếu cần, điều chỉnh vị trí ảnh để phần nội dung quan trọng nằm trong khung nhìn, sau đó bấm Apply.
+
+Với phần chữ, anh chị chọn khối text rồi nhấn đúp chuột trái để mở bảng chỉnh sửa nội dung. Nếu chưa hiện trình soạn thảo, chọn Open Text Editor. Tại đây, mình có thể sửa câu chữ, xuống dòng, in đậm, in nghiêng hoặc điều chỉnh định dạng theo nhu cầu.
+
+Sau khi sửa chữ, bấm OK để xác nhận. Tiếp tục kiểm tra bản xem trước, rồi bấm Apply nếu bảng tùy chỉnh đang yêu cầu áp dụng thay đổi.
+
+Các hình ảnh, đoạn chữ và phần tử khác phía dưới cũng thao tác tương tự: chọn đúng phần cần sửa, thay đổi nội dung, rồi áp dụng. Với những trang khác được dựng bằng UX Builder, anh chị mở trang tương ứng và thực hiện theo cách này.
+
+Anh chị nhớ bấm Update để lưu toàn bộ thay đổi của trang. Sau đó quay lại website và tải lại trang để kiểm tra nội dung mới đã hiển thị đúng chưa.
+
+Cuối cùng là phần cài đặt phí vận chuyển. Anh chị quay lại trang quản trị, chọn WooCommerce, vào Settings, rồi mở tab Shipping.
+
+Trong Shipping zones, website hiện có vùng Philippines. Anh chị bấm Edit tại vùng này để mở cấu hình.
+
+Ở phần Shipping methods, mình đang có phương thức Standard delivery. Bấm Edit tại dòng phương thức này, rồi tìm ô Cost. Trong video, giá trị đang được đặt là một trăm năm mươi. Nếu muốn thay đổi phí vận chuyển, anh chị nhập mức phí mới vào ô này, sau đó bấm Save.
+
+Phía trên là Zone regions, tức các khu vực được áp dụng cho vùng giao hàng đang chỉnh sửa. Hiện tại, mục này đang chọn Philippines. Những khu vực còn lại chưa có phương thức vận chuyển trong cấu hình đang hiển thị.
+
+Nếu muốn mở rộng phạm vi giao hàng và áp dụng cùng phương thức, cùng mức phí này, anh chị chọn thêm các quốc gia hoặc khu vực cần phục vụ tại đây. Sau khi điều chỉnh, bấm Save changes để lưu cấu hình vùng.
+
+Nếu mỗi khu vực có mức phí khác nhau, mình nên tạo vùng giao hàng riêng và thiết lập mức phí tương ứng. Khi mở rộng sang khu vực mới, cũng cần kiểm tra cài đặt quốc gia được phép bán và giao hàng trong phần General của WooCommerce, để cấu hình hoạt động đồng bộ.
+
+Sau cùng, anh chị thử kiểm tra ở trang thanh toán bằng một địa chỉ thuộc khu vực vừa cấu hình, để chắc chắn phương thức và phí vận chuyển hiển thị đúng.
+
+Như vậy, anh chị đã nắm được bốn nhóm thao tác chính: đăng tin tức, thêm và chỉnh sửa sản phẩm, cập nhật nội dung trang chủ bằng UX Builder, cùng cài đặt phí vận chuyển. Mỗi lần chỉnh sửa, mình chỉ cần nhớ kiểm tra lại nội dung và bấm đúng nút lưu hoặc cập nhật là được.

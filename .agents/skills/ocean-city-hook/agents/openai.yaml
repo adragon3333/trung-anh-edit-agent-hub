@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ocean City Hook"
+  short_description: "Dựng hook BĐS với chữ, bóng mềm, zoom và khóa mặt"
+  default_prompt: "Dùng $ocean-city-hook dựng hook từ footage của tôi theo kiểu chữ và bóng mềm V4, với zoom bám lời và khóa khuôn mặt."

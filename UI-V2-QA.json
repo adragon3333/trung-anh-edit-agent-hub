@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "heroSlides": 5,
+  "skillCards": 5,
+  "soundCards": 3,
+  "workflowCards": 3,
+  "checks": [
+    "loader",
+    "carousel next/dot/auto",
+    "filters",
+    "favorites",
+    "dropdown",
+    "theme",
+    "mobile menu",
+    "sound search",
+    "all studio modules",
+    "asset HTTP"
+  ],
+  "visualBrowserReview": false
+}

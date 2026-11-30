@@ -1,0 +1,196 @@
+{
+  "referenceDurationSeconds": 42.109375,
+  "videoDurationSeconds": 42.13333333333333,
+  "fps": 30,
+  "frames": 1264,
+  "voiceStartSeconds": 0,
+  "exportAudioStreams": 1,
+  "slots": [
+    {
+      "scene": "hook",
+      "start": 0,
+      "duration": 6.85
+    },
+    {
+      "scene": "brand",
+      "start": 6.5,
+      "duration": 5.35
+    },
+    {
+      "scene": "register",
+      "start": 11.5,
+      "duration": 9.65
+    },
+    {
+      "scene": "repay",
+      "start": 20.8,
+      "duration": 10.1
+    },
+    {
+      "scene": "rules",
+      "start": 30.55,
+      "duration": 7.15
+    },
+    {
+      "scene": "outro",
+      "start": 37.35,
+      "duration": 4.783333333333331
+    }
+  ],
+  "anchors": [
+    {
+      "timeMs": 0,
+      "voice": "Chào anh em",
+      "selector": "#hook-hello"
+    },
+    {
+      "timeMs": 1000,
+      "voice": "Mỗi tháng hai đợt nạp",
+      "selector": "#hook-calendar"
+    },
+    {
+      "timeMs": 3820,
+      "voice": "Quên là tự khóa suất",
+      "selector": "#hook-payoff"
+    },
+    {
+      "timeMs": 5120,
+      "voice": "Không ai giành đâu",
+      "selector": "#hook-warning"
+    },
+    {
+      "timeMs": 6560,
+      "voice": "Vào Marketing chấm Onefest chấm vê en",
+      "selector": "#brand-entry h2"
+    },
+    {
+      "timeMs": 9600,
+      "voice": "Chọn mục ba",
+      "selector": "#brand-nav"
+    },
+    {
+      "timeMs": 11560,
+      "voice": "Đăng nhập",
+      "selector": "#register-f1"
+    },
+    {
+      "timeMs": 12120,
+      "voice": "Chọn tháng và khối kinh doanh",
+      "selector": "#register-f2"
+    },
+    {
+      "timeMs": 13620,
+      "voice": "Email cần đổi",
+      "selector": "#register-f3"
+    },
+    {
+      "timeMs": 15850,
+      "voice": "Nạp hai triệu",
+      "selector": "#register-amount"
+    },
+    {
+      "timeMs": 17150,
+      "voice": "Công ty hỗ trợ một triệu",
+      "selector": "#register-support"
+    },
+    {
+      "timeMs": 18280,
+      "voice": "Anh em trả một triệu",
+      "selector": "#register-due"
+    },
+    {
+      "timeMs": 19860,
+      "voice": "Bấm Gửi đăng ký",
+      "selector": "#register-send"
+    },
+    {
+      "timeMs": 20880,
+      "voice": "Năm ngày cuối tháng",
+      "selector": "#repay-alert"
+    },
+    {
+      "timeMs": 22040,
+      "voice": "Vào Lịch sử của tôi",
+      "selector": "#repay-history"
+    },
+    {
+      "timeMs": 23280,
+      "voice": "Chọn Nộp truy thu",
+      "selector": "#repay-open"
+    },
+    {
+      "timeMs": 24380,
+      "voice": "Quét QR",
+      "selector": "#repay-qr"
+    },
+    {
+      "timeMs": 25300,
+      "voice": "Chuyển đúng nội dung",
+      "selector": "#repay-copy"
+    },
+    {
+      "timeMs": 26100,
+      "voice": "Đính bill",
+      "selector": "#repay-bill"
+    },
+    {
+      "timeMs": 26900,
+      "voice": "Gửi xác nhận",
+      "selector": "#repay-send"
+    },
+    {
+      "timeMs": 27280,
+      "voice": "Mở khóa tháng mới ngay",
+      "selector": "#repay-unlock"
+    },
+    {
+      "timeMs": 28940,
+      "voice": "Kế toán kiểm tra bill sau",
+      "selector": "#repay-accounting"
+    },
+    {
+      "timeMs": 30580,
+      "voice": "Hỗ trợ năm mươi phần trăm",
+      "selector": "#rules-left"
+    },
+    {
+      "timeMs": 31980,
+      "voice": "Thiếu bill vẫn khóa tháng mới",
+      "selector": "#rules-note1"
+    },
+    {
+      "timeMs": 34280,
+      "voice": "Bill bị trả? Bình tĩnh",
+      "selector": "#rules-note2"
+    },
+    {
+      "timeMs": 36240,
+      "voice": "Bấm Gửi lại bill",
+      "selector": "#rules-resend"
+    },
+    {
+      "timeMs": 37480,
+      "voice": "SRT Đông Bắc",
+      "selector": "#outro-mark"
+    },
+    {
+      "timeMs": 38620,
+      "voice": "Đăng ký đúng đợt",
+      "selector": "#outro-line1"
+    },
+    {
+      "timeMs": 39640,
+      "voice": "Nộp bill đúng hạn",
+      "selector": "#outro-line2"
+    },
+    {
+      "timeMs": 40720,
+      "voice": "Chốt deal mỏi tay",
+      "selector": "#outro-deal"
+    }
+  ],
+  "method": "Local multilingual Whisper word timestamps, matched against the supplied approved narration. Scene timing and individual GSAP animations authored around spoken phrases. Voice reference is not included in the render or source archive.",
+  "audioMode": "sfx-only",
+  "music": false,
+  "voiceIncluded": false
+}
