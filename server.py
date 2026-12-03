@@ -4,10 +4,12 @@ from pathlib import Path
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse, parse_qs, unquote
 
+import studio_api, studio_muse
 from runtime_config import ROOT, BASE, THREADS, FFMPEG, FFPROBE, PYTHON, MODEL, DEMO, POSTER
 DATA = ROOT / 'data'
 DATA.mkdir(exist_ok=True)
 PORT = int(os.environ.get('EDIT_HUB_PORT', '4317'))
+STUDIO_HOST = os.environ.get('EDIT_HUB_STUDIO_HOST', 'studio.localhost').lower()
 ASSETS = {}
 JOBS = {}
 LOCK = threading.RLock()
@@ -122,15 +124,90 @@ def create_job(kind, payload):
 
 class Handler(BaseHTTPRequestHandler):
     def log_message(self, *args): pass
-    def json(self,value,status=200):
+    def json(self,value,status=200,headers=()):
         body=json.dumps(value,ensure_ascii=False,default=str).encode()
-        self.send_response(status);self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body)
+        self.send_response(status);self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Content-Length',str(len(body)))
+        for k,v in headers:self.send_header(k,v)
+        self.end_headers();self.wfile.write(body)
+    def studio_token(self):
+        return studio_api.token_from_cookie(self.headers.get('Cookie'))
+    def studio_get(self,path):
+        token=self.studio_token()
+        if path=='/api/studio/auth':return self.json({'configured':studio_api.configured(),'loggedIn':studio_api.valid(token)})
+        if not studio_api.valid(token):return self.json({'error':'Cần đăng nhập Studio','auth':True},401)
+        if path=='/api/studio/projects':return self.json(studio_api.list_projects())
+        if path=='/api/studio/muse':return self.json(studio_muse.list_accounts())
+        m=re.fullmatch(r'/api/studio/projects/([a-f0-9]{12})',path)
+        if m:return self.json(studio_api.get_project(m[1]))
+        m=re.fullmatch(r'/api/studio/projects/([a-f0-9]{12})/log',path)
+        if m:return self.json({'log':studio_api.run_log(m[1]),'state':studio_api.read_state(m[1])})
+        m=re.fullmatch(r'/api/studio/projects/([a-f0-9]{12})/file/(.+)',path)
+        if m:
+            try:return self.send_file(studio_api.project_file(m[1],m[2]),download='download' in parse_qs(urlparse(self.path).query,keep_blank_values=True))
+            except FileNotFoundError as e:return self.json({'error':str(e)},404)
+        return self.json({'error':'Không tìm thấy API'},404)
+    def studio_post(self,path,body):
+        token=self.studio_token()
+        try:
+            if path=='/api/studio/setup':
+                t=studio_api.setup(body.get('password'));return self.json({'ok':True},headers=[('Set-Cookie',studio_api.cookie_header(t))])
+            if path=='/api/studio/login':
+                t=studio_api.login(body.get('password'));return self.json({'ok':True},headers=[('Set-Cookie',studio_api.cookie_header(t))])
+            if path=='/api/studio/logout':
+                studio_api.logout(token);return self.json({'ok':True},headers=[('Set-Cookie',studio_api.cookie_header('',clear=True))])
+            if not studio_api.valid(token):return self.json({'error':'Cần đăng nhập Studio','auth':True},401)
+            if path=='/api/studio/password':
+                studio_api.change_password(token,body.get('old'),body.get('new'));return self.json({'ok':True})
+            if path=='/api/studio/projects':return self.json(studio_api.create_project(body),201)
+            if path=='/api/studio/muse/config':return self.json(studio_muse.save_config(body))
+            if path=='/api/studio/muse/accounts':return self.json(studio_muse.add_account(body),201)
+            m=re.fullmatch(r'/api/studio/muse/accounts/([a-f0-9]{8})(?:/(open|close|check|delete))?',path)
+            if m and m[2]=='open':return self.json(studio_muse.open_login(m[1]))
+            if m and m[2]=='close':return self.json(studio_muse.close_window(m[1]))
+            if m and m[2]=='check':return self.json(studio_muse.check_account(m[1]))
+            if m and m[2]=='delete':return self.json(studio_muse.delete_account(m[1]))
+            if m:return self.json(studio_muse.update_account(m[1],body))
+            m=re.fullmatch(r'/api/studio/projects/([a-f0-9]{12})/muse',path)
+            if m:
+                if body.get('cancel'):return self.json({'muse_wait':studio_api.muse_unwait(m[1],body.get('scene',0))})
+                studio_api.muse_wait(m[1],body.get('scene',0))
+                return self.json(studio_muse.open_login(str(body.get('account') or ''),project=m[1]))
+            m=re.fullmatch(r'/api/studio/projects/([a-f0-9]{12})(?:/(delete|run|cancel|product|script|remove))?',path)
+            if m and m[2]=='delete':studio_api.cancel_run(m[1]);studio_api.trash_project(m[1]);return self.json({'ok':True})
+            if m and m[2]=='run':return self.json({'steps':studio_api.start_run(m[1],body.get('steps') or [])})
+            if m and m[2]=='cancel':studio_api.cancel_run(m[1]);return self.json({'ok':True})
+            if m and m[2]=='product':return self.json(studio_api.save_product(m[1],body))
+            if m and m[2]=='script':return self.json(studio_api.save_script(m[1],body))
+            if m and m[2]=='remove':studio_api.remove_upload(m[1],body.get('kind'),body.get('index'));return self.json({'ok':True})
+            if m:return self.json(studio_api.update_project(m[1],body))
+            return self.json({'error':'Không tìm thấy API'},404)
+        except studio_api.AuthError as e:return self.json({'error':str(e)},401)
+        except FileNotFoundError as e:return self.json({'error':str(e)},404)
     def safe(self):
         origin=self.headers.get('Origin')
-        return not origin or origin in (f'http://localhost:{PORT}',f'http://127.0.0.1:{PORT}')
+        return not origin or origin in (f'http://localhost:{PORT}',f'http://127.0.0.1:{PORT}',f'http://{STUDIO_HOST}:{PORT}')
+    def is_studio(self):
+        # Studio app lives on its own origin (subdomain), separate from the client-facing site.
+        return self.headers.get('Host','').split(':')[0].lower()==STUDIO_HOST
+    def studio_static(self,path):
+        if path.startswith('/static/'):
+            p=(ROOT/'public/studio'/path[8:]).resolve()
+            if not p.is_relative_to(ROOT/'public/studio'):raise ValueError('Đường dẫn không hợp lệ')
+            return self.send_file(p)
+        if path.startswith('/assets/'):
+            p=(ROOT/'public'/path.lstrip('/')).resolve()
+            if not p.is_relative_to(ROOT/'public/assets'):raise ValueError('Đường dẫn không hợp lệ')
+            return self.send_file(p)
+        return self.send_file(ROOT/'public/studio/index.html')
     def do_GET(self):
         path=unquote(urlparse(self.path).path)
         try:
+            studio=self.is_studio()
+            if path.startswith('/api/studio/'):
+                if not studio:return self.json({'error':'Studio chỉ mở tại http://'+STUDIO_HOST+':'+str(PORT)},404)
+                return self.studio_get(path)
+            if studio and not path.startswith(('/api/','/media/','/files/')):return self.studio_static(path)
+            if path.startswith('/studio/'):raise ValueError('Không tìm thấy trang')
             if path.rstrip('/') in ('/studio','/skills/saas','/skills/land','/sounds/threads','/sounds/earshot','/tools/subtitles','/tools/mixer','/tools/hyperframes'):
                 return self.send_file(ROOT/'public/index.html')
             if path=='/api/hyperframes':
@@ -186,6 +263,12 @@ class Handler(BaseHTTPRequestHandler):
             length=int(self.headers.get('Content-Length',0))
             if length>2*1024**3:raise ValueError('File tối đa 2 GB')
             path=urlparse(self.path).path
+            m=re.fullmatch(r'/api/studio/projects/([a-f0-9]{12})/upload',path)
+            if m:
+                if not self.is_studio() or self.headers.get('Origin') not in (None,f'http://{STUDIO_HOST}:{PORT}'):return self.json({'error':'Origin không hợp lệ'},403)
+                if not studio_api.valid(self.studio_token()):return self.json({'error':'Cần đăng nhập Studio','auth':True},401)
+                q=parse_qs(urlparse(self.path).query)
+                return self.json(studio_api.save_upload(m[1],q.get('kind',[''])[0],q.get('i',['0'])[0],unquote(self.headers.get('X-Filename','')),length,self.rfile))
             if path=='/api/upload':
                 ident=uuid.uuid4().hex[:12];folder=DATA/ident;folder.mkdir()
                 name=re.sub(r'[^\w.\-]','_',unquote(self.headers.get('X-Filename','input.mp4')))
@@ -199,6 +282,10 @@ class Handler(BaseHTTPRequestHandler):
                 return self.json({'id':ident+'/'+name,'name':name,'url':'/files/'+ident+'/'+name,'probe':probe(p) if p.suffix.lower() not in ('.json','.srt','.vtt','.ass','.zip') else {}})
             if length>2*1024*1024:raise ValueError('JSON quá lớn')
             body=json.loads(self.rfile.read(length) or b'{}')
+            if path.startswith('/api/studio/'):
+                if not self.is_studio():return self.json({'error':'Studio chỉ mở tại http://'+STUDIO_HOST+':'+str(PORT)},404)
+                if self.headers.get('Origin') not in (None,f'http://{STUDIO_HOST}:{PORT}'):return self.json({'error':'Origin không hợp lệ'},403)
+                return self.studio_post(path,body)
             if path=='/api/jobs':
                 job=create_job(body['type'],body.get('payload',{}));return self.json({'id':job['id']},201)
             if path=='/api/cancel':
