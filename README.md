@@ -61,6 +61,29 @@ Luồng **Tạo video → Review Oneshot** (dán link, bấm Tạo video, chạy
 
 **Ghép mượt clip AI**: với mỗi clip, Studio bỏ 0,25 s đầu/0,3 s cuối hay lỗi, tìm chỗ nhảy cảnh (scene detect) và giữ đoạn dài nhất, cắt đoạn đứng hình ở cuối (freezedetect), khớp độ sáng giữa các clip, làm chậm tối đa 18 % nếu clip ngắn, thiếu nữa thì phát ngược đoạn cuối thay vì dừng hình; nối bằng xfade (clip–clip: hoà mờ; có cảnh ảnh: trượt/mở tròn).
 
+### Studio cần gì trên máy mới
+
+Code Studio nằm trong Git; dữ liệu cá nhân thì không. Người nhận repo tự tạo mật khẩu Studio, thêm tài khoản Muse của họ và đăng nhập lại; dự án cũ trong `data/studio/` không đi kèm.
+
+| Cần | Dùng cho | Không có thì |
+|---|---|---|
+| Python 3.12 + `.venv` cài `requirements-lock.txt` | Server, pipeline, FFmpeg có libass (imageio-ffmpeg) | Không chạy được |
+| [Codex CLI](https://github.com/openai/codex) đã đăng nhập (`codex login`), lệnh `codex` có trong PATH | Viết kịch bản (bước 2), tách dữ liệu từ text dán ở bước 1 | Dùng kịch bản mẫu; ô dán text không hoạt động |
+| Google Chrome | Tài khoản Muse, kiểm tra phiên, lấy trang sản phẩm khi bị chặn | Trang Muse báo không tìm thấy Chrome. Đường dẫn khác: đặt `"chrome"` trong `hub.local.json` hoặc env `EDIT_HUB_CHROME` |
+| Model Whisper (`-WithWhisper` trên Windows) | Mốc từng từ cho phụ đề (bước 4) | Phụ đề không căn được theo giọng |
+| macOS (lệnh `say`, giọng **Linh**) | Giọng đọc máy | Windows: tải file voice tự thu lên ở bước 4 |
+| Internet | Lấy dữ liệu sản phẩm, Codex, Muse | Chỉ sửa/ghép với dữ liệu có sẵn |
+
+Cài trên Mac (Homebrew):
+
+```bash
+brew install python@3.12 node@22
+python3.12 -m venv .venv && .venv/bin/pip install -r requirements-lock.txt
+chmod +x Start-Studio.command && ./Start-Studio.command
+```
+
+Rồi mở http://studio.localhost:4317, tạo mật khẩu, vào **Tài khoản Muse** điền link Muse và thêm tài khoản. Trên Windows làm theo phần *Cài trên Windows* ở trên rồi mở cùng địa chỉ.
+
 Mỗi bước sửa được rồi chạy lại riêng. Cần `ffmpeg` có libass (`hub.local.json` → `ffmpeg`, bản imageio-ffmpeg trong `.venv` có sẵn). Chưa có: tự gửi prompt và tải clip từ Muse (cần link Muse cụ thể), loại Đập hộp / So sánh.
 
 ## Chức năng hiện có
