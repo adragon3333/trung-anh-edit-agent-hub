@@ -5,6 +5,10 @@ import {openStudio} from './app.js';
 import {routes,routeId} from './routes.js';
 function enhance(root=document){root.querySelectorAll('button[data-open]').forEach(button=>{const a=document.createElement('a');for(const attr of button.attributes)a.setAttribute(attr.name,attr.value);a.href=routes[button.dataset.open]||'/';a.innerHTML=button.innerHTML;button.replaceWith(a)})}
 enhance();
+// Studio runs on its own subdomain: studio.localhost locally, studio.<domain> when deployed.
+const host=location.hostname.replace(/^www\./,''),local=['localhost','127.0.0.1'].includes(host);
+const studioUrl=`${location.protocol}//studio.${local?'localhost':host}${location.port?':'+location.port:''}/`;
+document.querySelectorAll('[data-studio-link]').forEach(a=>a.href=studioUrl);
 const observer=new MutationObserver(records=>{for(const record of records)for(const node of record.addedNodes)if(node.nodeType===1){if(node.matches?.('button[data-open]'))enhance(node.parentElement||document);else if(node.querySelectorAll)enhance(node)}});
 observer.observe(document.body,{childList:true,subtree:true});
 const footer=document.querySelector('.store-footer');document.querySelector('#studio').after(footer);
